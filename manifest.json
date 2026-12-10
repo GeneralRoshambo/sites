@@ -1,5 +1,13 @@
 [
   {
+    "slug": "tri-state-appliance-port-jervis",
+    "name": "Tri State Appliance",
+    "location": "Port Jervis, NY",
+    "category": "Appliance Sales & Repair",
+    "region": "HudsonValley",
+    "added": "2026-12-08"
+  },
+  {
     "slug": "preston-country-market",
     "name": "Preston Country Market",
     "location": "Starrucca, PA",
