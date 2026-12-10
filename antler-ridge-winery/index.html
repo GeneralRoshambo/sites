@@ -1,596 +1,238 @@
 <!DOCTYPE html>
-<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Antler Ridge Winery. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Antler Ridge Winery. All rights reserved. -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Antler Ridge Winery | Farm Winery in Ulster, PA</title>
-<meta name="description" content="Antler Ridge Winery is a family owned farm winery in Bradford County, Pennsylvania. Hand picked grapes, a tank room and mountain views. Four tasting rooms in Rome, Hawley, Honesdale and Mertztown. Call (570) 247-7222.">
+<title>Antler Ridge Winery | Tasting Rooms near Lake Wallenpaupack, PA</title>
+<meta name="description" content="Family owned winery and tasting room near Lake Wallenpaupack in Wayne County, PA. Four rooms in Hawley, Honesdale, Rome and Mertztown. Call (570) 247-7222.">
 <meta name="theme-color" content="#3B0F1E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='8' fill='%233B0F1E'/%3E%3Cg fill='none' stroke='%23C79A55' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M24 38V24'/%3E%3Cpath d='M23 30c-4 .4-7-2-8-5 4-.6 7 1.6 8 5Z'/%3E%3Cpath d='M23 25c-3.4-.8-5.2-3.4-4.8-6.6 3.4.8 5.2 3.4 4.8 6.6Z'/%3E%3Cpath d='M25 30c4 .4 7-2 8-5-4-.6-7 1.6-8 5Z'/%3E%3Cpath d='M25 25c3.4-.8 5.2-3.4 4.8-6.6-3.4.8-5.2 3.4-4.8 6.6Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://modularity.site/antler-ridge-winery/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Antler Ridge Winery | Tasting Rooms near Lake Wallenpaupack, PA">
+<meta property="og:description" content="Family owned winery and tasting room near Lake Wallenpaupack in Wayne County, PA. Four rooms in Hawley, Honesdale, Rome and Mertztown. Call (570) 247-7222.">
+<meta property="og:url" content="https://modularity.site/antler-ridge-winery/">
+<meta property="og:image" content="https://modularity.site/antler-ridge-winery/assets/logo.png">
+<meta property="og:site_name" content="Antler Ridge Winery">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" href="assets/fonts/nevis.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  /* Nevis by Ed Merritt (Ten by Twenty), SIL Open Font Licence. Self hosted. */
-  @font-face{
-    font-family:'Nevis';
-    src:url('assets/fonts/nevis.woff2') format('woff2');
-    font-weight:700;
-    font-style:normal;
-    font-display:swap;
-  }
-
-  :root{
-    /* deep wine, forest, cream */
-    --wine:#3B0F1E;
-    --wine-deep:#20060F;
-    --wine-soft:#6B2338;
-    --forest:#1C3A2A;
-    --forest-mid:#2E5540;
-    --cream:#F6EEE0;
-    --paper:#FBF5EA;
-    --sand:#EDE1CC;
-    --gold:#C79A55;
-    --gold-light:#E3C68C;
-    --gold-ink:#8A6533;
-    --ink:#241A16;
-    --muted:#5E4C43;
-    --line:rgba(59,15,30,.14);
-    --line-light:rgba(59,15,30,.08);
-
-    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
-    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
-    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
-
-    --radius:8px;
-    --radius-sm:6px;
-    --shadow-sm:0 1px 2px rgba(32,6,15,.06), 0 6px 18px -12px rgba(32,6,15,.25);
-    --shadow-md:0 2px 4px rgba(32,6,15,.05), 0 28px 56px -30px rgba(32,6,15,.38);
-    --maxw:1200px;
-    --header-h:84px;
-  }
-
-  *,*::before,*::after{box-sizing:border-box;}
-  *{margin:0;padding:0;}
-
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
-  body{
-    background:var(--cream);
-    color:var(--ink);
-    font-family:'Poppins',system-ui,-apple-system,sans-serif;
-    font-size:1.125rem;
-    font-weight:400;
-    line-height:1.62;
-    -webkit-font-smoothing:antialiased;
-  }
-  img{display:block;max-width:100%;height:auto;}
-  a{color:inherit;text-decoration:none;}
-  ul,ol{list-style:none;}
-
-  h1,h2,h3{
-    font-family:'Nevis',Impact,'Arial Black',sans-serif;
-    font-weight:700;
-    text-transform:uppercase;
-    color:var(--wine);
-    line-height:1;
-    letter-spacing:.005em;
-  }
-  h1{font-size:clamp(2.875rem,6.8vw,4.25rem);line-height:.94;}
-  h2{font-size:clamp(2rem,3.7vw,3.125rem);line-height:.98;}
-  h3{font-size:clamp(1.375rem,2vw,1.75rem);line-height:1.05;}
-  p{max-width:66ch;}
-
-  a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px;}
-  .on-dark a:focus-visible,.on-dark button:focus-visible,
-  .site-footer a:focus-visible,.mobile-bar a:focus-visible{outline-color:var(--gold-light);}
-
-  .shell{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:clamp(20px,4.2vw,48px);}
-  .section{padding-block:clamp(56px,7.5vw,104px);}
-  section[id]{scroll-margin-top:calc(var(--header-h) + 20px);}
-
-  .skip{
-    position:absolute;left:-9999px;top:0;z-index:300;
-    background:var(--wine);color:var(--cream);
-    padding:12px 20px;border-radius:0 0 8px 0;font-weight:500;
-  }
-  .skip:focus{left:0;}
-
-  .eyebrow{
-    display:inline-flex;align-items:center;gap:12px;
-    font-family:'Poppins',sans-serif;font-size:.6875rem;font-weight:500;
-    letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);
-    margin-bottom:var(--s4);
-  }
-  .eyebrow::before{content:"";width:28px;height:1.5px;background:var(--gold);flex-shrink:0;}
-  .on-dark .eyebrow{color:var(--gold-light);}
-
-  /* ---------- buttons ---------- */
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:10px;
-    min-height:52px;padding:0 26px;
-    border:1.5px solid transparent;border-radius:var(--radius-sm);
-    font-family:'Poppins',sans-serif;font-weight:500;font-size:.9375rem;
-    letter-spacing:.03em;text-transform:uppercase;
-    cursor:pointer;text-align:center;
-    transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease;
-  }
-  .btn:active{transform:translateY(1px);}
-  .btn-gold{background:var(--gold);color:#2B1206;box-shadow:0 8px 24px -12px rgba(199,154,85,.9);}
-  .btn-gold:hover{background:var(--gold-light);}
-  .btn-wine{background:var(--wine);color:var(--cream);}
-  .btn-wine:hover{background:var(--wine-deep);}
-  .btn-outline{background:transparent;color:var(--cream);border-color:rgba(246,238,224,.5);}
-  .btn-outline:hover{background:rgba(246,238,224,.1);border-color:var(--cream);}
-  .btn-outline-dark{background:transparent;color:var(--wine);border-color:rgba(59,15,30,.32);}
-  .btn-outline-dark:hover{background:var(--wine);color:var(--cream);border-color:var(--wine);}
-  .btn svg{flex-shrink:0;}
-  .btn-sm{min-height:44px;padding:0 18px;font-size:.8125rem;}
-
-  /* ---------- top note ---------- */
-  .topnote{background:var(--wine-deep);color:#DFCBA6;}
-  .topnote .shell{
-    display:flex;align-items:center;justify-content:space-between;gap:var(--s3);
-    min-height:38px;font-size:.6875rem;letter-spacing:.16em;text-transform:uppercase;
-  }
-  .topnote a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-light);}
-  .topnote a:hover{text-decoration:underline;text-underline-offset:3px;}
-  .topnote .dot-sep{opacity:.45;margin-inline:8px;}
-
-  /* ---------- header ---------- */
-  .site-header{
-    position:sticky;top:0;z-index:100;
-    background:rgba(251,245,234,.96);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line-light);
-    transition:box-shadow .25s ease,background-color .25s ease;
-  }
-  .site-header.is-scrolled{box-shadow:0 10px 30px -22px rgba(32,6,15,.55);background:rgba(251,245,234,.99);}
-  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:var(--header-h);}
-  .brand{display:flex;align-items:center;gap:13px;min-height:48px;}
-  .brand-mark{width:42px;height:42px;flex-shrink:0;color:var(--gold);}
-  .brand-text{display:block;font-family:'Nevis',sans-serif;font-weight:700;font-size:1.25rem;line-height:1;
-    letter-spacing:.055em;text-transform:uppercase;color:var(--wine);}
-  .brand-sub{display:block;font-size:.5625rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-ink);margin-top:5px;}
-
-  .site-nav ul{display:flex;align-items:center;gap:clamp(18px,2.6vw,34px);}
-  .site-nav a{
-    position:relative;display:inline-flex;align-items:center;min-height:48px;
-    font-size:.8125rem;font-weight:400;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);
-    transition:color .18s ease;
-  }
-  .site-nav a::after{
-    content:"";position:absolute;left:0;right:0;bottom:12px;height:1px;
-    background:var(--gold);transform:scaleX(0);transform-origin:left;
-    transition:transform .25s ease;
-  }
-  .site-nav a:hover{color:var(--wine);}
-  .site-nav a:hover::after{transform:scaleX(1);}
-
-  .header-actions{display:flex;align-items:center;gap:var(--s4);flex-shrink:0;}
-  .header-phone{display:inline-flex;align-items:center;gap:8px;font-size:.875rem;font-weight:500;color:var(--wine);min-height:44px;letter-spacing:.02em;}
-  .header-phone:hover{color:var(--gold-ink);}
-  .header-phone svg{color:var(--gold-ink);}
-  .nav-toggle{
-    display:none;align-items:center;justify-content:center;
-    width:48px;height:48px;background:transparent;border:1px solid rgba(59,15,30,.28);
-    border-radius:var(--radius-sm);cursor:pointer;color:var(--wine);
-  }
-  .nav-toggle span{position:relative;display:block;width:20px;height:12px;}
-  .nav-toggle span::before,.nav-toggle span::after{
-    content:"";position:absolute;left:0;width:20px;height:1.8px;background:currentColor;border-radius:2px;
-    transition:transform .22s ease,top .22s ease;
-  }
-  .nav-toggle span::before{top:0;}
-  .nav-toggle span::after{top:10px;}
-  .nav-toggle[aria-expanded="true"] span::before{top:5px;transform:rotate(45deg);}
-  .nav-toggle[aria-expanded="true"] span::after{top:5px;transform:rotate(-45deg);}
-
-  /* ---------- hero ---------- */
-  .hero{position:relative;isolation:isolate;color:var(--cream);background:var(--wine-deep);}
-  .hero-media{position:absolute;inset:0;overflow:hidden;}
-  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 58%;}
-  .hero::before{
-    content:"";position:absolute;inset:0;z-index:1;
-    background:
-      linear-gradient(to right,rgba(24,5,12,.94) 0%,rgba(24,5,12,.86) 30%,rgba(24,5,12,.52) 58%,rgba(24,5,12,.30) 78%,rgba(24,5,12,.55) 100%),
-      linear-gradient(to top,rgba(20,4,10,.9) 0%,rgba(20,4,10,0) 42%);
-  }
-  .hero-inner{
-    position:relative;z-index:2;
-    display:flex;flex-direction:column;justify-content:center;
-    min-height:clamp(560px,78vh,760px);
-    padding-block:clamp(56px,9vw,112px) clamp(48px,6vw,80px);
-  }
-  .hero-copy{max-width:640px;}
-  .hero .eyebrow{color:var(--gold-light);margin-bottom:var(--s5);}
-  .hero h1{color:#FFF8EC;margin-bottom:var(--s5);text-shadow:0 2px 30px rgba(0,0,0,.18);}
-  .hero h1 .line{display:block;}
-  .hero-promise{
-    font-size:clamp(1.125rem,1.9vw,1.3125rem);font-weight:300;line-height:1.55;
-    color:#F0E2C9;max-width:44ch;margin-bottom:var(--s6);
-  }
-  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
-
-  .hero-strip{
-    position:relative;z-index:2;
-    border-top:1px solid rgba(246,238,224,.18);
-    background:rgba(24,5,12,.30);
-    backdrop-filter:blur(6px);
-  }
-  .hero-strip .shell{
-    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);
-    padding-block:var(--s4);
-  }
-  .hero-fact{display:flex;align-items:flex-start;gap:12px;min-width:0;}
-  .hero-fact svg{flex-shrink:0;color:var(--gold);margin-top:2px;}
-  .hero-fact dt{font-size:.625rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);margin-bottom:2px;}
-  .hero-fact dd{font-size:.9375rem;font-weight:400;color:#F3E7D2;line-height:1.4;}
-  .hero-fact dd a{display:inline-flex;align-items:center;padding-block:12px;margin-block:-12px;border-bottom:1px solid rgba(243,231,210,.35);}
-  .hero-fact dd a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
-  .status-line{display:inline-flex;align-items:center;gap:8px;font-weight:500;color:#E8F0E4;}
-  .status-dot{width:8px;height:8px;border-radius:50%;background:#7CC49B;box-shadow:0 0 0 3px rgba(124,196,155,.22);flex-shrink:0;}
-  .is-closed .status-line{color:#F0D2C4;}
-  .is-closed .status-dot{background:#D89B7C;box-shadow:0 0 0 3px rgba(216,155,124,.2);}
-
-  /* ---------- facts band ---------- */
-  .facts{background:var(--paper);border-bottom:1px solid var(--line-light);}
-  .facts .shell{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);padding-block:var(--s5);}
-  .fact{padding-top:var(--s3);border-top:2px solid var(--gold);}
-  .fact dt{font-size:.625rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--wine-soft);margin-bottom:6px;}
-  .fact dd{font-size:.9375rem;color:var(--ink);line-height:1.5;}
-  .fact dd a{color:var(--wine);font-weight:500;border-bottom:1px solid rgba(59,15,30,.28);display:inline-block;padding-block:6px;margin-block:-6px;}
-  .fact dd a:hover{color:var(--gold-ink);border-bottom-color:var(--gold);}
-
-  /* ---------- shared section head ---------- */
-  .sec-head{max-width:46rem;}
-  .sec-head p{color:var(--muted);font-size:1.0625rem;margin-top:var(--s4);max-width:56ch;}
-
-  /* ---------- story ---------- */
-  .story{background:var(--cream);}
-  .story-grid{
-    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);
-    gap:clamp(40px,6vw,88px);align-items:center;
-  }
-  .story-copy p{color:var(--muted);font-size:1.0625rem;margin-top:var(--s4);max-width:52ch;}
-  .story-copy p strong{color:var(--wine);font-weight:600;}
-  .signature{
-    display:flex;align-items:center;gap:16px;margin-top:var(--s6);
-    font-family:'Nevis',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--wine);
-  }
-  .signature::before{content:"";width:44px;height:1.5px;background:var(--gold);}
-
-  .story-figure{position:relative;}
-  .story-figure .frame{
-    position:relative;z-index:1;overflow:hidden;border-radius:var(--radius);
-    box-shadow:var(--shadow-md);
-  }
-  .story-figure .frame img{width:100%;aspect-ratio:4/5;object-fit:cover;}
-  .story-figure::after{
-    content:"";position:absolute;inset:18px -18px -18px 18px;
-    border:1px solid var(--gold);border-radius:var(--radius);z-index:0;
-  }
-  .inset{
-    position:absolute;z-index:2;left:-28px;bottom:-32px;
-    width:min(46%,220px);background:var(--paper);padding:8px;
-    border-radius:var(--radius-sm);box-shadow:var(--shadow-md);
-  }
-  .inset img{aspect-ratio:1/1;object-fit:cover;border-radius:2px;}
-  .inset figcaption{font-size:.625rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);padding:8px 4px 2px;text-align:center;}
-
-  /* ---------- tank room ---------- */
-  .tank{
-    display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);
-    background:var(--forest);color:var(--cream);border-radius:var(--radius);overflow:hidden;
-    margin-top:clamp(56px,8vw,104px);box-shadow:var(--shadow-md);
-  }
-  .tank-photo{position:relative;min-height:320px;}
-  .tank-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
-  .tank-copy{padding:clamp(32px,4.4vw,64px);}
-  .tank-copy h3{color:#FFF8EC;font-size:clamp(1.625rem,2.6vw,2.25rem);margin-bottom:var(--s4);}
-  .tank-copy > p{color:#D9E0D5;font-size:1rem;max-width:44ch;}
-  .steps{margin-top:var(--s6);display:grid;gap:var(--s4);}
-  .step{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding-top:var(--s4);border-top:1px solid rgba(246,238,224,.18);}
-  .step:first-child{padding-top:0;border-top:0;}
-  .step-num{
-    font-family:'Nevis',sans-serif;font-weight:700;font-size:.875rem;letter-spacing:.08em;
-    color:var(--gold);padding-top:2px;
-  }
-  .step h4{
-    font-family:'Poppins',sans-serif;font-size:.9375rem;font-weight:500;
-    letter-spacing:.06em;text-transform:uppercase;color:#FFF8EC;margin-bottom:2px;
-  }
-  .step p{font-size:.875rem;color:#C4D0C0;line-height:1.55;max-width:36ch;}
-  .tank-note{
-    display:flex;gap:12px;align-items:flex-start;margin-top:var(--s5);padding-top:var(--s4);
-    border-top:1px solid rgba(246,238,224,.18);font-size:.875rem;color:#E3C68C;max-width:none;
-  }
-  .tank-note svg{flex-shrink:0;margin-top:2px;}
-
-  /* ---------- wine ---------- */
-  .wine{background:var(--paper);border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light);}
-  .wine-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(40px,5vw,64px);}
-  .wine-head p{color:var(--muted);font-size:1rem;max-width:38ch;padding-bottom:6px;}
-  .wine-body{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(32px,5vw,72px);align-items:start;}
-  .wine-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md);}
-  .wine-figure img{width:100%;aspect-ratio:4/5;object-fit:cover;}
-  .wine-figure figcaption{
-    position:absolute;left:0;right:0;bottom:0;
-    padding:32px 20px 16px;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:#F3E7D2;
-    background:linear-gradient(to top,rgba(24,5,12,.82),rgba(24,5,12,0));
-  }
-  .wine-list{border-top:1px solid var(--line);}
-  .wine-item{
-    display:grid;grid-template-columns:42px minmax(0,1fr);gap:var(--s3);
-    padding-block:var(--s4);
-    border-bottom:1px solid var(--line);
-    transition:background-color .2s ease;
-  }
-  .wine-item:hover{background:rgba(199,154,85,.07);}
-  .wine-item .num{font-family:'Nevis',sans-serif;font-weight:700;font-size:.8125rem;letter-spacing:.1em;color:var(--gold-ink);padding-top:6px;}
-  .wine-item h3{font-size:clamp(1.5rem,2.2vw,1.875rem);margin-bottom:4px;}
-  .wine-item p{font-size:.9375rem;color:var(--muted);line-height:1.55;max-width:44ch;}
-  .wine-note{font-size:.875rem;color:var(--muted);margin-top:var(--s4);max-width:none;}
-  .wine-note a{color:var(--wine);font-weight:500;border-bottom:1px solid var(--gold);padding-block:6px;}
-  .wine-note a:hover{color:var(--gold-ink);}
-
-  .extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);margin-top:clamp(40px,5vw,64px);}
-  .extra{
-    background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);
-    padding:clamp(24px,3vw,36px);
-  }
-  .extra.is-dark{background:var(--wine);border-color:var(--wine);color:#EDDCC2;}
-  .extra .tag{font-size:.625rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);display:block;margin-bottom:var(--s3);}
-  .extra.is-dark .tag{color:var(--gold-light);}
-  .extra h3{font-size:1.375rem;margin-bottom:var(--s2);}
-  .extra.is-dark h3{color:#FFF8EC;}
-  .extra p{font-size:.9375rem;color:var(--muted);max-width:42ch;}
-  .extra.is-dark p{color:#E2CFB4;}
-  .extra a{display:inline-flex;align-items:center;gap:8px;margin-top:var(--s4);min-height:44px;
-    font-size:.75rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--wine);border-bottom:1px solid var(--gold);}
-  .extra.is-dark a{color:var(--gold-light);}
-  .extra a:hover{color:var(--gold-ink);}
-  .extra.is-dark a:hover{color:#FFF8EC;}
-
-  /* ---------- visit ---------- */
-  .visit{background:var(--cream);}
-  .visit-head{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;margin-bottom:clamp(36px,4.5vw,56px);}
-  .visit-head .sec-head{max-width:42rem;}
-  .visit-head .aside-note{font-size:.8125rem;color:var(--muted);max-width:26ch;line-height:1.6;padding-bottom:6px;}
-
-  .rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);align-items:stretch;}
-  .room{
-    display:flex;flex-direction:column;
-    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
-    padding:clamp(24px,3vw,34px);box-shadow:var(--shadow-sm);
-    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
-  }
-  .room:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:rgba(199,154,85,.55);}
-  .room.is-feature{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);padding:0;overflow:hidden;}
-  .room.is-wide{grid-column:1 / -1;}
-  .room.is-wide .room-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--s4) clamp(24px,4vw,56px);align-items:start;}
-  .room.is-wide .room-link{grid-column:1;padding-top:0;}
-  .room.is-wide .call-block{align-self:center;margin-top:0;}
-  .room.is-wide .room-main{justify-content:center;}
-  .room-main{display:flex;flex-direction:column;}
-  .hours.is-split{column-count:2;column-gap:clamp(24px,3vw,40px);border-top:0;margin-top:0;}
-  .hours.is-split li{break-inside:avoid;}
-  .room-photo{position:relative;min-height:300px;}
-  .room-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
-  .room-photo .flag{
-    position:absolute;left:20px;top:20px;display:inline-flex;align-items:center;gap:8px;
-    background:rgba(32,6,15,.82);backdrop-filter:blur(4px);color:#F3E7D2;
-    font-size:.5625rem;letter-spacing:.18em;text-transform:uppercase;padding:8px 12px;border-radius:99px;
-  }
-  .room-body{padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;}
-  .room.is-feature .room-body{padding:clamp(28px,3.4vw,44px);}
-  .room-top{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s2);}
-  .room h3{font-size:clamp(1.75rem,2.4vw,2.125rem);}
-  .room.is-feature h3{font-size:clamp(2rem,3vw,2.75rem);}
-  .room-sub{font-size:.625rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);display:block;margin-top:4px;}
-  .pill{
-    display:inline-flex;align-items:center;gap:7px;flex-shrink:0;
-    background:#E7F0E1;color:#245238;border-radius:99px;padding:6px 11px;
-    font-size:.625rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
-  }
-  .pill .status-dot{width:6px;height:6px;background:#2F6B4A;box-shadow:none;}
-  .pill.is-closed{background:#F4E5D9;color:#7A4A2E;}
-  .pill.is-closed .status-dot{background:#A9683F;}
-
-  .room-addr{font-size:.9375rem;color:var(--muted);line-height:1.5;margin-top:var(--s3);}
-  .room-addr a{border-bottom:1px solid rgba(59,15,30,.2);padding-block:4px;}
-  .room-addr a:hover{color:var(--wine);border-bottom-color:var(--gold);}
-  .room-phone{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:4px;font-size:.9375rem;font-weight:500;color:var(--wine);}
-  .room-phone svg{color:var(--gold-ink);flex-shrink:0;}
-  .room-phone:hover{color:var(--gold-ink);}
-
-  .hours{margin-top:var(--s4);border-top:1px solid var(--line);}
-  .hours li{
-    display:flex;justify-content:space-between;gap:var(--s3);align-items:baseline;
-    padding-block:7px;font-size:.875rem;border-bottom:1px solid var(--line-light);
-  }
-  .hours .d{color:var(--muted);}
-  .hours .t{color:var(--ink);font-weight:500;text-align:right;}
-  .hours .is-closed-row .t{color:#8C6A55;font-weight:400;}
-  .hours li.is-today{background:rgba(199,154,85,.14);box-shadow:inset 2px 0 0 var(--gold);padding-inline:10px;margin-inline:-10px;}
-  .hours li.is-today .d{color:var(--wine);font-weight:500;}
-  .room-note{font-size:.8125rem;color:var(--muted);margin-top:var(--s3);line-height:1.55;max-width:none;}
-  .call-block{
-    margin-top:var(--s4);padding:var(--s4);
-    background:rgba(199,154,85,.12);border-left:2px solid var(--gold);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
-  }
-  .call-block .tag{display:block;font-size:.625rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:6px;}
-  .call-block a{
-    display:inline-flex;align-items:center;min-height:44px;white-space:nowrap;
-    font-family:'Nevis',sans-serif;font-weight:700;font-size:clamp(1.125rem,1.9vw,1.375rem);letter-spacing:.02em;color:var(--wine);
-  }
-  .call-block a:hover{color:var(--gold-ink);}
-  .call-block p{font-size:.8125rem;color:var(--muted);line-height:1.5;margin-top:2px;}
-  .room-link{
-    display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:var(--s4);
-    font-size:.6875rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--wine);
-    min-height:44px;
-  }
-  .room-link:hover{color:var(--gold-ink);}
-  .room-link svg{transition:transform .2s ease;}
-  .room-link:hover svg{transform:translateX(3px);}
-  .visit-foot{
-    display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;
-    margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line);
-    font-size:.875rem;color:var(--muted);
-  }
-  .visit-foot p{max-width:60ch;}
-  .visit-foot strong{color:var(--wine);font-weight:500;}
-
-  /* ---------- closing ---------- */
-  .closing{position:relative;isolation:isolate;color:var(--cream);overflow:hidden;}
-  .closing-media{position:absolute;inset:0;}
-  .closing-media img{width:100%;height:100%;object-fit:cover;filter:brightness(1.18) saturate(1.05);}
-  .closing::before{
-    content:"";position:absolute;inset:0;z-index:1;
-    background:linear-gradient(rgba(26,6,14,.7),rgba(20,4,10,.84));
-  }
-  .closing .shell{position:relative;z-index:2;padding-block:clamp(64px,9vw,112px);text-align:center;}
-  .closing-inner{max-width:720px;margin:0 auto;}
-  .closing h2{color:#FFF8EC;font-size:clamp(2.25rem,5vw,3.75rem);margin-bottom:var(--s4);}
-  .closing p{color:#E7D6BC;font-size:1.0625rem;margin:0 auto var(--s6);max-width:46ch;}
-  .closing-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
-  .closing-note{margin-top:var(--s6);font-size:.8125rem;letter-spacing:.02em;color:#C8B896;}
-  .frame-line{position:absolute;inset:20px;border:1px solid rgba(227,198,140,.35);z-index:2;pointer-events:none;}
-
-  /* ---------- footer ---------- */
-  .site-footer{background:var(--wine-deep);color:#D3C0A6;padding-block:var(--s7) var(--s5);}
-  .footer-top{
-    display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);
-    gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid rgba(246,238,224,.12);
-  }
-  .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:var(--s4);}
-  .footer-brand svg{color:var(--gold);flex-shrink:0;}
-  .footer-brand span{font-family:'Nevis',sans-serif;font-weight:700;font-size:1.125rem;letter-spacing:.06em;text-transform:uppercase;color:#FFF8EC;}
-  .footer-blurb{font-size:.875rem;color:#BBA98F;max-width:32ch;line-height:1.65;}
-  .footer-col h3{
-    font-family:'Poppins',sans-serif;font-weight:500;font-size:.625rem;letter-spacing:.2em;
-    text-transform:uppercase;color:var(--gold);margin-bottom:var(--s3);
-  }
-  .footer-col li a,.footer-col li p{display:flex;align-items:center;min-height:44px;font-size:.875rem;color:#D3C0A6;line-height:1.4;}
-  .footer-col li a:hover{color:#FFF8EC;text-decoration:underline;text-underline-offset:3px;}
-  .footer-bottom{
-    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);
-    padding-top:var(--s4);font-size:.75rem;color:#96836C;
-  }
-  .footer-bottom span{display:inline-block;}
-
-  /* ---------- mobile bar ---------- */
-  .mobile-bar{
-    display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;gap:10px;
-    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
-    background:rgba(251,245,234,.98);border-top:1px solid var(--line);
-    backdrop-filter:blur(8px);
-  }
-  .mobile-bar .btn{flex:1;min-height:50px;padding:0 14px;font-size:.8125rem;}
-
-  /* ---------- reveal ---------- */
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.6,.2,1),transform .8s cubic-bezier(.2,.6,.2,1);}
-  .reveal.in{opacity:1;transform:none;}
-  .d1{transition-delay:.08s;}
-  .d2{transition-delay:.16s;}
-
-  /* ---------- responsive ---------- */
-  @media (max-width:1080px){
-    .story-figure::after{display:none;}
-    .inset{left:auto;right:-16px;bottom:-28px;}
-    .wine-body{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:var(--s5);}
-  }
-  @media (max-width:980px){
-    :root{--header-h:76px;}
-    .topnote .shell{font-size:.625rem;letter-spacing:.13em;}
-    .site-nav{
-      display:none;position:absolute;left:0;right:0;top:100%;
-      background:var(--paper);border-bottom:1px solid var(--line);
-      box-shadow:0 24px 40px -28px rgba(32,6,15,.5);
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Winery",
+        "LocalBusiness"
+      ],
+      "@id": "https://modularity.site/antler-ridge-winery/#winery",
+      "name": "Antler Ridge Winery",
+      "alternateName": "Antler Ridge Winery and Tasting Rooms",
+      "url": "https://modularity.site/antler-ridge-winery/",
+      "logo": "https://modularity.site/antler-ridge-winery/assets/logo.png",
+      "image": "https://modularity.site/antler-ridge-winery/assets/hero-vineyard.jpg",
+      "description": "Family owned farm winery and tasting rooms in Pennsylvania. Hand picked grapes, temperature controlled stainless steel tanks, oak aging and mountain views. Tasting rooms in Rome, Hawley at Lake Wallenpaupack, Honesdale and Mertztown.",
+      "email": "AntlerRidge@epix.net",
+      "telephone": "+1-570-247-7222",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Bradford County, Pennsylvania"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "37 Antler Ridge Ln",
+        "addressLocality": "Ulster",
+        "addressRegion": "PA",
+        "postalCode": "18850",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://antlerridgewinery.com/",
+        "https://www.instagram.com/antlerridgewinery/",
+        "https://www.facebook.com/antler.winery/"
+      ],
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Lake Wallenpaupack"
+        },
+        {
+          "@type": "Place",
+          "name": "Hawley, Pennsylvania"
+        },
+        {
+          "@type": "Place",
+          "name": "Honesdale, Pennsylvania"
+        },
+        {
+          "@type": "Place",
+          "name": "Rome, Pennsylvania"
+        },
+        {
+          "@type": "Place",
+          "name": "Ulster, Pennsylvania"
+        },
+        {
+          "@type": "Place",
+          "name": "Towanda, Pennsylvania"
+        },
+        {
+          "@type": "Place",
+          "name": "Mertztown, Pennsylvania"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Wednesday"
+          ],
+          "opens": "11:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "11:00",
+          "closes": "20:45"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Sunday"
+          ],
+          "opens": "12:00",
+          "closes": "16:00"
+        }
+      ],
+      "department": [
+        {
+          "@id": "https://modularity.site/antler-ridge-winery/#lake-wallenpaupack"
+        },
+        {
+          "@id": "https://modularity.site/antler-ridge-winery/#honesdale"
+        },
+        {
+          "@id": "https://modularity.site/antler-ridge-winery/#mertztown"
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://modularity.site/antler-ridge-winery/#lake-wallenpaupack",
+      "name": "Antler Ridge at Lake Wallenpaupack",
+      "url": "https://modularity.site/antler-ridge-winery/visit.html",
+      "telephone": "+1-570-247-7222",
+      "parentOrganization": {
+        "@id": "https://modularity.site/antler-ridge-winery/#winery"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2575 Route 6, Suite 3",
+        "addressLocality": "Hawley",
+        "addressRegion": "PA",
+        "postalCode": "18427",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Lake Wallenpaupack"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://modularity.site/antler-ridge-winery/#honesdale",
+      "name": "Antler Ridge Winery Honesdale",
+      "url": "https://modularity.site/antler-ridge-winery/visit.html",
+      "telephone": "+1-570-253-7878",
+      "parentOrganization": {
+        "@id": "https://modularity.site/antler-ridge-winery/#winery"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "654 West Park St",
+        "addressLocality": "Honesdale",
+        "addressRegion": "PA",
+        "postalCode": "18431",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday"
+          ],
+          "opens": "12:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "11:00",
+          "closes": "19:00"
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://modularity.site/antler-ridge-winery/#mertztown",
+      "name": "Antler Ridge Winery Mertztown",
+      "url": "https://modularity.site/antler-ridge-winery/visit.html",
+      "telephone": "+1-610-899-0165",
+      "parentOrganization": {
+        "@id": "https://modularity.site/antler-ridge-winery/#winery"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "951 State St",
+        "addressLocality": "Mertztown",
+        "addressRegion": "PA",
+        "postalCode": "19539",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Wednesday",
+            "Thursday",
+            "Saturday"
+          ],
+          "opens": "11:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday"
+          ],
+          "opens": "11:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Sunday"
+          ],
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     }
-    .site-nav.is-open{display:block;}
-    .site-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:var(--s2) clamp(20px,4.2vw,48px) var(--s4);}
-    .site-nav li + li{border-top:1px solid var(--line-light);}
-    .site-nav a{min-height:54px;font-size:.875rem;}
-    .site-nav a::after{display:none;}
-    .nav-toggle{display:inline-flex;}
-    .header-phone{display:none;}
-    .hero-inner{min-height:600px;}
-    .story-grid{grid-template-columns:1fr;gap:var(--s7);}
-    .story-copy p{max-width:60ch;}
-    .story-figure{max-width:560px;margin-inline:auto;}
-    .story-figure .frame img{aspect-ratio:5/4;}
-    .inset{right:-12px;bottom:-24px;width:40%;}
-    .tank{grid-template-columns:1fr;}
-    .tank-photo{min-height:320px;}
-    .wine-head{grid-template-columns:1fr;align-items:start;}
-    .wine-head p{max-width:52ch;}
-    .wine-body{grid-template-columns:1fr;gap:var(--s6);}
-    .wine-figure{max-width:520px;}
-    .wine-figure img{aspect-ratio:4/3;}
-    .rooms{grid-template-columns:1fr;}
-    .room.is-feature{grid-template-columns:1fr;grid-column:1 / -1;}
-    .room.is-wide .room-body{grid-template-columns:1fr;gap:var(--s4);}
-    .hours.is-split{column-gap:24px;}
-    .call-block a{font-size:1.25rem;}
-    .room-photo{min-height:280px;}
-    .footer-top{grid-template-columns:1fr 1fr;gap:var(--s5);}
-    .footer-brand + .footer-blurb{grid-column:1 / -1;}
-    .visit-head{flex-direction:column;align-items:flex-start;gap:var(--s4);}
-    .visit-head .aside-note{max-width:52ch;}
-  }
-  @media (max-width:760px){
-    body{padding-bottom:86px;}
-    .mobile-bar{display:flex;}
-    .hero-inner{min-height:0;padding-block:clamp(64px,12vw,96px) var(--s7);}
-    .hero-strip .shell{grid-template-columns:1fr 1fr;gap:var(--s3) var(--s4);padding-block:var(--s4);}
-    .hero-fact:last-child{display:none;}
-    .facts .shell{grid-template-columns:1fr;gap:var(--s3);padding-block:var(--s4);}
-    .fact{padding-top:var(--s3);}
-    .extras{grid-template-columns:1fr;}
-    .closing-actions .btn{width:100%;max-width:360px;}
-    .frame-line{inset:12px;}
-    .visit-head .aside-note{max-width:100%;}
-  }
-  @media (max-width:560px){
-    body{font-size:1.0625rem;}
-    .topnote .shell span.hide-sm{display:none;}
-    .brand-mark{width:36px;height:36px;}
-    .brand-text{font-size:1.0625rem;}
-    .brand-sub{font-size:.5rem;letter-spacing:.22em;}
-    .header-actions{gap:var(--s3);}
-    .header-actions .btn{display:none;}
-    .hero .eyebrow{font-size:.625rem;letter-spacing:.16em;margin-bottom:var(--s5);}
-    .hero h1{font-size:clamp(2.75rem,12.5vw,3.75rem);}
-    .hero-promise{font-size:1.0625rem;}
-    .hero-actions{flex-direction:column;align-items:stretch;}
-    .hero-actions .btn{width:100%;}
-    .hero-strip{display:none;}
-    .story-figure .frame img{aspect-ratio:4/5;}
-    .inset{display:none;}
-    .step{grid-template-columns:28px minmax(0,1fr);}
-    .room{padding:var(--s4);}
-    .room.is-feature .room-body{padding:var(--s4);}
-    .room-photo{min-height:220px;}
-    .rooms{grid-template-columns:1fr;}
-    .hours li{font-size:.8125rem;}
-    .hours.is-split{column-count:1;}
-    .footer-top{grid-template-columns:1fr;gap:var(--s5);}
-    .visit-foot{flex-direction:column;align-items:flex-start;}
-    .footer-bottom{flex-direction:column;align-items:flex-start;}
-  }
-  @media (max-width:400px){
-    .header-actions .btn-sm{display:none;}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto;}
-    *,*::before,*::after{transition:none !important;animation:none !important;}
-    .reveal{opacity:1;transform:none;}
-  }
-</style>
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -598,46 +240,33 @@
 
 <div class="topnote">
   <div class="shell">
-    <span><span class="hide-sm">Family farm winery in </span>Bradford County, PA</span>
-    <a href="https://antlerridgewinery.com/shipping.php" target="_blank" rel="noopener"><span class="hide-sm">Wine shipped to PA and FL residents</span><span class="dot-sep" aria-hidden="true">/</span>Shipping</a>
+    <span><span class="hide-sm">Family farm winery near </span>Lake Wallenpaupack, PA</span>
+    <a href="supplies.html#shipping"><span class="hide-sm">Wine shipped to PA and FL residents</span><span class="dot-sep" aria-hidden="true">/</span>Shipping</a>
   </div>
 </div>
 
 <header class="site-header" id="siteHeader">
   <div class="shell header-inner">
-    <a class="brand" href="#top" aria-label="Antler Ridge Winery, back to top">
-      <svg class="brand-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M24 40V25"/>
-          <path d="M23 31c-4.2.4-7.2-2-8.2-5.2 4.2-.6 7.2 1.7 8.2 5.2Z"/>
-          <path d="M23 26c-3.6-.9-5.5-3.6-5-6.9 3.6.9 5.5 3.6 5 6.9Z"/>
-          <path d="M23 20.4c-2.8-1.5-4-4.3-3.2-7.2 2.9 1.3 4.1 4.1 3.2 7.2Z"/>
-          <path d="M25 31c4.2.4 7.2-2 8.2-5.2-4.2-.6-7.2 1.7-8.2 5.2Z"/>
-          <path d="M25 26c3.6-.9 5.5-3.6 5-6.9-3.6.9-5.5 3.6-5 6.9Z"/>
-          <path d="M25 20.4c2.8-1.5 4-4.3 3.2-7.2-2.9 1.3-4.1 4.1-3.2 7.2Z"/>
-          <path d="M17 41h14"/>
-        </g>
-      </svg>
-      <span>
-        <span class="brand-text">Antler Ridge</span>
-        <span class="brand-sub">Winery &middot; Pennsylvania</span>
-      </span>
+    <a class="brand" href="index.html" aria-label="Antler Ridge Winery, home">
+      <img src="assets/logo.png" alt="Antler Ridge Winery" width="402" height="275">
     </a>
 
-    <nav class="site-nav" id="siteNav" aria-label="Sections">
+    <nav class="site-nav" id="siteNav" aria-label="Main">
       <ul>
-        <li><a href="#farm">The farm</a></li>
-        <li><a href="#wine">The wine</a></li>
-        <li><a href="#visit">Visit</a></li>
+        <li><a href="wine.html">Wine</a></li>
+        <li><a href="food.html">Food</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="supplies.html">Supplies</a></li>
+        <li><a href="visit.html">Visit</a></li>
       </ul>
     </nav>
 
     <div class="header-actions">
-      <a class="header-phone" href="tel:+15702477222" aria-label="Call the Rome tasting room on (570) 247-7222">
+      <a class="header-phone" href="tel:+15702477222" aria-label="Call Antler Ridge Winery on (570) 247-7222">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
         (570) 247-7222
       </a>
-      <a class="btn btn-gold btn-sm" href="#visit">Plan a tasting</a>
+      <a class="btn btn-gold btn-sm" href="visit.html">Plan a visit</a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
         <span aria-hidden="true"></span>
       </button>
@@ -647,388 +276,387 @@
 
 <main id="main">
 
-  <section class="hero" id="top">
-    <div class="hero-media">
-      <img src="assets/hero-vineyard.jpg" alt="Rows of grapevines running toward wooded mountains under a clear summer sky." fetchpriority="high" width="2000" height="1333">
-    </div>
 
-    <div class="shell hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow">Ulster, PA &middot; Unis family farm winery</p>
-        <h1><span class="line">Antler Ridge</span> <span class="line">Winery</span></h1>
-        <p class="hero-promise">Hand picked grapes. Mountain views. Wine made on the farm.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="#visit">Plan a tasting</a>
-          <a class="btn btn-outline" href="#wine">Explore the wine</a>
-        </div>
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="assets/hero-vineyard.jpg" alt="Rows of grapevines on a hillside with wooded mountains behind at golden hour." fetchpriority="high" width="1800" height="1200">
+  </div>
+
+  <div class="shell hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Rome &middot; Hawley &middot; Honesdale &middot; Mertztown</p>
+      <h1>Winery and tasting room near Lake Wallenpaupack.</h1>
+      <p class="hero-promise">Hand picked grapes. Mountain views. Wine made on the farm in Bradford County.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="visit.html">Plan a visit</a>
+        <a class="btn btn-outline" href="wine.html">See the wine list</a>
       </div>
     </div>
+  </div>
 
-    <div class="hero-strip">
-      <div class="shell">
-        <dl class="hero-fact">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-          <div id="heroStatus">
-            <dt>Rome tasting room</dt>
-            <dd><span class="status-line"><span class="status-dot" aria-hidden="true"></span><span id="heroStatusText">Open Wednesday to Sunday</span></span></dd>
-          </div>
-        </dl>
-        <dl class="hero-fact">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          <div>
-            <dt>The farm</dt>
-            <dd><a href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">37 Antler Ridge Ln, Ulster</a></dd>
-          </div>
-        </dl>
-        <dl class="hero-fact">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0L8 3z"/><path d="M12 13v7"/><path d="M9 21h6"/></svg>
-          <div>
-            <dt>Tasting rooms</dt>
-            <dd><a href="#visit">Four across Pennsylvania</a></dd>
-          </div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section class="facts" aria-label="Winery at a glance">
+  <div class="hero-strip">
     <div class="shell">
-      <dl class="fact">
-        <dt>Where</dt>
-        <dd>Bradford County, Pennsylvania. The farm sits just north of Rome, near Towanda.</dd>
-      </dl>
-      <dl class="fact">
-        <dt>The family</dt>
-        <dd>Owned and run by the Unis family.</dd>
-      </dl>
-      <dl class="fact">
-        <dt>In the glass</dt>
-        <dd>Pennsylvania grapes, fermented and aged on site.</dd>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section story" id="farm">
-    <div class="shell">
-      <div class="story-grid">
-        <div class="story-copy reveal">
-          <p class="eyebrow">The farm</p>
-          <h2>A family farm in the mountains of Bradford County.</h2>
-          <p>Antler Ridge is a farm winery. The Unis family owns it and runs it. The grapes come from our farm and from partner vineyards across Pennsylvania.</p>
-          <p>Fruit is tested for ripeness before picking. Every bunch is picked by hand, then crushed and processed within hours of leaving the vine. <strong>That care is why the wine tastes like the place.</strong></p>
-          <p>The tasting room looks out on the mountains. The tank room has large windows onto the winery floor, so you can watch the wine being made while you taste it.</p>
-          <p class="signature">The Unis family</p>
+      <dl class="hero-fact">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div id="heroStatus">
+          <dt>Rome tasting room</dt>
+          <dd><span class="status-line"><span class="status-dot" aria-hidden="true"></span><span id="heroStatusText">Open Wednesday to Sunday</span></span></dd>
         </div>
+      </dl>
+      <dl class="hero-fact">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <div>
+          <dt>Lake Wallenpaupack room</dt>
+          <dd><a href="https://maps.google.com/?q=2575+Route+6+Suite+3+Hawley+PA+18427" target="_blank" rel="noopener">2575 Route 6, Hawley</a></dd>
+        </div>
+      </dl>
+      <dl class="hero-fact">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0L8 3z"/><path d="M12 13v7"/><path d="M9 21h6"/></svg>
+        <div>
+          <dt>Tasting rooms</dt>
+          <dd><a href="visit.html">Four across Pennsylvania</a></dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
 
-        <figure class="story-figure reveal d1">
-          <div class="frame">
-            <img src="assets/harvest.jpg" alt="A worker picking grapes by hand in a vineyard with mountains behind." loading="lazy" width="1400" height="933">
-          </div>
-          <figure class="inset">
-            <img src="assets/picking.jpg" alt="Close view of hands picking a bunch of green grapes from the vine." loading="lazy" width="900" height="600">
-            <figcaption>Picked by hand</figcaption>
-          </figure>
+<section class="facts" aria-label="Winery at a glance">
+  <div class="shell">
+    <dl class="fact">
+      <dt>The farm</dt>
+      <dd>Bradford County, in the mountains north of Rome and near Towanda.</dd>
+    </dl>
+    <dl class="fact">
+      <dt>The family</dt>
+      <dd>Owned and run by the Unis family. Steve and Jared lead the team.</dd>
+    </dl>
+    <dl class="fact">
+      <dt>The start</dt>
+      <dd>It began as a home winemaker more than 20 years ago.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="farm">
+  <div class="shell">
+    <div class="story-grid">
+      <div class="story-copy reveal">
+        <p class="eyebrow">The family</p>
+        <h2>A family farm in the mountains of Bradford County.</h2>
+        <p>Antler Ridge is a farm winery in Rome, Pennsylvania. The Unis family owns it and runs it. Steve and Jared are part of the team that tends the vines and makes the wine.</p>
+        <p>Grapes come from the farm and from partner vineyards across Pennsylvania. The family hand tends the vines all year, tests the fruit for ripeness, then picks by hand and processes it within hours.</p>
+        <p class="quote">&ldquo;Create the best wines and offer our customers the best experience possible when they visit any one of our stores.&rdquo;</p>
+        <p>The tasting room looks out on the mountains. The tank room has large windows onto the winery floor, so you can watch the wine being made while you taste it.</p>
+        <p class="signature">The Unis family</p>
+      </div>
+
+      <figure class="story-figure reveal d1">
+        <div class="frame">
+          <img src="assets/harvest.jpg" alt="A vineyard worker picking ripe grapes by hand on a hillside with mountains behind." loading="lazy" width="1400" height="935">
+        </div>
+        <figure class="inset">
+          <img src="assets/picking.jpg" alt="Close view of hands picking a bunch of green grapes from the vine." loading="lazy" width="900" height="596">
+          <figcaption>Picked by hand</figcaption>
         </figure>
-      </div>
+      </figure>
+    </div>
 
-      <div class="tank on-dark reveal">
-        <div class="tank-photo">
-          <img src="assets/tank-room.jpg" alt="Stainless steel fermentation tanks and oak barrels in a winery tank room." loading="lazy" width="1600" height="1067">
-        </div>
-        <div class="tank-copy">
-          <p class="eyebrow">The tank room</p>
-          <h3>See where the wine is made.</h3>
-          <p>Wine ferments in temperature controlled stainless steel tanks. Select wines then age in French and American oak barrels.</p>
-          <div class="steps">
-            <div class="step">
-              <span class="step-num">01</span>
-              <div>
-                <h4>Hand picked</h4>
-                <p>Grapes are tested for ripeness, then picked by hand.</p>
-              </div>
-            </div>
-            <div class="step">
-              <span class="step-num">02</span>
-              <div>
-                <h4>Temperature controlled</h4>
-                <p>Stainless steel tanks hold a steady temperature through fermentation.</p>
-              </div>
-            </div>
-            <div class="step">
-              <span class="step-num">03</span>
-              <div>
-                <h4>Oak aged</h4>
-                <p>Select wines rest in French and American oak.</p>
-              </div>
-            </div>
+    <div class="tank on-dark reveal">
+      <div class="tank-photo">
+        <img src="assets/tank-room.jpg" alt="Stainless steel fermentation tanks and oak barrels in a winery tank room." loading="lazy" width="1400" height="934">
+      </div>
+      <div class="tank-copy">
+        <p class="eyebrow">The tank room</p>
+        <h3>See where the wine is made.</h3>
+        <p>Wine ferments in electronically controlled stainless steel tanks. Select reds age in French and American oak barrels.</p>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <div><h4>Hand picked</h4><p>Grapes and fruit are picked by hand, after a test for ripeness.</p></div>
           </div>
-          <p class="tank-note">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15h18"/><path d="M8 4v11"/></svg>
-            Watch the whole room through the large windows in the tasting room.
-          </p>
+          <div class="step">
+            <span class="step-num">02</span>
+            <div><h4>Temperature controlled</h4><p>Stainless steel tanks hold a steady temperature through fermentation.</p></div>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <div><h4>Oak aged</h4><p>Select reds rest in French and American oak.</p></div>
+          </div>
         </div>
+        <p class="tank-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15h18"/><path d="M8 4v11"/></svg>
+          Watch the whole room through the large windows in the tasting room.
+        </p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section wine" id="wine">
-    <div class="shell">
-      <div class="wine-head">
-        <div class="sec-head reveal">
-          <p class="eyebrow">The wine</p>
-          <h2>Made here, from Pennsylvania grapes.</h2>
-        </div>
-        <p class="reveal d1">The list runs from dry to sweet, with fruit wines in between. Ask the tasting room what is pouring today.</p>
+<section class="section section--paper" id="wine">
+  <div class="shell">
+    <div class="wine-head">
+      <div class="sec-head reveal">
+        <p class="eyebrow">The wine</p>
+        <h2>Award winning, from Pennsylvania grapes.</h2>
       </div>
+      <p class="reveal d1">Eighteen wines, from dry to sweet, with fruit wines in between. Ask the tasting room what is open today.</p>
+    </div>
 
-      <div class="wine-body">
-        <figure class="wine-figure reveal">
-          <img src="assets/pouring.jpg" alt="A host pouring red wine into glasses at a tasting bar, with oak barrels behind." loading="lazy" width="1400" height="933">
-          <figcaption>Wine by the glass at the tasting bar</figcaption>
-        </figure>
+    <div class="wine-body">
+      <figure class="wine-figure reveal">
+        <img src="assets/pouring.jpg" alt="Red wine poured into a crystal glass against a dark background." loading="lazy" width="1400" height="933">
+        <figcaption>Wine by the glass at the tasting bar</figcaption>
+      </figure>
 
-        <div class="wine-copy reveal d1">
-          <div class="wine-list">
-            <article class="wine-item">
-              <span class="num">01</span>
-              <div>
-                <h3>Dry wines</h3>
-                <p>White and red wines with no sweetness. Fermented in temperature controlled stainless steel, with select lots aged in oak.</p>
-              </div>
-            </article>
-            <article class="wine-item">
-              <span class="num">02</span>
-              <div>
-                <h3>Semi sweet wines</h3>
-                <p>A touch of sweetness, in white and red. Easy to drink on a slow afternoon, or with cheese and crackers.</p>
-              </div>
-            </article>
-            <article class="wine-item">
-              <span class="num">03</span>
-              <div>
-                <h3>Sweet wines</h3>
-                <p>Our sweeter pours, including blends and a fruit forward sangria. Good for a party, or a slow afternoon.</p>
-              </div>
-            </article>
-            <article class="wine-item">
-              <span class="num">04</span>
-              <div>
-                <h3>Fruit wines</h3>
-                <p>From raspberry to peach and blackberry. Made for people who like a little fruit in the glass.</p>
-              </div>
-            </article>
-          </div>
-          <p class="wine-note">Wine by the glass at the tasting rooms. Bottles to take home. Call the farm at <a href="tel:+15702477222">(570) 247-7222</a> to ask what is open.</p>
+      <div class="wine-copy reveal d1">
+        <div class="wine-list">
+          <article class="wine-item">
+            <span class="num">01</span>
+            <div>
+              <h3>Dry wines</h3>
+              <p>Chardonnay, Fireside Classic, Chambourcin, Cabernet Sauvignon Vintners Reserve and Merlot.</p>
+            </div>
+          </article>
+          <article class="wine-item">
+            <span class="num">02</span>
+            <div>
+              <h3>Sweet wines</h3>
+              <p>Red Vixen, Diamond, Dragon Tail and Ashley Rose. Some of our most awarded pours.</p>
+            </div>
+          </article>
+          <article class="wine-item">
+            <span class="num">03</span>
+            <div>
+              <h3>Fruit wines</h3>
+              <p>Raspberry Bramble, Watermelon Madness and Blackberry Merlot.</p>
+            </div>
+          </article>
         </div>
-      </div>
-
-      <div class="extras">
-        <div class="extra reveal">
-          <span class="tag">For home winemakers</span>
-          <h3>Juice and supplies.</h3>
-          <p>A full line of home winemaking supplies: additives, yeast, test kits, carboys, bottles, corks and corkers. Fresh pressed juice arrives in the fall.</p>
-          <a href="https://antlerridgewinery.com/homewinemaking.php" target="_blank" rel="noopener">See the supplies
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-        <div class="extra is-dark on-dark reveal d1">
-          <span class="tag">From our cellar to your door</span>
-          <h3>We ship to PA and FL.</h3>
-          <p>Wine can be shipped to Pennsylvania and Florida residents. Ask at the tasting room, or read the steps before you order.</p>
-          <a href="https://antlerridgewinery.com/shipping.php" target="_blank" rel="noopener">Shipping details
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
+        <p class="wine-note">Call the farm at <a href="tel:+15702477222">(570) 247-7222</a> to ask what is open, or <a href="wine.html">see the full wine list</a>.</p>
+        <a class="btn btn-outline-dark" href="wine.html" style="margin-top:24px">All 18 wines and awards</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section visit" id="visit">
-    <div class="shell">
-      <div class="visit-head">
-        <div class="sec-head reveal">
-          <p class="eyebrow">Plan a visit</p>
-          <h2>Four tasting rooms. One family.</h2>
+<section class="section" id="food">
+  <div class="shell">
+    <div class="split">
+      <figure class="split-media reveal">
+        <img src="assets/pizza.jpg" alt="A pizza with ham, olives and tomatoes on a wooden board beside a glass of red wine." loading="lazy" width="1400" height="933">
+        <figcaption>Pizza from the kitchen at Rome</figcaption>
+      </figure>
+      <div class="split-copy reveal d1">
+        <p class="eyebrow">At the table</p>
+        <h2>Pizza, stromboli and kielbasa.</h2>
+        <p>Food is served at the Rome tasting room. Pizzas and stromboli come out of the kitchen hot, and the kielbasa recipe comes from Steve&rsquo;s family.</p>
+        <div class="menu-rows" style="margin-top:24px;max-width:420px">
+          <div class="menu-row"><span class="name">Plain pizza</span><span class="dots"></span><span class="price">$9.99</span></div>
+          <div class="menu-row"><span class="name">Supreme pizza</span><span class="dots"></span><span class="price">$13.49</span></div>
+          <div class="menu-row"><span class="name">Stromboli</span><span class="dots"></span><span class="price">$9.50</span></div>
         </div>
-        <p class="aside-note reveal d1">Start at the farm in Ulster for the tank room and the mountain view. Three more rooms are closer to home across the state.</p>
-      </div>
-
-      <div class="rooms">
-        <article class="room is-feature reveal">
-          <div class="room-photo">
-            <img src="assets/tasting-view.jpg" alt="Two empty wine glasses on a table, with a vineyard and mountains through the open door." loading="lazy" width="1400" height="933">
-            <span class="flag">The farm &middot; Tank room</span>
-          </div>
-          <div class="room-body">
-            <div class="room-top">
-              <div>
-                <h3>Rome</h3>
-                <span class="room-sub">Tasting room at the farm</span>
-              </div>
-              <span class="pill" id="romePill"><span class="status-dot" aria-hidden="true"></span><span id="romePillText">Open Wed to Sun</span></span>
-            </div>
-            <p class="room-addr"><a href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">37 Antler Ridge Ln, Ulster, PA 18850</a></p>
-            <a class="room-phone" href="tel:+15702477222">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-              (570) 247-7222
-            </a>
-            <ul class="hours" aria-label="Rome tasting room hours">
-              <li class="is-closed-row" data-day="1"><span class="d">Monday</span><span class="t">Closed</span></li>
-              <li class="is-closed-row" data-day="2"><span class="d">Tuesday</span><span class="t">Closed</span></li>
-              <li data-day="3"><span class="d">Wednesday</span><span class="t">11 am to 5 pm</span></li>
-              <li data-day="4"><span class="d">Thursday</span><span class="t">11 am to 8:45 pm</span></li>
-              <li data-day="5"><span class="d">Friday</span><span class="t">11 am to 8:45 pm</span></li>
-              <li data-day="6"><span class="d">Saturday</span><span class="t">11 am to 8:45 pm</span></li>
-              <li data-day="0"><span class="d">Sunday</span><span class="t">Noon to 4 pm</span></li>
-            </ul>
-            <p class="room-note">The tank room and the mountain view are here. Wine by the glass on the deck.</p>
-            <a class="room-link" href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">Directions
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <article class="room is-wide reveal">
-          <div class="room-body">
-            <div class="room-main">
-              <div class="room-top">
-                <div>
-                  <h3>Hawley</h3>
-                  <span class="room-sub">Tasting room</span>
-                </div>
-              </div>
-              <p class="room-addr"><a href="https://maps.google.com/?q=2575+Route+6+Suite+3+Hawley+PA+18427" target="_blank" rel="noopener">2575 Route 6, Suite 3<br>Hawley, PA 18427</a></p>
-              <a class="room-link" href="https://maps.google.com/?q=2575+Route+6+Suite+3+Hawley+PA+18427" target="_blank" rel="noopener">Directions
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-              </a>
-            </div>
-            <div class="call-block">
-              <span class="tag">Call for hours</span>
-              <a href="tel:+15702477222">(570) 247-7222</a>
-              <p>The main line answers from the farm in Rome.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="room reveal">
-          <div class="room-body">
-            <div class="room-top">
-              <div>
-                <h3>Honesdale</h3>
-                <span class="room-sub">Tasting room</span>
-              </div>
-            </div>
-            <p class="room-addr"><a href="https://maps.google.com/?q=654+W+Park+St+Honesdale+PA+18431" target="_blank" rel="noopener">654 W Park St<br>Honesdale, PA 18431</a></p>
-            <a class="room-phone" href="tel:+15702537878">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-              (570) 253-7878
-            </a>
-            <ul class="hours" aria-label="Honesdale tasting room hours">
-              <li class="is-closed-row" data-day="1"><span class="d">Monday</span><span class="t">Closed</span></li>
-              <li class="is-closed-row" data-day="2"><span class="d">Tuesday</span><span class="t">Closed</span></li>
-              <li class="is-closed-row" data-day="3"><span class="d">Wednesday</span><span class="t">Closed</span></li>
-              <li class="is-closed-row" data-day="4"><span class="d">Thursday</span><span class="t">Closed</span></li>
-              <li data-day="5"><span class="d">Friday</span><span class="t">Noon to 7 pm</span></li>
-              <li data-day="6"><span class="d">Saturday</span><span class="t">11 am to 7 pm</span></li>
-              <li class="is-closed-row" data-day="0"><span class="d">Sunday</span><span class="t">Closed</span></li>
-            </ul>
-            <a class="room-link" href="https://maps.google.com/?q=654+W+Park+St+Honesdale+PA+18431" target="_blank" rel="noopener">Directions
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <article class="room reveal">
-          <div class="room-body">
-            <div class="room-main">
-              <div class="room-top">
-                <div>
-                  <h3>Mertztown</h3>
-                  <span class="room-sub">Tasting room</span>
-                </div>
-              </div>
-              <p class="room-addr"><a href="https://maps.google.com/?q=951+State+St+Mertztown+PA+19539" target="_blank" rel="noopener">951 State St<br>Mertztown, PA 19539</a></p>
-              <a class="room-phone" href="tel:+16108990165">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-                (610) 899-0165
-              </a>
-            </div>
-            <ul class="hours" aria-label="Mertztown tasting room hours">
-              <li class="is-closed-row" data-day="1"><span class="d">Monday</span><span class="t">Closed</span></li>
-              <li class="is-closed-row" data-day="2"><span class="d">Tuesday</span><span class="t">Closed</span></li>
-              <li data-day="3"><span class="d">Wednesday</span><span class="t">11 am to 7 pm</span></li>
-              <li data-day="4"><span class="d">Thursday</span><span class="t">11 am to 7 pm</span></li>
-              <li data-day="5"><span class="d">Friday</span><span class="t">11 am to 8 pm</span></li>
-              <li data-day="6"><span class="d">Saturday</span><span class="t">11 am to 7 pm</span></li>
-              <li data-day="0"><span class="d">Sunday</span><span class="t">11 am to 4 pm</span></li>
-            </ul>
-            <a class="room-link" href="https://maps.google.com/?q=951+State+St+Mertztown+PA+19539" target="_blank" rel="noopener">Directions
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-        </article>
-      </div>
-
-      <div class="visit-foot">
-        <p>Hours can change on holidays. <strong>Call ahead before a long drive.</strong></p>
-        <a class="btn btn-outline-dark btn-sm" href="tel:+15702477222">Call the farm</a>
+        <a class="btn btn-wine" href="food.html">See the full menu</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="closing on-dark" aria-labelledby="closingTitle">
-    <div class="closing-media">
-      <img src="assets/barrels.jpg" alt="Rows of oak wine barrels in a dim, warm cellar." loading="lazy" width="1800" height="1200">
+<section class="section section--paper" id="visit">
+  <div class="shell">
+    <div class="sec-head sec-head--row">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Plan a visit</p>
+        <h2>Four tasting rooms. One family.</h2>
+        <p>The farm is in Rome, near Ulster and Towanda in Bradford County. The Hawley room sits on Route 6 at Lake Wallenpaupack in Wayne County. Honesdale is a short drive north in Wayne County, and Mertztown is in Berks County.</p>
+      </div>
+      <a class="btn btn-outline-dark reveal d1" href="visit.html">Hours and directions</a>
     </div>
-    <div class="frame-line" aria-hidden="true"></div>
-    <div class="shell">
-      <div class="closing-inner">
-        <p class="eyebrow">A table on the ridge</p>
-        <h2 id="closingTitle">Come taste the ridge.</h2>
-        <p>Tastings at the farm in Ulster, Wednesday to Sunday. Wine by the glass on the deck, with the mountains in view.</p>
-        <div class="closing-actions">
-          <a class="btn btn-gold" href="tel:+15702477222">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-            Call (570) 247-7222
-          </a>
-          <a class="btn btn-outline" href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">Get directions</a>
+
+    <div class="rooms">
+  <article class="room is-feature reveal">
+    <div class="room-photo">
+      <img src="assets/tasting-view.jpg" alt="Two empty wine glasses on a table with a vineyard and mountains beyond." loading="lazy" width="1400" height="933">
+      <span class="flag">The farm &middot; Tank room</span>
+    </div>
+    <div class="room-body">
+      <div class="room-top">
+        <div>
+          <h3>Rome</h3>
+          <span class="room-sub">Tasting room at the farm</span>
         </div>
-        <p class="closing-note">Four tasting rooms across Pennsylvania.</p>
+        <span class="pill" id="romePill"><span class="status-dot" aria-hidden="true"></span><span id="romePillText">Open Wed to Sun</span></span>
+      </div>
+      <p class="room-addr"><a href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">37 Antler Ridge Ln, Ulster, PA 18850</a></p>
+      <a class="room-phone" href="tel:+15702477222"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (570) 247-7222</a>
+      <ul class="hours" aria-label="Rome tasting room hours">
+        <li class="is-closed-row" data-day="1"><span class="d">Monday</span><span class="t">Closed</span></li>
+        <li class="is-closed-row" data-day="2"><span class="d">Tuesday</span><span class="t">Closed</span></li>
+        <li data-day="3"><span class="d">Wednesday</span><span class="t">11 am to 5 pm</span></li>
+        <li data-day="4"><span class="d">Thursday</span><span class="t">11 am to 8:45 pm</span></li>
+        <li data-day="5"><span class="d">Friday</span><span class="t">11 am to 8:45 pm</span></li>
+        <li data-day="6"><span class="d">Saturday</span><span class="t">11 am to 8:45 pm</span></li>
+        <li data-day="0"><span class="d">Sunday</span><span class="t">Noon to 4 pm</span></li>
+      </ul>
+      <p class="room-note">The tank room, the mountain view and the food menu are here. Wine by the glass on the deck.</p>
+      <a class="room-link" href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">Directions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+
+  <article class="room is-wide reveal">
+    <div class="room-body">
+      <div class="room-main">
+        <div class="room-top">
+          <div>
+            <h3>Hawley</h3>
+            <span class="room-sub">Antler Ridge at Lake Wallenpaupack</span>
+          </div>
+        </div>
+        <p class="room-addr"><a href="https://maps.google.com/?q=2575+Route+6+Suite+3+Hawley+PA+18427" target="_blank" rel="noopener">2575 Route 6, Suite 3<br>Hawley, PA 18427</a></p>
+        <a class="room-link" href="https://maps.google.com/?q=2575+Route+6+Suite+3+Hawley+PA+18427" target="_blank" rel="noopener">Directions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="call-block">
+        <span class="tag">Call for hours</span>
+        <a href="tel:+15702477222">(570) 247-7222</a>
+        <p>Our Lake Wallenpaupack tasting room in Wayne County. The main line answers from the farm in Rome.</p>
       </div>
     </div>
-  </section>
+  </article>
 
+  <article class="room reveal">
+    <div class="room-body">
+      <div class="room-top">
+        <div>
+          <h3>Honesdale</h3>
+          <span class="room-sub">Tasting room</span>
+        </div>
+      </div>
+      <p class="room-addr"><a href="https://maps.google.com/?q=654+W+Park+St+Honesdale+PA+18431" target="_blank" rel="noopener">654 W Park St (Route 6)<br>Honesdale, PA 18431</a></p>
+      <a class="room-phone" href="tel:+15702537878"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (570) 253-7878</a>
+      <ul class="hours" aria-label="Honesdale tasting room hours">
+        <li class="is-closed-row" data-day="1"><span class="d">Monday</span><span class="t">Closed</span></li>
+        <li class="is-closed-row" data-day="2"><span class="d">Tuesday</span><span class="t">Closed</span></li>
+        <li class="is-closed-row" data-day="3"><span class="d">Wednesday</span><span class="t">Closed</span></li>
+        <li class="is-closed-row" data-day="4"><span class="d">Thursday</span><span class="t">Closed</span></li>
+        <li data-day="5"><span class="d">Friday</span><span class="t">Noon to 7 pm</span></li>
+        <li data-day="6"><span class="d">Saturday</span><span class="t">11 am to 7 pm</span></li>
+        <li class="is-closed-row" data-day="0"><span class="d">Sunday</span><span class="t">Closed</span></li>
+      </ul>
+      <p class="room-note">On Route 6 in Honesdale, Wayne County. Kielbasa is sold here.</p>
+      <a class="room-link" href="https://maps.google.com/?q=654+W+Park+St+Honesdale+PA+18431" target="_blank" rel="noopener">Directions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+
+  <article class="room reveal">
+    <div class="room-body">
+      <div class="room-top">
+        <div>
+          <h3>Mertztown</h3>
+          <span class="room-sub">Tasting room</span>
+        </div>
+      </div>
+      <p class="room-addr"><a href="https://maps.google.com/?q=951+State+St+Mertztown+PA+19539" target="_blank" rel="noopener">951 State St<br>Mertztown, PA 19539</a></p>
+      <a class="room-phone" href="tel:+16108990165"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (610) 899-0165</a>
+      <ul class="hours" aria-label="Mertztown tasting room hours">
+        <li class="is-closed-row" data-day="1"><span class="d">Monday</span><span class="t">Closed</span></li>
+        <li class="is-closed-row" data-day="2"><span class="d">Tuesday</span><span class="t">Closed</span></li>
+        <li data-day="3"><span class="d">Wednesday</span><span class="t">11 am to 7 pm</span></li>
+        <li data-day="4"><span class="d">Thursday</span><span class="t">11 am to 7 pm</span></li>
+        <li data-day="5"><span class="d">Friday</span><span class="t">11 am to 8 pm</span></li>
+        <li data-day="6"><span class="d">Saturday</span><span class="t">11 am to 7 pm</span></li>
+        <li data-day="0"><span class="d">Sunday</span><span class="t">11 am to 4 pm</span></li>
+      </ul>
+      <p class="room-note">On State Street in Mertztown, Berks County, near Topton.</p>
+      <a class="room-link" href="https://maps.google.com/?q=951+State+St+Mertztown+PA+19539" target="_blank" rel="noopener">Directions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+</div>
+
+    <div class="visit-foot">
+      <p>Hours can change on holidays. <strong>Call ahead before a long drive.</strong></p>
+      <a class="btn btn-outline-dark btn-sm" href="tel:+15702477222">Call the farm</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="more">
+  <div class="shell">
+    <div class="sec-head reveal">
+      <p class="eyebrow">More at the ridge</p>
+      <h2>Classes, supplies and custom labels.</h2>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3h8v4l-2 3v9a2 2 0 0 1-4 0v-9L8 7V3z"/><path d="M8 7h8"/><path d="M12 14v4"/></svg></span>
+        <h3>Events</h3>
+        <p>Home winemaking classes, beginner tastings, meet the winemaker and private groups at the Rome room.</p>
+        <a class="card-link" href="events.html">See events <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="card reveal d1">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v4l-4 4v7l-2 3-2-3v-7L6 7V3z"/><path d="M9 21h6"/><path d="M9 7h6"/></svg></span>
+        <h3>Home winemaking</h3>
+        <p>Supplies and juice for home winemakers, at each store. Fresh grapes and juice arrive every fall.</p>
+        <a class="card-link" href="supplies.html">See supplies <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="card reveal d2">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 13.4 11 3.8H4v7l9.6 9.6a2 2 0 0 0 2.8 0l4.2-4.2a2 2 0 0 0 0-2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></span>
+        <h3>Custom labels</h3>
+        <p>Labels for weddings, holidays and corporate gifts, printed on their own labeling equipment.</p>
+        <a class="card-link" href="supplies.html#labels">See labels <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="closing on-dark" aria-labelledby="closingTitle">
+  <div class="closing-media">
+    <img src="assets/barrels.jpg" alt="Rows of oak wine barrels in a warm, dim cellar." loading="lazy" width="1400" height="2100">
+  </div>
+  <div class="frame-line" aria-hidden="true"></div>
+  <div class="shell">
+    <div class="closing-inner">
+      <p class="eyebrow">A table on the ridge</p>
+      <h2 id="closingTitle">Come taste the ridge.</h2>
+      <p>Tastings at the farm in Rome, near Ulster. Wine by the glass on the deck, with the mountains in view.</p>
+      <div class="closing-actions">
+        <a class="btn btn-gold" href="tel:+15702477222">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (570) 247-7222
+        </a>
+        <a class="btn btn-outline" href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="closing-note">Four tasting rooms across Pennsylvania.</p>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
   <div class="shell">
     <div class="footer-top">
       <div>
-        <div class="footer-brand">
-          <svg viewBox="0 0 48 48" width="34" height="34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-            <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M24 40V25"/>
-              <path d="M23 31c-4.2.4-7.2-2-8.2-5.2 4.2-.6 7.2 1.7 8.2 5.2Z"/>
-              <path d="M23 26c-3.6-.9-5.5-3.6-5-6.9 3.6.9 5.5 3.6 5 6.9Z"/>
-              <path d="M23 20.4c-2.8-1.5-4-4.3-3.2-7.2 2.9 1.3 4.1 4.1 3.2 7.2Z"/>
-              <path d="M25 31c4.2.4 7.2-2 8.2-5.2-4.2-.6-7.2 1.7-8.2 5.2Z"/>
-              <path d="M25 26c3.6-.9 5.5-3.6 5-6.9-3.6.9-5.5 3.6-5 6.9Z"/>
-              <path d="M25 20.4c2.8-1.5 4-4.3 3.2-7.2-2.9 1.3-4.1 4.1-3.2 7.2Z"/>
-              <path d="M17 41h14"/>
-            </g>
-          </svg>
-          <span>Antler Ridge</span>
-        </div>
-        <p class="footer-blurb">Farm winery in Bradford County, Pennsylvania. Owned and run by the Unis family.</p>
+        <div class="footer-brand"><span>Antler Ridge</span></div>
+        <p class="footer-blurb">Family farm winery in Bradford County, Pennsylvania. Tasting rooms in Rome, Hawley at Lake Wallenpaupack, Honesdale and Mertztown.</p>
       </div>
 
       <div class="footer-col">
         <h3>Tasting rooms</h3>
         <ul>
           <li><a href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">Rome &middot; Ulster</a></li>
-          <li><a href="https://maps.google.com/?q=2575+Route+6+Suite+3+Hawley+PA+18427" target="_blank" rel="noopener">Hawley</a></li>
+          <li><a href="https://maps.google.com/?q=2575+Route+6+Suite+3+Hawley+PA+18427" target="_blank" rel="noopener">Hawley &middot; Lake Wallenpaupack</a></li>
           <li><a href="https://maps.google.com/?q=654+W+Park+St+Honesdale+PA+18431" target="_blank" rel="noopener">Honesdale</a></li>
           <li><a href="https://maps.google.com/?q=951+State+St+Mertztown+PA+19539" target="_blank" rel="noopener">Mertztown</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="wine.html">Wine list</a></li>
+          <li><a href="food.html">Food menu</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="supplies.html">Home winemaking</a></li>
+          <li><a href="visit.html">Hours and directions</a></li>
         </ul>
       </div>
 
@@ -1037,18 +665,8 @@
         <ul>
           <li><a href="tel:+15702477222">Rome: (570) 247-7222</a></li>
           <li><a href="tel:+16108990165">Mertztown: (610) 899-0165</a></li>
-          <li><a href="mailto:antlerridge@epix.net">antlerridge@epix.net</a></li>
-          <li><a href="https://www.facebook.com/antler.winery/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="mailto:AntlerRidge@epix.net">AntlerRidge@epix.net</a></li>
           <li><a href="https://www.instagram.com/antlerridgewinery/" target="_blank" rel="noopener">Instagram</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3>Good to know</h3>
-        <ul>
-          <li><p>Wine by the glass and bottles to go</p></li>
-          <li><p>Home winemaking supplies and juice</p></li>
-          <li><p>Ships to PA and FL residents</p></li>
         </ul>
       </div>
     </div>
@@ -1063,127 +681,10 @@
 
 <div class="mobile-bar">
   <a class="btn btn-gold" href="tel:+15702477222">Call the farm</a>
-  <a class="btn btn-outline-dark" href="https://maps.google.com/?q=37+Antler+Ridge+Ln+Ulster+PA+18850" target="_blank" rel="noopener">Directions</a>
+  <a class="btn btn-outline-dark" href="visit.html">Plan a visit</a>
 </div>
 
-<script>
-  (function(){
-    var header = document.getElementById('siteHeader');
-    var navToggle = document.getElementById('navToggle');
-    var nav = document.getElementById('siteNav');
 
-    function onScroll(){
-      if(window.scrollY > 12){ header.classList.add('is-scrolled'); }
-      else{ header.classList.remove('is-scrolled'); }
-    }
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive:true });
-
-    if(navToggle && nav){
-      navToggle.addEventListener('click', function(){
-        var open = nav.classList.toggle('is-open');
-        navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-        navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-      });
-      nav.querySelectorAll('a').forEach(function(link){
-        link.addEventListener('click', function(){
-          nav.classList.remove('is-open');
-          navToggle.setAttribute('aria-expanded','false');
-          navToggle.setAttribute('aria-label','Open menu');
-        });
-      });
-    }
-
-    /* Rome tasting room hours, in Eastern time */
-    var SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-    var LONG = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-    var OPEN = {
-      0: [12 * 60, 16 * 60],
-      3: [11 * 60, 17 * 60],
-      4: [11 * 60, 20 * 60 + 45],
-      5: [11 * 60, 20 * 60 + 45],
-      6: [11 * 60, 20 * 60 + 45]
-    };
-
-    function pretty(minutes){
-      var h = Math.floor(minutes / 60);
-      var m = minutes % 60;
-      var suffix = h >= 12 ? 'pm' : 'am';
-      var hour = h % 12;
-      if(hour === 0){ hour = 12; }
-      return hour + (m ? ':' + (m < 10 ? '0' + m : m) : '') + ' ' + suffix;
-    }
-
-    var now;
-    try{
-      var parts = new Intl.DateTimeFormat('en-US',{
-        timeZone:'America/New_York', weekday:'short', hour:'numeric', minute:'numeric', hourCycle:'h23'
-      }).formatToParts(new Date());
-      var map = {};
-      parts.forEach(function(p){ map[p.type] = p.value; });
-      var day = SHORT.indexOf(map.weekday);
-      if(day === -1){ return; }
-      now = { day:day, minutes: parseInt(map.hour,10) * 60 + parseInt(map.minute,10) };
-    }catch(e){ return; }
-
-    var today = OPEN[now.day];
-    var isOpen = !!today && now.minutes >= today[0] && now.minutes < today[1];
-    var heroText = document.getElementById('heroStatusText');
-    var heroWrap = document.getElementById('heroStatus');
-    var pill = document.getElementById('romePill');
-    var pillText = document.getElementById('romePillText');
-
-    function nextOpen(){
-      for(var i = 0; i <= 7; i++){
-        var d = (now.day + i) % 7;
-        if(!OPEN[d]){ continue; }
-        if(i === 0 && now.minutes >= OPEN[d][0]){ continue; }
-        var label = i === 0 ? 'today' : LONG[d];
-        return { label: label, open: OPEN[d][0] };
-      }
-      return null;
-    }
-
-    if(isOpen){
-      if(heroText){ heroText.textContent = 'Open now, until ' + pretty(today[1]); }
-      if(heroWrap){ heroWrap.classList.remove('is-closed'); }
-      if(pillText){ pillText.textContent = 'Open now'; }
-      if(pill){ pill.classList.remove('is-closed'); }
-    }else{
-      var next = nextOpen();
-      var heroMsg = next ? 'Closed now. Opens ' + next.label + ' at ' + pretty(next.open) + '.' : 'Open Wednesday to Sunday.';
-      var pillMsg = next ? 'Opens ' + (next.label === 'today' ? 'today' : next.label) : 'Closed';
-      if(heroText){ heroText.textContent = heroMsg; }
-      if(heroWrap){ heroWrap.classList.add('is-closed'); }
-      if(pillText){ pillText.textContent = pillMsg; }
-      if(pill){ pill.classList.add('is-closed'); }
-    }
-
-    document.querySelectorAll('.hours li[data-day]').forEach(function(row){
-      if(row.classList.contains('is-closed-row')){ return; }
-      if(parseInt(row.getAttribute('data-day'),10) === now.day){
-        row.classList.add('is-today');
-        row.setAttribute('aria-current','date');
-      }
-    });
-
-    /* gentle reveal */
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var items = document.querySelectorAll('.reveal');
-    if(reduce || !('IntersectionObserver' in window)){
-      items.forEach(function(el){ el.classList.add('in'); });
-      return;
-    }
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if(entry.isIntersecting){
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin:'0px 0px -8% 0px', threshold:0.08 });
-    items.forEach(function(el){ io.observe(el); });
-  })();
-</script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
