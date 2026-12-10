@@ -1526,5 +1526,13 @@
     "category": "Plant Nursery",
     "region": "Brooklyn",
     "added": "2026-10-05"
+  },
+  {
+    "slug": "a-taste-of-puerto-rico-honesdale",
+    "name": "A Taste of Puerto Rico",
+    "location": "Honesdale, PA",
+    "category": "Puerto Rican Restaurant",
+    "region": "Wallenpaupack",
+    "added": "2026-12-10"
   }
 ]
