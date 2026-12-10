@@ -1,5 +1,14 @@
 [
   {
+    "slug": "antler-ridge-winery",
+    "name": "Antler Ridge Winery",
+    "title": "Antler Ridge Winery",
+    "location": "Ulster, PA",
+    "category": "Winery & Tasting Room",
+    "region": "Wallenpaupack",
+    "added": "2026-12-10"
+  },
+  {
     "slug": "tri-state-appliance-port-jervis",
     "name": "Tri State Appliance",
     "location": "Port Jervis, NY",
