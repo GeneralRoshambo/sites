@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Paupack Watering Hole. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Bar: photo 6761501. Burger: photo 1639557. Wings: photo 30146241.
+     Pulled pork: photo 33706247. Deck: photo 18205621. Ribs: photo 32083394. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171310">
+<title>Paupack Watering Hole | Pub and Restaurant in Hawley, PA</title>
+<meta name="description" content="Paupack Watering Hole is a pub and restaurant at 153 Welwood Ave in Hawley, PA. Cheesesteaks, wings, burgers, beer, wine, and cocktails, with an outdoor deck, trivia night, and live music. Call (570) 390-8633.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='22' fill='%23F0B45C'/%3E%3Cpath d='M15 12h12v20a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3z' fill='none' stroke='%23231A13' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M27 17h3a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-3' fill='none' stroke='%23231A13' stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#241C15;
+    --ink-soft:#57493C;
+    --cream:#F7F0E4;
+    --cream-deep:#EFE3D0;
+    --paper:#FFFBF4;
+    --char:#171310;
+    --char-2:#211A14;
+    --wood:#3B2B1E;
+    --amber:#F0B45C;
+    --amber-bright:#FFC97A;
+    --amber-ink:#8A4E0C;
+    --line:#E1D2BA;
+    --line-dark:rgba(240,180,92,.18);
+    --cream-soft:rgba(247,240,228,.78);
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:4px;
+    --header-h:76px;
+    --shadow:0 24px 60px -32px rgba(23,19,16,.55);
+
+    --font-body:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+
+    --fs-hero:clamp(2.85rem,6.6vw,4.9rem);
+    --fs-h2:clamp(2rem,4.2vw,3.15rem);
+    --fs-h3:1.375rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.6vw,1.22rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.72rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 16px);-webkit-text-size-adjust:100%;}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:800;
+    line-height:1;
+    letter-spacing:.005em;
+    text-transform:uppercase;
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:.88;}
+  h2{font-size:var(--fs-h2);line-height:.98;}
+  h3{font-size:var(--fs-h3);line-height:1.1;letter-spacing:.015em;}
+  p{max-width:64ch;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--amber);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+  .on-cream a:focus-visible,.on-cream button:focus-visible{outline-color:var(--amber-ink);}
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+  }
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--amber);color:var(--char);font-weight:600;
+    padding:14px 22px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin:0 auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  main{display:block;}
+  section[id]{scroll-margin-top:calc(var(--header-h) + 12px);}
+
+  .section{padding-block:clamp(56px,8.5vw,96px);}
+  .on-dark{background:var(--char);color:var(--cream);}
+  .on-dark h2,.on-dark h3{color:var(--cream);}
+  .on-cream{background:var(--cream);}
+  .on-paper{background:var(--paper);}
+
+  .eyebrow{
+    display:block;
+    font-family:var(--font-body);
+    font-size:var(--fs-eyebrow);
+    font-weight:600;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--amber-ink);
+    margin-bottom:var(--s3);
+  }
+  .on-dark .eyebrow{color:var(--amber);}
+
+  .section-head{max-width:640px;margin-bottom:clamp(32px,5vw,48px);}
+  .section-head p{
+    color:var(--ink-soft);
+    margin-top:var(--s4);
+    font-size:var(--fs-lead);
+    line-height:1.6;
+  }
+  .on-dark .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:0 26px;
+    border:1px solid transparent;border-radius:var(--radius);
+    font-family:var(--font-head);font-weight:700;font-size:1.08rem;
+    letter-spacing:.075em;text-transform:uppercase;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-primary{background:var(--amber);color:#20170F;border-color:var(--amber);}
+  .btn-primary:hover{background:var(--amber-bright);border-color:var(--amber-bright);}
+  .btn-ghost{background:transparent;color:var(--cream);border-color:rgba(247,240,228,.4);}
+  .btn-ghost:hover{background:rgba(247,240,228,.1);border-color:var(--cream);}
+  .btn-dark{background:var(--char);color:var(--cream);border-color:var(--char);}
+  .btn-dark:hover{background:var(--wood);border-color:var(--wood);}
+  .btn-outline{background:transparent;color:var(--ink);border-color:#C7B393;}
+  .btn-outline:hover{background:var(--cream-deep);border-color:var(--ink);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(21,17,14,.95);
+    border-bottom:1px solid rgba(240,180,92,.16);
+  }
+  @supports (backdrop-filter:blur(8px)){
+    .site-head{background:rgba(21,17,14,.88);backdrop-filter:blur(10px);}
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s4);min-height:var(--header-h);
+  }
+  .brand{
+    display:flex;align-items:center;gap:12px;
+    min-height:48px;text-decoration:none;color:var(--cream);
+  }
+  .brand-mark{width:44px;height:44px;flex:none;}
+  .brand-text{display:block;line-height:1;}
+  .brand-name{
+    display:block;
+    font-family:var(--font-head);font-weight:800;
+    font-size:1.35rem;letter-spacing:.06em;line-height:1;
+  }
+  .brand-sub{
+    display:block;margin-top:5px;
+    font-size:.58rem;font-weight:500;letter-spacing:.29em;
+    text-transform:uppercase;color:var(--amber);
+  }
+  .nav-links{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 12px;border-radius:2px;
+    color:rgba(247,240,228,.8);font-size:.9rem;font-weight:500;
+    text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--cream);background:rgba(247,240,228,.07);}
+  .nav-call{
+    display:inline-flex;align-items:center;gap:8px;
+    min-height:44px;padding:0 18px;border-radius:var(--radius);
+    background:var(--amber);color:#20170F;
+    font-family:var(--font-head);font-weight:700;font-size:1rem;
+    letter-spacing:.05em;text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .nav-call:hover{background:var(--amber-bright);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;isolation:isolate;
+    display:flex;align-items:flex-end;
+    min-height:min(86vh,740px);
+    background:var(--char);
+    color:var(--cream);
+    overflow:hidden;
+  }
+  .hero-img{
+    position:absolute;inset:0;z-index:-2;
+    width:100%;height:100%;object-fit:cover;object-position:center 55%;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      linear-gradient(90deg,rgba(14,11,9,.88) 0%,rgba(14,11,9,.62) 45%,rgba(14,11,9,.16) 100%),
+      linear-gradient(0deg,rgba(14,11,9,.9) 0%,rgba(14,11,9,.12) 55%,rgba(14,11,9,.3) 100%);
+  }
+  .hero-inner{padding-block:clamp(56px,9vw,104px);max-width:760px;}
+  .hero .eyebrow{color:var(--amber);margin-bottom:var(--s3);}
+  .hero h1{
+    margin-bottom:var(--s4);
+    text-shadow:0 2px 24px rgba(0,0,0,.28);
+  }
+  .hero-promise{
+    font-size:var(--fs-lead);
+    color:rgba(247,240,228,.92);
+    max-width:34ch;
+    line-height:1.55;
+    text-wrap:pretty;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5);}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:12px 32px;
+    margin-top:var(--s6);padding-top:var(--s4);
+    border-top:1px solid rgba(247,240,228,.22);
+    font-size:var(--fs-small);color:rgba(247,240,228,.82);
+    max-width:none;
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:9px;}
+  .hero-meta svg{flex:none;color:var(--amber);}
+  .status-dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--amber);flex:none;
+    box-shadow:0 0 0 3px rgba(240,180,92,.2);
+  }
+
+  /* ---------- story ---------- */
+  .story-grid{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:clamp(32px,6vw,80px);align-items:center;
+  }
+  .story-copy p + p{margin-top:var(--s3);}
+  .story-copy p{color:var(--ink-soft);font-size:1.03rem;}
+  .story-copy h2{max-width:16ch;margin-bottom:var(--s4);}
+  .story-media{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);}
+  .shot{overflow:hidden;border-radius:var(--radius);background:var(--cream-deep);box-shadow:var(--shadow);}
+  .shot img{width:100%;height:100%;object-fit:cover;}
+  .shot-wide{grid-column:1 / -1;aspect-ratio:16/9;}
+  .shot-tall{aspect-ratio:4/5;}
+
+  .facts{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:var(--s4);margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line);
+  }
+  .facts dt{
+    font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--amber-ink);font-weight:600;margin-bottom:6px;
+  }
+  .facts dd{
+    font-family:var(--font-head);font-weight:700;font-size:1.28rem;
+    line-height:1.05;text-transform:uppercase;letter-spacing:.015em;
+    color:var(--ink);
+  }
+
+  /* ---------- menu ---------- */
+  .menu-grid{
+    display:grid;grid-template-columns:.85fr 1.15fr;
+    gap:clamp(32px,6vw,72px);align-items:start;
+  }
+  .menu-media{position:sticky;top:calc(var(--header-h) + 24px);}
+  .menu-photo{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .menu-photo img{aspect-ratio:4/5;width:100%;object-fit:cover;}
+  .menu-note{
+    position:absolute;left:var(--s3);right:var(--s3);bottom:var(--s3);
+    background:rgba(23,19,16,.94);
+    border-left:3px solid var(--amber);
+    padding:var(--s3) var(--s4);border-radius:2px;
+    color:var(--cream);
+  }
+  .menu-note strong{
+    display:block;font-family:var(--font-head);font-weight:800;
+    font-size:1.18rem;letter-spacing:.04em;text-transform:uppercase;
+    margin-bottom:2px;
+  }
+  .menu-note span{font-size:.83rem;color:rgba(247,240,228,.8);}
+
+  .menu-groups{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5) var(--s6);}
+  .menu-group{padding-top:var(--s3);border-top:2px solid var(--ink);}
+  .menu-group-head{display:flex;align-items:baseline;gap:10px;margin-bottom:var(--s2);}
+  .menu-num{
+    font-family:var(--font-head);font-weight:700;font-size:.82rem;
+    letter-spacing:.08em;color:var(--amber-ink);
+  }
+  .menu-group h3{font-size:1.32rem;line-height:1;}
+  .menu-items li{
+    display:flex;align-items:baseline;gap:12px;
+    padding:11px 0;border-bottom:1px solid var(--line);
+    font-size:1rem;color:var(--ink);
+  }
+  .menu-items li::before{
+    content:"";width:5px;height:5px;flex:none;
+    background:var(--amber-ink);border-radius:50%;
+    transform:translateY(-1px);
+  }
+  .menu-items li:last-child{border-bottom:0;}
+  .menu-foot{
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);
+    font-size:var(--fs-small);color:var(--ink-soft);
+  }
+  .menu-foot a{
+    font-weight:600;color:var(--amber-ink);
+    text-decoration:underline;text-underline-offset:3px;
+    min-height:44px;display:inline-flex;align-items:center;
+  }
+
+  /* ---------- hours ---------- */
+  .hours-grid{
+    display:grid;grid-template-columns:.85fr 1.15fr;
+    gap:clamp(32px,6vw,80px);align-items:start;
+  }
+  .hours-aside p{color:var(--cream-soft);margin-top:var(--s4);}
+  .hours-aside .btn{margin-top:var(--s5);}
+  .hours-table-wrap{position:relative;}
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table caption{text-align:left;}
+  .hours-table th,.hours-table td{
+    padding:17px 0;border-bottom:1px solid var(--line-dark);
+    font-size:1.03rem;font-weight:400;
+  }
+  .hours-table th{
+    text-align:left;color:var(--cream);font-weight:600;
+    letter-spacing:.02em;
+  }
+  .hours-table td{
+    text-align:right;color:rgba(247,240,228,.8);
+    font-variant-numeric:tabular-nums;
+  }
+  .hours-table tr:last-child th,.hours-table tr:last-child td{border-bottom:0;}
+  .hours-table tr.is-closed td{color:rgba(247,240,228,.5);}
+  .hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--amber);}
+  .hours-table tr.is-today th .today-pill{
+    display:inline-block;margin-left:10px;
+    font-family:var(--font-body);font-size:.62rem;font-weight:600;
+    letter-spacing:.12em;text-transform:uppercase;
+    color:#20170F;background:var(--amber);
+    padding:2px 7px;border-radius:100px;
+    transform:translateY(-1px);
+  }
+  .hours-note{
+    margin-top:var(--s4);font-size:var(--fs-small);
+    color:rgba(247,240,228,.62);
+  }
+
+  /* ---------- deck ---------- */
+  .deck-grid{
+    display:grid;grid-template-columns:1fr .82fr;
+    gap:clamp(32px,6vw,80px);align-items:center;
+  }
+  .deck-copy p{color:var(--ink-soft);margin-top:var(--s4);}
+  .deck-link{
+    display:inline-flex;align-items:center;gap:9px;
+    min-height:48px;margin-top:var(--s4);
+    font-weight:600;color:var(--amber-ink);
+    text-decoration:none;border-bottom:1px solid rgba(138,78,12,.35);
+  }
+  .deck-link:hover{color:var(--ink);border-color:var(--ink);}
+  .deck-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .deck-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;}
+
+  .amenities{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:var(--s4);margin-top:clamp(32px,5vw,56px);
+  }
+  .amenity{
+    background:var(--paper);border:1px solid var(--line);
+    border-radius:var(--radius);padding:var(--s5) var(--s4);
+  }
+  .amenity .icon{
+    width:44px;height:44px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--cream-deep);color:var(--amber-ink);
+    margin-bottom:var(--s3);
+  }
+  .amenity h3{font-size:1.28rem;margin-bottom:var(--s2);}
+  .amenity p{font-size:.95rem;color:var(--ink-soft);line-height:1.6;}
+
+  /* ---------- location ---------- */
+  .loc-grid{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:clamp(32px,6vw,80px);align-items:start;
+  }
+  .loc-copy p{color:var(--cream-soft);margin-top:var(--s4);}
+  .loc-card{
+    background:var(--char-2);
+    border:1px solid var(--line-dark);
+    border-radius:var(--radius);
+    padding:clamp(24px,4vw,40px);
+  }
+  .loc-row{
+    display:flex;align-items:flex-start;gap:var(--s3);
+    padding:var(--s3) 0;border-bottom:1px solid rgba(247,240,228,.1);
+  }
+  .loc-row:first-child{padding-top:0;}
+  .loc-row svg{flex:none;color:var(--amber);margin-top:4px;}
+  .loc-label{
+    display:block;font-size:.66rem;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:rgba(247,240,228,.55);margin-bottom:4px;
+  }
+  .loc-value{color:var(--cream);font-size:1rem;line-height:1.55;}
+  .loc-value a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--cream);text-decoration:underline;
+    text-underline-offset:3px;text-decoration-color:rgba(240,180,92,.6);
+  }
+  .loc-value a:hover{color:var(--amber);}
+  .loc-actions{
+    display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5);
+  }
+  .loc-actions .btn{flex:1 1 200px;}
+
+  /* ---------- call band ---------- */
+  .call-band{
+    background:var(--amber);
+    color:#20170F;
+    padding-block:clamp(48px,7vw,80px);
+  }
+  .call-inner{
+    display:flex;flex-wrap:wrap;align-items:center;
+    justify-content:space-between;gap:var(--s5);
+  }
+  .call-inner h2{font-size:clamp(2.1rem,5vw,3.6rem);max-width:20ch;color:#20170F;}
+  .call-inner .eyebrow{color:#5C3405;margin-bottom:var(--s2);}
+  .call-phone{
+    display:inline-flex;align-items:center;gap:12px;
+    min-height:56px;margin-top:var(--s3);
+    font-family:var(--font-head);font-weight:800;
+    font-size:clamp(1.9rem,4vw,2.8rem);line-height:1;
+    letter-spacing:.02em;color:#20170F;text-decoration:none;
+    border-bottom:3px solid rgba(32,23,15,.35);
+  }
+  .call-address{font-size:.92rem;line-height:1.6;color:#4A2E0E;max-width:none;}
+  .call-actions{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s3);}
+
+  /* ---------- footer ---------- */
+  .site-footer{
+    background:#100D0A;color:var(--cream);
+    padding-block:clamp(48px,6vw,72px) var(--s5);
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr;
+    gap:var(--s6);
+  }
+  .footer-brand{display:flex;align-items:center;gap:12px;min-height:48px;text-decoration:none;color:var(--cream);}
+  .footer-brand .brand-mark{width:40px;height:40px;}
+  .footer-blurb{margin-top:var(--s3);color:rgba(247,240,228,.66);font-size:.95rem;max-width:34ch;}
+  .footer-col h3{
+    font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--amber);font-family:var(--font-body);font-weight:600;
+    margin-bottom:var(--s2);
+  }
+  .footer-col a,.footer-col p{
+    display:inline-flex;align-items:center;
+    min-height:44px;color:rgba(247,240,228,.82);
+    font-size:.95rem;text-decoration:none;line-height:1.4;
+  }
+  .footer-col li{display:block;}
+  .footer-col a:hover{color:var(--amber);text-decoration:underline;text-underline-offset:3px;}
+  .footer-col p{color:rgba(247,240,228,.66);}
+  .footer-hours li{
+    display:flex;justify-content:space-between;gap:var(--s3);
+    font-size:.92rem;color:rgba(247,240,228,.72);
+    padding:5px 0;
+  }
+  .footer-hours li span:last-child{color:rgba(247,240,228,.92);}
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:var(--s3);margin-top:var(--s6);padding-top:var(--s4);
+    border-top:1px solid rgba(247,240,228,.14);
+    font-size:.82rem;color:rgba(247,240,228,.5);
+  }
+  .footer-bottom a{color:rgba(247,240,228,.7);text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px;}
+  .footer-bottom a:hover{color:var(--amber);}
+
+  /* ---------- mobile call bar ---------- */
+  .mobile-bar{display:none;}
+
+  @media (max-width:980px){
+    .nav-links{display:none;}
+    .nav-call{display:none;}
+    .story-grid,.menu-grid,.hours-grid,.deck-grid,.loc-grid{grid-template-columns:1fr;}
+    .menu-media{position:static;}
+    .menu-photo img{aspect-ratio:16/10;}
+    .deck-photo{order:-1;}
+    .deck-photo img{aspect-ratio:16/10;}
+    .story-grid .story-media{margin-top:var(--s2);}
+    .facts{gap:var(--s3);}
+    .amenities{grid-template-columns:1fr 1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .footer-brand-col{grid-column:1 / -1;}
+  }
+
+  @media (max-width:860px){
+    .mobile-bar{
+      display:grid;grid-template-columns:1.35fr 1fr;gap:10px;
+      position:fixed;left:0;right:0;bottom:0;z-index:60;
+      background:rgba(21,17,14,.97);
+      border-top:1px solid rgba(240,180,92,.24);
+      padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    }
+    .mobile-bar a{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      min-height:50px;border-radius:var(--radius);
+      font-family:var(--font-head);font-weight:700;font-size:1.02rem;
+      letter-spacing:.06em;text-transform:uppercase;text-decoration:none;
+    }
+    .mobile-bar .bar-call{background:var(--amber);color:#20170F;}
+    .mobile-bar .bar-map{
+      background:transparent;color:var(--cream);
+      border:1px solid rgba(247,240,228,.35);
+    }
+    body{padding-bottom:82px;}
+  }
+
+  @media (max-width:640px){
+    .brand-mark{width:38px;height:38px;}
+    .brand-name{font-size:1.18rem;}
+    .brand-sub{font-size:.52rem;letter-spacing:.23em;}
+    .hero{min-height:0;}
+    .hero-inner{padding-block:var(--s7) var(--s6);}
+    .hero h1{font-size:clamp(2.6rem,12.5vw,3.4rem);}
+    .hero-meta{margin-top:var(--s5);gap:10px 20px;}
+    .hero-actions .btn{flex:1 1 auto;}
+    .facts{grid-template-columns:1fr;gap:var(--s3);}
+    .facts div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;}
+    .facts dt{margin-bottom:0;}
+    .facts dd{font-size:1.15rem;text-align:right;}
+    .menu-groups{grid-template-columns:1fr;}
+    .menu-photo img{aspect-ratio:4/3;}
+    .amenities{grid-template-columns:1fr;}
+    .deck-photo img{aspect-ratio:4/3;}
+    .call-inner{flex-direction:column;align-items:flex-start;}
+    .call-actions{width:100%;}
+    .call-actions .btn{flex:1 1 auto;}
+    .footer-grid{grid-template-columns:1fr;gap:var(--s5);}
+    .footer-hours{display:none;}
+    .loc-actions .btn{flex:1 1 100%;}
+    .hours-table th,.hours-table td{padding:15px 0;font-size:.98rem;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    .btn,.nav-links a,.deck-link{transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to the main content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Paupack Watering Hole home">
+      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="22" fill="#F0B45C"></rect>
+        <path d="M15 13h12v19a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3z" fill="none" stroke="#231A13" stroke-width="2.4" stroke-linejoin="round"></path>
+        <path d="M27 18h3a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-3" fill="none" stroke="#231A13" stroke-width="2.4"></path>
+        <path d="M15 13c0-2 2-3 4-3s3 1 4 0 3-1 4 1" fill="none" stroke="#231A13" stroke-width="2.4" stroke-linecap="round"></path>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Paupack</span>
+        <span class="brand-sub">Watering Hole</span>
+      </span>
+    </a>
+
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#menu">The menu</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#deck">The deck</a></li>
+        <li><a href="#visit">Find us</a></li>
+      </ul>
+    </nav>
+
+    <a class="nav-call" href="tel:+15703908633">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+      (570) 390-8633
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <img class="hero-img" src="assets/bar.jpg" width="1800" height="1200" alt="A dark wood bar with shelves of bottles under warm hanging lights." fetchpriority="high" decoding="async">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">Hawley, Pennsylvania</span>
+      <h1 id="hero-title">Paupack<br>Watering Hole</h1>
+      <p class="hero-promise">Pub food, cold drinks, and a seat on the deck.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+15703908633">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          Call (570) 390-8633
+        </a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+
+      <p class="hero-meta">
+        <span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+          153 Welwood Ave, Hawley, PA 18428
+        </span>
+        <span>
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="openStatus">Closed on Tuesdays.</span>
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section on-cream" id="story" aria-labelledby="story-title">
+    <div class="wrap story-grid">
+      <div class="story-copy">
+        <span class="eyebrow">01 / The room</span>
+        <h2 id="story-title">The old Pines Tavern, with a new name on the door.</h2>
+        <p>Paupack Watering Hole opened in 2022 in the former Pines Tavern space on Welwood Avenue. It is a pub and restaurant, built for a plate of food and a drink with friends.</p>
+        <p>The kitchen does pub food. Cheesesteaks, wings, nachos, egg rolls, tacos, pulled pork, burgers, and more. The bar pours beer, wine, and cocktails.</p>
+        <p>There is an outdoor deck, and dogs are welcome on it. Trivia night and live music fill out the week.</p>
+
+        <dl class="facts">
+          <div>
+            <dt>Opened</dt>
+            <dd>2022</dd>
+          </div>
+          <div>
+            <dt>Before that</dt>
+            <dd>Pines Tavern</dd>
+          </div>
+          <div>
+            <dt>On the deck</dt>
+            <dd>Dogs welcome</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="story-media">
+        <div class="shot shot-wide">
+          <img src="assets/wings.jpg" width="1200" height="800" alt="A plate of barbecue chicken wings on a wooden table." loading="lazy" decoding="async">
+        </div>
+        <div class="shot shot-tall">
+          <img src="assets/pulled-pork.jpg" width="1200" height="1799" alt="A pulled pork sandwich with pickles and slaw on a plate." loading="lazy" decoding="async">
+        </div>
+        <div class="shot shot-tall">
+          <img src="assets/bbq-plate.jpg" width="1400" height="2099" alt="A rack of ribs with fries and beans on a metal tray." loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="section on-paper" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">02 / The menu</span>
+        <h2 id="menu-title">Pub food and drinks at the bar.</h2>
+        <p>Cheesesteaks, wings, burgers, and more, with beer, wine, and cocktails at the bar.</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-media">
+          <div class="menu-photo">
+            <img src="assets/burger.jpg" width="1200" height="800" alt="A cheeseburger with lettuce, tomato, bacon, and melted cheese." loading="lazy" decoding="async">
+            <div class="menu-note">
+              <strong>At the bar</strong>
+              <span>Beer, wine, and cocktails</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="menu-groups">
+            <div class="menu-group">
+              <div class="menu-group-head"><span class="menu-num">01</span><h3>Starters and shareables</h3></div>
+              <ul class="menu-items">
+                <li>Wings</li>
+                <li>Nachos</li>
+                <li>Egg Rolls</li>
+                <li>Fries</li>
+                <li>Onion Rings</li>
+                <li>Sweet Potato Fries</li>
+              </ul>
+            </div>
+
+            <div class="menu-group">
+              <div class="menu-group-head"><span class="menu-num">02</span><h3>Handhelds</h3></div>
+              <ul class="menu-items">
+                <li>Cheesesteaks</li>
+                <li>Burgers</li>
+                <li>Pulled Pork</li>
+                <li>Chicken Bacon Ranch Wrap</li>
+                <li>Veggie Burger</li>
+              </ul>
+            </div>
+
+            <div class="menu-group">
+              <div class="menu-group-head"><span class="menu-num">03</span><h3>Tacos and salads</h3></div>
+              <ul class="menu-items">
+                <li>Tacos</li>
+                <li>Salads</li>
+              </ul>
+            </div>
+
+            <div class="menu-group">
+              <div class="menu-group-head"><span class="menu-num">04</span><h3>Drinks</h3></div>
+              <ul class="menu-items">
+                <li>Beer</li>
+                <li>Wine</li>
+                <li>Cocktails</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="menu-foot">
+            Questions about the menu?
+            <a href="tel:+15703908633">Call (570) 390-8633</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOURS ============ -->
+  <section class="section on-dark" id="hours" aria-labelledby="hours-title">
+    <div class="wrap hours-grid">
+      <div class="hours-aside">
+        <span class="eyebrow">03 / Hours</span>
+        <h2 id="hours-title">Open six days a week.</h2>
+        <p>We close on Tuesdays. The rest of the week we open at 11:30am and stay open through the evening.</p>
+        <a class="btn btn-primary" href="tel:+15703908633">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          (570) 390-8633
+        </a>
+      </div>
+
+      <div class="hours-table-wrap">
+        <table class="hours-table">
+          <caption class="sr-only">Weekly hours at Paupack Watering Hole</caption>
+          <tbody>
+            <tr data-day="1">
+              <th scope="row">Monday</th>
+              <td>11:30am to 9pm</td>
+            </tr>
+            <tr data-day="2" class="is-closed">
+              <th scope="row">Tuesday</th>
+              <td>Closed</td>
+            </tr>
+            <tr data-day="3">
+              <th scope="row">Wednesday</th>
+              <td>11:30am to 10pm</td>
+            </tr>
+            <tr data-day="4">
+              <th scope="row">Thursday</th>
+              <td>11:30am to 10pm</td>
+            </tr>
+            <tr data-day="5">
+              <th scope="row">Friday</th>
+              <td>11:30am to 11pm</td>
+            </tr>
+            <tr data-day="6">
+              <th scope="row">Saturday</th>
+              <td>11:30am to 11pm</td>
+            </tr>
+            <tr data-day="0">
+              <th scope="row">Sunday</th>
+              <td>11:30am to 10pm</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="hours-note">Call us if you are planning a visit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DECK ============ -->
+  <section class="section on-cream" id="deck" aria-labelledby="deck-title">
+    <div class="wrap">
+      <div class="deck-grid">
+        <div class="deck-copy">
+          <span class="eyebrow">04 / The deck</span>
+          <h2 id="deck-title">Outside, with the dog.</h2>
+          <p>The deck is open for food and drinks. Dogs are welcome on the deck. Trivia night and live music give you a reason to stay a while longer.</p>
+          <a class="deck-link" href="https://www.facebook.com/paupack-watering-hole-148037644042038/" target="_blank" rel="noopener">
+            See what is on at Facebook
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+          </a>
+        </div>
+        <div class="deck-photo">
+          <img src="assets/deck.jpg" width="1400" height="2100" alt="Wooden tables and chairs under a covered outdoor deck." loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <div class="amenities">
+        <div class="amenity">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10h18"></path><path d="M5 10V6h14v4"></path><path d="M4 10v10"></path><path d="M20 10v10"></path><path d="M8 10v10"></path><path d="M16 10v10"></path></svg>
+          </div>
+          <h3>Outdoor deck</h3>
+          <p>Sit outside with your plate and a cold drink.</p>
+        </div>
+        <div class="amenity">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 5.5a2 2 0 1 0 4 0 2 2 0 0 0-4 0z"></path><path d="M6 21v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3"></path><path d="M4.5 10 3 14"></path><path d="M19.5 10 21 14"></path></svg>
+          </div>
+          <h3>Dogs welcome</h3>
+          <p>Bring the dog. Dogs are welcome on the deck.</p>
+        </div>
+        <div class="amenity">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V5l11-2v13"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="17.5" cy="16" r="2.5"></circle></svg>
+          </div>
+          <h3>Trivia and live music</h3>
+          <p>Trivia night and live music, with dates posted on Facebook.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION ============ -->
+  <section class="section on-dark" id="visit" aria-labelledby="visit-title">
+    <div class="wrap loc-grid">
+      <div class="loc-copy">
+        <span class="eyebrow">05 / Find us</span>
+        <h2 id="visit-title">On Welwood Avenue.</h2>
+        <p>We are in Hawley, Pennsylvania. Call us with a question, or open the map for directions and bring the dog.</p>
+        <a class="btn btn-ghost" style="margin-top:32px;" href="tel:+15703908633">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          Call (570) 390-8633
+        </a>
+      </div>
+
+      <div class="loc-card">
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+          <div>
+            <span class="loc-label">Address</span>
+            <p class="loc-value">
+              <a href="https://maps.google.com/?q=153+Welwood+Ave+Hawley+PA+18428" target="_blank" rel="noopener">153 Welwood Ave, Hawley, PA 18428</a>
+            </p>
+          </div>
+        </div>
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          <div>
+            <span class="loc-label">Phone</span>
+            <p class="loc-value"><a href="tel:+15703908633">(570) 390-8633</a></p>
+          </div>
+        </div>
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
+          <div>
+            <span class="loc-label">Hours</span>
+            <p class="loc-value">Closed Tuesdays. Open at 11:30am the rest of the week.</p>
+          </div>
+        </div>
+
+        <div class="loc-actions">
+          <a class="btn btn-primary" href="https://maps.google.com/?q=153+Welwood+Ave+Hawley+PA+18428" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+            Open in Maps
+          </a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/paupack-watering-hole-148037644042038/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALL BAND ============ -->
+  <section class="call-band" id="call" aria-labelledby="call-title">
+    <div class="wrap call-inner">
+      <div>
+        <span class="eyebrow">Pull up a chair</span>
+        <h2 id="call-title">Come in for a burger and a beer.</h2>
+        <a class="call-phone" href="tel:+15703908633">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          (570) 390-8633
+        </a>
+      </div>
+      <div class="call-actions">
+        <p class="call-address">153 Welwood Ave<br>Hawley, PA 18428</p>
+        <a class="btn btn-dark" href="https://maps.google.com/?q=153+Welwood+Ave+Hawley+PA+18428" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <a class="footer-brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="22" fill="#F0B45C"></rect>
+            <path d="M15 13h12v19a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3z" fill="none" stroke="#231A13" stroke-width="2.4" stroke-linejoin="round"></path>
+            <path d="M27 18h3a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-3" fill="none" stroke="#231A13" stroke-width="2.4"></path>
+            <path d="M15 13c0-2 2-3 4-3s3 1 4 0 3-1 4 1" fill="none" stroke="#231A13" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Paupack</span>
+            <span class="brand-sub">Watering Hole</span>
+          </span>
+        </a>
+        <p class="footer-blurb">A pub and restaurant on Welwood Avenue in Hawley, PA. Open since 2022.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit</h3>
+        <ul>
+          <li><a href="https://maps.google.com/?q=153+Welwood+Ave+Hawley+PA+18428" target="_blank" rel="noopener">153 Welwood Ave<br>Hawley, PA 18428</a></li>
+          <li><a href="tel:+15703908633">(570) 390-8633</a></li>
+          <li><a href="https://www.facebook.com/paupack-watering-hole-148037644042038/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-hours">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Mon</span><span>11:30am to 9pm</span></li>
+          <li><span>Tue</span><span>Closed</span></li>
+          <li><span>Wed, Thu</span><span>11:30am to 10pm</span></li>
+          <li><span>Fri, Sat</span><span>11:30am to 11pm</span></li>
+          <li><span>Sun</span><span>11:30am to 10pm</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Paupack Watering Hole, Hawley, PA</span>
+      <span>Photographs from Pexels.</span>
+      <a href="https://modularitynet.com/" target="_blank" rel="noopener">Demo site by Modularity Networks</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="bar-call" href="tel:+15703908633">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+    Call
+  </a>
+  <a class="bar-map" href="https://maps.google.com/?q=153+Welwood+Ave+Hawley+PA+18428" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+    Directions
+  </a>
+</div>
+
+<script>
+(function () {
+  // 0 = Sunday through 6 = Saturday. Minutes after midnight, Eastern time.
+  var HOURS = {
+    0: { open: 690, close: 1320 },
+    1: { open: 690, close: 1260 },
+    2: null,
+    3: { open: 690, close: 1320 },
+    4: { open: 690, close: 1320 },
+    5: { open: 690, close: 1380 },
+    6: { open: 690, close: 1380 }
+  };
+  var DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var DAY_KEYS = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+
+  function formatTime(minutes) {
+    var h = Math.floor(minutes / 60);
+    var m = minutes % 60;
+    var suffix = h >= 12 ? 'pm' : 'am';
+    var h12 = h % 12;
+    if (h12 === 0) h12 = 12;
+    return h12 + (m ? ':' + String(m).padStart(2, '0') : '') + suffix;
+  }
+
+  var now;
+  try {
+    var parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      weekday: 'short',
+      hour: 'numeric',
+      minute: 'numeric',
+      hourCycle: 'h23'
+    }).formatToParts(new Date());
+    var map = {};
+    parts.forEach(function (part) { map[part.type] = part.value; });
+    var day = DAY_KEYS[map.weekday];
+    if (day === undefined) return;
+    now = { day: day, minutes: parseInt(map.hour, 10) * 60 + parseInt(map.minute, 10) };
+  } catch (err) {
+    return;
+  }
+
+  var status = document.getElementById('openStatus');
+  var today = HOURS[now.day];
+
+  function nextOpening() {
+    for (var i = 1; i <= 7; i++) {
+      var d = (now.day + i) % 7;
+      var h = HOURS[d];
+      if (h) return DAY_NAMES[d] + ' at ' + formatTime(h.open);
+    }
+    return null;
+  }
+
+  if (status) {
+    if (!today) {
+      status.textContent = 'Closed today. Opens ' + nextOpening() + '.';
+    } else if (now.minutes < today.open) {
+      status.textContent = 'Opens today at ' + formatTime(today.open) + '.';
+    } else if (now.minutes < today.close) {
+      status.textContent = 'Open now until ' + formatTime(today.close) + '.';
+    } else {
+      status.textContent = 'Closed now. Opens ' + nextOpening() + '.';
+    }
+  }
+
+  var rows = document.querySelectorAll('.hours-table tr[data-day]');
+  Array.prototype.forEach.call(rows, function (row) {
+    if (parseInt(row.getAttribute('data-day'), 10) !== now.day) return;
+    row.classList.add('is-today');
+    var th = row.querySelector('th');
+    if (!th) return;
+    var pill = document.createElement('span');
+    pill.className = 'today-pill';
+    pill.textContent = 'Today';
+    th.appendChild(pill);
+  });
+})();
+</script>
+
+</body>
+</html>
