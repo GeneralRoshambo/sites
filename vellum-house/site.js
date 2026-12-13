@@ -8,7 +8,7 @@
     for (var i = 0; i < named.length; i++) {
       named[i].textContent = site.name;
     }
-    document.title = site.name + " Sales, not marketing";
+    document.title = site.name + ". Sales, not marketing";
   }
 
   var form = document.querySelector(".form");

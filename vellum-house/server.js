@@ -1,7 +1,7 @@
 "use strict";
 
 /*
-  Haylett & Co. form server.
+  Vellum House form server.
   No dependencies. Serves the static site, accepts one form, writes JSON lines.
 
   Run:  node server.js
@@ -48,7 +48,7 @@ const PORT = Number(process.env.PORT || 3007);
 const SECRET = process.env.FORM_SECRET || "";
 
 // The business name for the error pages. The page text uses config.js.
-const BRAND = "Haylett &amp; Co.";
+const BRAND = "Vellum House";
 
 if (!SECRET) {
   console.warn("FORM_SECRET is empty. Copy .env.example to .env and set it.");
@@ -78,7 +78,7 @@ function bucketFor(now) {
 function tokenFor(bucket) {
   return crypto
     .createHmac("sha256", SECRET)
-    .update("haylett-form:" + bucket)
+    .update("vellum-form:" + bucket)
     .digest("hex")
     .slice(0, 32);
 }
@@ -322,6 +322,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, "0.0.0.0", () => {
-  console.log("Haylett & Co. on http://localhost:" + PORT);
+  console.log("Vellum House on http://localhost:" + PORT);
   if (!SECRET) console.log("Set FORM_SECRET in .env before sending test notes.");
 });
