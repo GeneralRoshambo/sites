@@ -139,6 +139,7 @@ section[id],main[id]{scroll-margin-top:92px}
 
 /* ---------- cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px}
+.cards-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
   padding:clamp(22px,2.6vw,30px);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 22px 46px -30px rgba(17,24,39,.45);border-color:#CFE6F1}
@@ -242,7 +243,8 @@ section[id],main[id]{scroll-margin-top:92px}
 .mobile-bar .btn{flex:1;min-height:50px;padding:0 14px;font-size:.95rem}
 
 /* ---------- responsive ---------- */
-@media (max-width:1040px){
+@media (max-width:1000px){
+  .cards-4{grid-template-columns:repeat(auto-fit,minmax(258px,1fr))}
   .hero-grid{grid-template-columns:1fr;gap:30px}
   .hero-photo{aspect-ratio:16/10;max-height:420px}
   .lede{max-width:60ch}
@@ -374,7 +376,7 @@ section[id],main[id]{scroll-margin-top:92px}
       <h2>Pick a bucket, then take your time in the store</h2>
       <p>The season is short and the fields are the point. Come early, pick what you want, then let the kids loose on the ice cream while you look at the jam.</p>
     </div>
-    <div class="cards"><article class="card"><span class="chip">01</span><h3>The fields</h3><p>Three fields of highbush blueberries open to pickers. Varieties ripen at different times, so there is usually something ready through the season.</p></article><article class="card"><span class="chip">02</span><h3>The bakery</h3><p>Muffins, scones, cookies and blueberry pies, made in the farm kitchen each morning. They sell out.</p></article><article class="card"><span class="chip">03</span><h3>Jam and honey</h3><p>Blueberry jam put up here, plus local clover honey and honey sticks. Bring a clean container and we will fill it.</p></article><article class="card"><span class="chip">04</span><h3>The gift shop</h3><p>Gift baskets built to order, farm shirts, mugs, blueberry candles and chocolate covered blueberries.</p></article></div>
+    <div class="cards cards-4"><article class="card"><span class="chip">01</span><h3>The fields</h3><p>Three fields of highbush blueberries open to pickers. Varieties ripen at different times, so there is usually something ready through the season.</p></article><article class="card"><span class="chip">02</span><h3>The bakery</h3><p>Muffins, scones, cookies and blueberry pies, made in the farm kitchen each morning. They sell out.</p></article><article class="card"><span class="chip">03</span><h3>Jam and honey</h3><p>Blueberry jam put up here, plus local clover honey and honey sticks. Bring a clean container and we will fill it.</p></article><article class="card"><span class="chip">04</span><h3>The gift shop</h3><p>Gift baskets built to order, farm shirts, mugs, blueberry candles and chocolate covered blueberries.</p></article></div>
     <p class="block-note"><!-- TODO (Ryan): confirm whether buckets are provided, whether cards are accepted, and the current u-pick price per pound. --></p>
   </div>
 </section>

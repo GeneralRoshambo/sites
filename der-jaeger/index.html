@@ -139,6 +139,7 @@ section[id],main[id]{scroll-margin-top:92px}
 
 /* ---------- cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px}
+.cards-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
   padding:clamp(22px,2.6vw,30px);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 22px 46px -30px rgba(17,24,39,.45);border-color:#CFE6F1}
@@ -242,7 +243,8 @@ section[id],main[id]{scroll-margin-top:92px}
 .mobile-bar .btn{flex:1;min-height:50px;padding:0 14px;font-size:.95rem}
 
 /* ---------- responsive ---------- */
-@media (max-width:1040px){
+@media (max-width:1000px){
+  .cards-4{grid-template-columns:repeat(auto-fit,minmax(258px,1fr))}
   .hero-grid{grid-template-columns:1fr;gap:30px}
   .hero-photo{aspect-ratio:16/10;max-height:420px}
   .lede{max-width:60ch}
@@ -374,7 +376,7 @@ section[id],main[id]{scroll-margin-top:92px}
       <h2>A restaurant inside an antique shop</h2>
       <p>This is not a quick meal. You are seated in a dining room that is also a gallery, and the food is cooked to order. Plan on staying a while, and call first.</p>
     </div>
-    <div class="cards"><article class="card"><span class="chip">01</span><h3>German plates</h3><p>Schnitzel, rouladen, sausage, spaetzle and potato dumplings, cooked from scratch in the kitchen.</p></article><article class="card"><span class="chip">02</span><h3>The pit</h3><p>Slow-roasted pork spareribs and sausage, the other half of the menu.</p></article><article class="card"><span class="chip">03</span><h3>The antique gallery</h3><p>Paintings, furniture and objects from Europe and America, arranged through the dining rooms and upstairs.</p></article><article class="card"><span class="chip">04</span><h3>Reservations only</h3><p>Seating is limited and the kitchen cooks for the tables it knows about. Call ahead, as early as you can.</p></article></div>
+    <div class="cards cards-4"><article class="card"><span class="chip">01</span><h3>German plates</h3><p>Schnitzel, rouladen, sausage, spaetzle and potato dumplings, cooked from scratch in the kitchen.</p></article><article class="card"><span class="chip">02</span><h3>The pit</h3><p>Slow-roasted pork spareribs and sausage, the other half of the menu.</p></article><article class="card"><span class="chip">03</span><h3>The antique gallery</h3><p>Paintings, furniture and objects from Europe and America, arranged through the dining rooms and upstairs.</p></article><article class="card"><span class="chip">04</span><h3>Reservations only</h3><p>Seating is limited and the kitchen cooks for the tables it knows about. Call ahead, as early as you can.</p></article></div>
     <p class="block-note"><!-- TODO (Ryan): confirm whether the gallery is open to browse without dining, and whether parties or catering are offered. --></p>
   </div>
 </section>
