@@ -1,0 +1,499 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>507 Country Store | Deli, Bakery &amp; Catering in Tafton, PA</title>
+    <meta name="description" content="Deli, bakery and catering on Route 507 in Tafton, PA. Breakfast sandwiches from 6am, subs, soups, fresh baked goods, gas, ice and bait. Call (570) 226-2021.">
+    <meta name="theme-color" content="#111827">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+:root{
+  --cyan:#0BB4EF;
+  --cyan-deep:#0894C7;
+  --cyan-soft:#E6F7FE;
+  --ink:#111827;
+  --ink-2:#1B2534;
+  --body:#3A4553;
+  --muted:#6B7684;
+  --paper:#FFFFFF;
+  --mist:#F6F8FB;
+  --line:#E4E9F0;
+  --pill:36px;
+  --radius:18px;
+  --display:'Nevis','Nevis Bold','Archivo',ui-sans-serif,system-ui,sans-serif;
+  --sans:'Poppins',ui-sans-serif,system-ui,-apple-system,sans-serif;
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  background:var(--paper);color:var(--body);
+  font-family:var(--sans);font-size:1.0625rem;line-height:1.65;font-weight:400;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3,h4{font-family:var(--display);font-weight:800;text-transform:uppercase;
+  color:var(--ink);line-height:1.02;letter-spacing:.005em}
+p{max-width:64ch}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:#fff;
+  padding:14px 22px;border-radius:0 0 12px 0;font-weight:600;font-size:.95rem}
+.skip:focus{left:0}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding-inline:clamp(18px,4.2vw,40px)}
+.section{padding-block:clamp(52px,7vw,88px)}
+section[id],main[id]{scroll-margin-top:92px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 26px;border-radius:var(--pill);border:1.5px solid transparent;
+  font-family:var(--sans);font-weight:600;font-size:.98rem;letter-spacing:.01em;
+  cursor:pointer;text-align:center;transition:background-color .18s ease,color .18s ease,
+  border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.btn svg{flex:0 0 auto}
+.btn-primary{background:var(--cyan);color:#05121B;box-shadow:0 10px 24px -14px rgba(11,180,239,.95)}
+.btn-primary:hover{background:#31C3F7}
+.btn-outline{border-color:rgba(17,24,39,.16);color:var(--ink);background:var(--paper)}
+.btn-outline:hover{border-color:var(--ink);background:var(--mist)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{background:var(--cyan-soft)}
+.btn-lg{min-height:56px;padding:0 30px;font-size:1.02rem}
+.btn:active{transform:translateY(1px)}
+
+/* ---------- ribbon ---------- */
+.ribbon{background:var(--ink);color:#DCE3EC;font-size:.87rem;letter-spacing:.01em}
+.ribbon .wrap{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;
+  min-height:42px;padding-block:8px;justify-content:center;text-align:center}
+.ribbon b{color:#fff;font-weight:600}
+.ribbon a{color:var(--cyan);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- header ---------- */
+.site-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;min-height:48px}
+.mark{width:44px;height:44px;flex:0 0 auto;border-radius:12px;background:var(--cyan);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--display);font-weight:900;font-size:1rem;color:#05121B;letter-spacing:.02em}
+.brand-name{display:block;font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:1rem;line-height:1.1;color:var(--ink);letter-spacing:.02em}
+.brand-sub{display:block;font-size:.68rem;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--cyan-deep);margin-top:3px}
+.site-nav ul{display:flex;align-items:center;gap:6px}
+.site-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:var(--pill);
+  font-size:.95rem;font-weight:500;color:var(--body);transition:background-color .16s ease,color .16s ease}
+.site-nav a:hover{background:var(--mist);color:var(--ink)}
+.head-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.head-actions .btn{min-height:46px;padding:0 20px;font-size:.93rem}
+.call-short{display:none}
+.nav-toggle{display:none;align-items:center;justify-content:center;width:46px;height:46px;
+  background:var(--paper);border:1.5px solid rgba(17,24,39,.16);border-radius:12px;cursor:pointer}
+.nav-bars{display:block;width:18px;height:12px;position:relative}
+.nav-bars span{position:absolute;left:0;width:18px;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .2s ease,opacity .2s ease}
+.nav-bars span:nth-child(1){top:0}
+.nav-bars span:nth-child(2){top:5px}
+.nav-bars span:nth-child(3){top:10px}
+
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(31px,5vw,64px) clamp(38px,5.5vw,70px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+  gap:clamp(28px,4.5vw,60px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--cyan-deep);margin-bottom:18px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--cyan);flex:0 0 auto}
+.hero h1{font-size:clamp(2.05rem,4.6vw,3.5rem);margin-bottom:18px;line-height:.99}
+.lede{font-size:clamp(1rem,1.25vw,1.125rem);color:var(--body);max-width:53ch;margin-bottom:28px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px 20px}
+.hero-facts li{display:flex;align-items:center;gap:8px;font-size:.92rem;color:var(--muted)}
+.hero-facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cyan);flex:0 0 auto}
+.hero-photo{position:relative;border-radius:24px;overflow:hidden;background:var(--mist);
+  aspect-ratio:5/5.4;box-shadow:0 24px 60px -34px rgba(17,24,39,.5)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-badge{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(255,255,255,.96);
+  border-radius:14px;padding:14px 18px;box-shadow:0 12px 30px -18px rgba(17,24,39,.55)}
+.hero-badge .big{display:block;font-family:var(--display);font-weight:800;font-size:1.5rem;
+  line-height:1;color:var(--ink);letter-spacing:.01em}
+.hero-badge .small{display:block;font-size:.8rem;color:var(--muted);margin-top:4px;line-height:1.35}
+
+/* ---------- strip ---------- */
+.strip{background:var(--ink);color:#C7D1DE;padding-block:clamp(26px,3.4vw,42px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.strip-item{border-left:2px solid rgba(11,180,239,.55);padding-left:16px}
+.strip-item:first-child{border-left:0;padding-left:0}
+.strip-item dt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:.98rem;
+  letter-spacing:.05em;color:#fff;margin-bottom:3px;line-height:1.15}
+.strip-item dd{font-size:.88rem;line-height:1.45;color:#B9C4D2}
+
+/* ---------- section heads ---------- */
+.sec-head{max-width:46rem;margin-bottom:clamp(26px,3.6vw,44px)}
+.sec-head h2{font-size:clamp(1.6rem,3.2vw,2.45rem);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:1rem}
+
+/* ---------- cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(22px,2.6vw,30px);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 22px 46px -30px rgba(17,24,39,.45);border-color:#CFE6F1}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:26px;
+  padding:0 10px;border-radius:var(--pill);background:var(--cyan-soft);color:var(--cyan-deep);
+  font-family:var(--display);font-weight:800;font-size:.8rem;letter-spacing:.09em;margin-bottom:16px}
+.card h3{font-size:1.09rem;margin-bottom:8px;letter-spacing:.01em}
+.card p{font-size:.96rem;color:var(--muted);line-height:1.6}
+.block-note{margin-top:22px;font-size:.93rem;color:var(--muted);max-width:none}
+
+/* ---------- menu ---------- */
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3.4vw,44px)}
+.menu-group h3{font-size:1.02rem;letter-spacing:.05em;margin-bottom:6px;padding-bottom:10px;
+  border-bottom:2px solid var(--cyan)}
+.menu-item{padding-block:14px;border-bottom:1px solid var(--line)}
+.menu-item:last-child{border-bottom:0}
+.menu-item b{display:block;font-weight:600;font-size:1rem;color:var(--ink);line-height:1.3}
+.menu-item span{display:block;font-size:.92rem;color:var(--muted);margin-top:3px;line-height:1.5}
+.menu-note{margin-top:26px;background:var(--mist);border:1px solid var(--line);border-radius:14px;
+  padding:18px 20px;font-size:.93rem;color:var(--body);max-width:none}
+.menu-note a{color:var(--cyan-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- split ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(26px,4vw,58px);align-items:center}
+.split-photo{border-radius:22px;overflow:hidden;aspect-ratio:5/4;background:var(--mist)}
+.split-photo img{width:100%;height:100%;object-fit:cover}
+.split h2{font-size:clamp(1.55rem,3vw,2.3rem);margin-bottom:14px}
+.split p{color:var(--body);margin-bottom:20px}
+.checks{display:grid;gap:10px;margin-bottom:24px}
+.checks li{position:relative;padding-left:30px;font-size:.97rem;color:var(--body);line-height:1.5}
+.checks li::before{content:"";position:absolute;left:0;top:.28em;width:18px;height:18px;border-radius:50%;
+  background:var(--cyan-soft) url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230894C7' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/11px no-repeat}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gal figure{border-radius:var(--radius);overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figcaption{padding:16px 18px 20px}
+.gal b{display:block;font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:.95rem;letter-spacing:.03em;color:var(--ink);margin-bottom:4px}
+.gal span{display:block;font-size:.9rem;color:var(--muted);line-height:1.45}
+
+/* ---------- visit ---------- */
+.visit{background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  gap:clamp(26px,4vw,54px);align-items:start}
+.visit h2{font-size:clamp(1.6rem,3.2vw,2.4rem);margin-bottom:14px}
+.visit-intro{color:var(--body);margin-bottom:26px}
+.addr{font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.45;margin-bottom:4px}
+.addr-sub{font-size:.95rem;color:var(--muted)}
+.hours{margin-top:24px;border-top:1px solid #D8E0EA}
+.hours-head{font-size:.78rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--cyan-deep);padding-block:16px 10px}
+.hour-row{display:flex;justify-content:space-between;gap:16px;padding-block:9px;
+  border-bottom:1px solid #E4EAF2;font-size:.96rem}
+.hour-row dt{color:var(--body)}
+.hour-row dd{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.hour-row.closed dd{color:var(--muted);font-weight:500}
+.visit-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(22px,2.6vw,30px);box-shadow:0 20px 50px -40px rgba(17,24,39,.5)}
+.visit-card h3{font-size:1rem;letter-spacing:.04em;margin-bottom:14px}
+.visit-card .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
+  padding-block:11px;border-bottom:1px solid var(--line);font-size:.95rem}
+.visit-card .row:last-of-type{border-bottom:0}
+.visit-card .row span{color:var(--muted);flex:0 0 auto}
+.visit-card .row b{font-weight:600;color:var(--ink);text-align:right}
+.visit-card .row b a{color:var(--cyan-deep);text-decoration:underline;text-underline-offset:3px}
+.visit-card .btn{width:100%;margin-top:18px}
+.visit-note{margin-top:14px;font-size:.88rem;color:var(--muted);line-height:1.5;max-width:none}
+
+/* ---------- final ---------- */
+.final{background:var(--ink);color:#C7D1DE;text-align:center;padding-block:clamp(48px,6.5vw,84px);
+  background-image:radial-gradient(ellipse at 50% 0%,rgba(11,180,239,.22),transparent 62%)}
+.final h2{color:#fff;font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:14px}
+.final p{color:#B9C4D2;margin:0 auto 26px;max-width:48ch;font-size:1rem}
+.final .btn{margin-bottom:18px}
+.final-note{font-size:.88rem;color:#8D9AAB;max-width:none}
+.final-note a{color:#D9E3EE;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- footer ---------- */
+.site-foot{background:#0A111C;color:#93A0B1;padding-block:clamp(38px,5vw,60px) 26px;font-size:.94rem}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(24px,4vw,48px);padding-bottom:30px;border-bottom:1px solid #1E2836}
+.foot-brand{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+.foot-brand .mark{width:36px;height:36px;border-radius:10px;font-size:.9rem}
+.foot-brand span{font-family:var(--display);font-weight:800;text-transform:uppercase;
+  color:#EAF0F7;font-size:.98rem;letter-spacing:.03em}
+.foot-blurb{max-width:34ch;font-size:.9rem;line-height:1.6;color:#8B98A9}
+.foot-col h3{font-family:var(--sans);font-weight:600;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--cyan);margin-bottom:10px}
+.foot-col a,.foot-col p{display:block;font-size:.92rem;color:#AEBACA;padding-block:6px;line-height:1.5}
+.foot-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;
+  padding-top:20px;font-size:.82rem;color:#7B879A}
+
+/* ---------- mobile bar ---------- */
+.mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;gap:10px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);
+  border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.mobile-bar .btn{flex:1;min-height:50px;padding:0 14px;font-size:.95rem}
+
+/* ---------- responsive ---------- */
+@media (max-width:1040px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-photo{aspect-ratio:16/10;max-height:420px}
+  .lede{max-width:60ch}
+  .strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .strip-item:nth-child(odd){border-left:0;padding-left:0}
+  .visit-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-brand+ .foot-blurb{grid-column:auto}
+}
+@media (max-width:900px){
+  .site-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 24px 40px -30px rgba(17,24,39,.5)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:8px clamp(18px,4.2vw,40px) 16px}
+  .site-nav a{min-height:52px;border-radius:0;font-size:1rem}
+  .site-nav li+li{border-top:1px solid var(--line)}
+  .nav-toggle{display:inline-flex}
+  .split{grid-template-columns:1fr;gap:26px}
+  .split-photo{aspect-ratio:16/10;order:-1}
+  .menu{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .gal figure:last-child{grid-column:1/-1}
+}
+@media (max-width:720px){
+  body{padding-bottom:82px;font-size:1rem}
+  section[id],main[id]{scroll-margin-top:76px}
+  .head-inner{min-height:66px}
+  .head-actions .head-call{display:none}
+  .mobile-bar{display:flex}
+  .ribbon .wrap{font-size:.82rem;justify-content:flex-start;text-align:left}
+  .hero{padding-block:26px 34px}
+  .hero h1{font-size:clamp(1.95rem,7.4vw,2.5rem)}
+  .hero-cta{flex-direction:column;align-items:stretch}
+  .hero-cta .btn{width:100%}
+  .hero-photo{aspect-ratio:4/3;border-radius:18px}
+  .hero-badge{padding:12px 14px}
+  .hero-badge .big{font-size:1.3rem}
+  .cards{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr}
+  .gal figure:last-child{grid-column:auto}
+  .strip .wrap{grid-template-columns:1fr;gap:16px}
+  .strip-item{border-left:0;padding-left:0;border-top:1px solid rgba(11,180,239,.3);padding-top:14px}
+  .strip-item:first-child{border-top:0;padding-top:0}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+  .final .btn{width:100%;max-width:360px}
+}
+@media (max-width:430px){
+  .brand-sub{display:none}
+  .brand-name{font-size:.94rem}
+  .mark{width:40px;height:40px;font-size:.92rem}
+  .visit-card .row{flex-direction:column;align-items:flex-start;gap:2px}
+  .visit-card .row b{text-align:left}
+  .hour-row{font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+    <script type="application/ld+json">{
+      "@context":"https://schema.org","@type":"ConvenienceStore","name":"507 Country Store",
+      "address":{"@type":"PostalAddress","streetAddress":"288 PA-507","addressLocality":"Tafton",
+      "addressRegion":"PA","postalCode":"18464","addressCountry":"US"},
+      "telephone":"(570) 226-2021","url":"https://modularity.site/507-country-store/"
+    }</script>
+    </head>
+    <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="ribbon">
+      <div class="wrap"><b>Open 6am Monday to Saturday &middot; 7am Sunday</b> &middot; Call or text ahead for pickup: <a href="tel:5702262021">(570) 226-2021</a></div>
+    </div>
+
+    <header class="site-head">
+      <div class="wrap head-inner">
+        <a class="brand" href="#main" aria-label="507 Country Store, back to top">
+          <span class="mark" aria-hidden="true">507</span>
+          <span>
+            <span class="brand-name">507 Country Store</span>
+            <span class="brand-sub">Route 507, Tafton PA</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="siteNav" aria-label="Sections">
+          <ul><li><a href="#deli">Deli &amp; bakery</a></li><li><a href="#counter">What's in the case</a></li><li><a href="#visit">Visit</a></li></ul>
+        </nav>
+        <div class="head-actions">
+          <a class="btn btn-primary head-call" href="tel:5702262021" aria-label="Call 507 Country Store on (570) 226-2021">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="call-num">(570) 226-2021</span><span class="call-short">Call</span>
+          </a>
+          <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+            <span class="nav-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">Deli, bakery and gas on Route 507</p>
+            <h1>Breakfast, a real sandwich and a full bakery case on your way to the lake.</h1>
+            <p class="lede">A country store between Tafton and Hawley with a working deli, a bakery counter and a gas pump. Call or text ahead and your order is waiting when you walk in.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary btn-lg" href="tel:5702262021"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call (570) 226-2021</a>
+              <a class="btn btn-outline btn-lg" href="#deli">See the deli</a>
+            </div>
+            <ul class="hero-facts"><li>288 PA-507, Tafton</li><li>Gas, ice and bait</li><li>Catering for parties</li></ul>
+          </div>
+          <div class="hero-photo">
+            <img src="https://images.pexels.com/photos/8471478/pexels-photo-8471478.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000&amp;h=1080&amp;fit=crop" alt="Deli sandwich with layered meat, cheese and greens on ciabatta bread" fetchpriority="high">
+            <div class="hero-badge">
+              <span class="big">6am</span>
+              <span class="small">Coffee, donuts and a hot breakfast sandwich, Monday to Saturday</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="At a glance">
+        <div class="wrap"><dl class="strip-item"><dt>The deli</dt><dd>Breakfast sandwiches, subs, homemade soups and chili</dd></dl><dl class="strip-item"><dt>The bakery</dt><dd>Donuts, breads and pastries made on site</dd></dl><dl class="strip-item"><dt>Catering</dt><dd>Call to talk through food for a party or a holiday</dd></dl><dl class="strip-item"><dt>Fuel &amp; supplies</dt><dd>Gas, ice, bait and the small things you forgot</dd></dl></div>
+      </section>
+
+      <section class="section" id="deli">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Three counters, one stop</p>
+      <h2>Deli, bakery and a full shop under one roof</h2>
+      <p>Most people stop here for one thing and leave with three. The kitchen runs all day, the bakery case is full by early morning, and the shelves cover the basics for a day on the water.</p>
+    </div>
+    <div class="cards"><article class="card"><span class="chip">01</span><h3>The deli counter</h3><p>Breakfast sandwiches from 6am, hot and cold subs built to order, and a pot of homemade soup or chili most days.</p></article><article class="card"><span class="chip">02</span><h3>The bakery</h3><p>Donuts on the counter when the doors open, plus breads and pastries through the morning. Ask what came out of the oven today.</p></article><article class="card"><span class="chip">03</span><h3>Catering</h3><p>Trays for a party, a holiday table or a crew at the job site. Call with the date and the headcount and we will tell you what works.</p></article></div>
+    <p class="block-note"><!-- TODO (Ryan): confirm catering lead time, minimum headcount and whether trays are pickup only. --></p>
+  </div>
+</section>
+<section class="section" id="counter" style="background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What people come in for</p>
+      <h2>The short list, done properly</h2>
+      <p>A working deli menu rather than a long one. If you want something you do not see, ask at the counter.</p>
+    </div>
+    <div class="menu"><div class="menu-group"><h3>Breakfast</h3><ul><li class="menu-item"><b>Egg sandwich</b><span>Made to order on a roll or a bagel, from 6am.</span></li><li class="menu-item"><b>Donuts and pastries</b><span>Fresh at the counter when the store opens.</span></li><li class="menu-item"><b>Coffee</b><span>Hot coffee to take with you up Route 507.</span></li></ul></div><div class="menu-group"><h3>Lunch</h3><ul><li class="menu-item"><b>Hot and cold subs</b><span>Built to order at the deli counter. Call ahead and it is ready.</span></li><li class="menu-item"><b>Homemade soup and chili</b><span>Made in the kitchen. Ask what is on today.</span></li><li class="menu-item"><b>Bakery bread</b><span>Loaves and rolls baked here, sold while they last.</span></li></ul></div></div>
+    <p class="menu-note">Menu and prices change. Call <a href="tel:5702262021">(570) 226-2021</a> for today's soups, specials and to place a pickup order. <!-- TODO (Ryan): drop in the real menu with prices once the owner confirms it. --></p>
+  </div>
+</section>
+<section class="section" id="before-the-lake">
+  <div class="wrap split">
+    <div class="split-photo">
+      <img src="https://images.pexels.com/photos/13763602/pexels-photo-13763602.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900&amp;h=720&amp;fit=crop" alt="Rural roadside store with covered porch and vintage signage" loading="lazy">
+    </div>
+    <div>
+      <p class="eyebrow">Before you head out</p>
+      <h2>One stop for food, fuel and ice</h2>
+      <p>Route 507 runs straight to the lake. Fill the cooler, grab breakfast and top off the tank without turning off the road.</p>
+      <ul class="checks"><li>Call or text to pre-order sandwiches and subs</li><li>Gas, ice and bait on site</li><li>Open 6am Monday to Saturday, 7am on Sunday</li></ul>
+      <a class="btn btn-primary" href="tel:5702262021">Call (570) 226-2021</a>
+    </div>
+  </div>
+</section>
+<section class="section" id="photos" style="background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">At the counter</p>
+      <h2>What you will find</h2>
+      <p>Photos are illustrative until the owner sends us their own.</p>
+    </div>
+    <div class="gal"><figure><img src="https://images.pexels.com/photos/14380271/pexels-photo-14380271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=525&amp;fit=crop" alt="Fresh sandwiches on display in a bakery case" loading="lazy"><figcaption><b>The grab-and-go case</b><span>Sandwiches made in the morning, ready to take.</span></figcaption></figure><figure><img src="https://images.pexels.com/photos/206130/pexels-photo-206130.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=525&amp;fit=crop" alt="Donuts and pastries in wicker baskets at a bakery" loading="lazy"><figcaption><b>Bakery case</b><span>Donuts and pastries out early, most days.</span></figcaption></figure><figure><img src="https://images.pexels.com/photos/133578/pexels-photo-133578.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=525&amp;fit=crop" alt="Breakfast sandwich with egg, bacon and fresh vegetables" loading="lazy"><figcaption><b>Breakfast</b><span>Hot sandwiches from 6am, Monday to Saturday.</span></figcaption></figure></div>
+  </div>
+</section>
+
+      <section class="section visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Find the store</p>
+      <h2>On Route 507 in Tafton</h2>
+      <p class="visit-intro">Between Tafton and Hawley, on the lake side of the road. Parking is in front of the store.</p>
+      <p class="addr">288 PA-507<br>Tafton, PA 18464</p>
+      <div class="hours">
+        <p class="hours-head">Hours</p>
+        <dl><div class="hour-row"><dt>Monday &ndash; Saturday</dt><dd>6:00 AM &ndash; 6:00 PM</dd></div><div class="hour-row"><dt>Sunday</dt><dd>7:00 AM &ndash; 4:00 PM</dd></div></dl>
+      </div>
+    </div>
+    <aside class="visit-card">
+      <h3>Find us</h3>
+      <div class="row"><span>Address</span><b>288 PA-507, Tafton</b></div>
+      <div class="row"><span>Phone</span><b><a href="tel:5702262021">(570) 226-2021</a></b></div>
+      <div class="row"><span>Directions</span><b><a href="https://maps.google.com/?q=288+PA-507%2C+Tafton%2C+PA+18464" target="_blank" rel="noopener">Open in Maps</a></b></div>
+      <div class="row"><span>Social</span><b><a href="https://www.facebook.com/507cstore" target="_blank" rel="noopener">Facebook page</a></b></div>
+      <a class="btn btn-primary" href="tel:5702262021"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call the store</a>
+      <p class="visit-note">Hours can change with the season. Call before a long drive.</p><p class="visit-note"><!-- TODO (Ryan): Google lists Friday to 7pm and some directories list different closing times. Confirm the real hours with the owner. --></p>
+    </aside>
+  </div>
+</section>
+
+      <section class="final">
+        <div class="wrap">
+          <h2>Hungry now?</h2>
+          <p>Call the store, order at the counter, or text ahead and pick it up on your way past.</p>
+          <a class="btn btn-white btn-lg" href="tel:5702262021"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call the store</a>
+          <p class="final-note">Monday to Saturday, 6am to 6pm &middot; Sunday, 7am to 4pm &middot; 288 PA-507, Tafton, PA</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <div class="foot-brand"><span class="mark" aria-hidden="true">507</span><span>507 Country Store</span></div>
+            <p class="foot-blurb">Deli, bakery, catering and a gas pump on Route 507 in Tafton, Pennsylvania.</p>
+          </div>
+          <div class="foot-col">
+            <h3>On this page</h3>
+            <a href="#deli">Deli &amp; bakery</a><a href="#counter">What's in the case</a><a href="#visit">Visit</a>
+          </div>
+          <div class="foot-col">
+            <h3>Contact</h3>
+            <a href="tel:5702262021">(570) 226-2021</a>
+            <a href="https://www.facebook.com/507cstore" target="_blank" rel="noopener">Facebook page</a>
+            <a href="https://maps.google.com/?q=288+PA-507%2C+Tafton%2C+PA+18464" target="_blank" rel="noopener">Directions</a>
+            <p>288 PA-507<br>Tafton, PA 18464</p>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>&copy; 2026 507 Country Store.</span>
+          <span>Demo site by Modularity Networks &middot; modularitynet.com</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="mobile-bar">
+      <a class="btn btn-primary" href="tel:5702262021"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call</a>
+      <a class="btn btn-outline" href="https://maps.google.com/?q=288+PA-507%2C+Tafton%2C+PA+18464" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> Directions</a>
+    </div>
+
+    <script>
+      (function(){
+        var btn=document.getElementById('navToggle'),nav=document.getElementById('siteNav');
+        if(!btn||!nav)return;
+        function close(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Open menu');}
+        btn.addEventListener('click',function(){
+          if(nav.classList.contains('open')){close();}else{
+            nav.classList.add('open');btn.setAttribute('aria-expanded','true');btn.setAttribute('aria-label','Close menu');
+          }
+        });
+        nav.addEventListener('click',function(e){if(e.target.tagName==='A')close();});
+        document.addEventListener('keydown',function(e){
+          if(e.key==='Escape'&&nav.classList.contains('open')){close();btn.focus();}
+        });
+      })();
+    </script>
+    </body>
+    </html>
