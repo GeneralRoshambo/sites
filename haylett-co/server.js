@@ -47,6 +47,9 @@ loadEnv();
 const PORT = Number(process.env.PORT || 3007);
 const SECRET = process.env.FORM_SECRET || "";
 
+// The business name for the error pages. The page text uses config.js.
+const BRAND = "Haylett &amp; Co.";
+
 if (!SECRET) {
   console.warn("FORM_SECRET is empty. Copy .env.example to .env and set it.");
 }
@@ -144,7 +147,7 @@ function errorPage(title, line) {
 <title>${escapeHtml(title)}</title><meta name="robots" content="noindex">
 <link rel="stylesheet" href="/styles.css"></head>
 <body>
-<header class="site-head"><div class="wrap head-inner"><a class="wordmark" href="/">Haylett &amp; Co.</a></div></header>
+<header class="site-head"><div class="wrap head-inner"><a class="wordmark" href="/">${BRAND}</a></div></header>
 <main class="wrap page-narrow">
 <p class="label"><span class="mark"></span>${escapeHtml(title)}</p>
 <h1>${escapeHtml(line)}</h1>
