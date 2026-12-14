@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Horst Welding and Automotive. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Hero and welding: Jeff Burkholder, photos 12114680 and 12114679. Shop lift: Artem Podrez, photo 8985667.
+     Engine bay: Gustavo Fring, photo 6870298. Truck bay: cottonbro studio, photo 7019371.
+     Motorcycle: Quang Nguyen Vinh, photo 12741638. Dark workshop: Tima Miroshnichenko, photo 5846122. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101316">
+<title>Horst Welding and Automotive | Auto Repair, Welding and Inspections in Honesdale, PA</title>
+<meta name="description" content="Horst Welding and Automotive at 8 Ranner Dr in Honesdale, PA. Auto repair, welding and metal fabrication, machining, and PA safety inspections for cars, motorcycles, trailers and medium trucks. Call (570) 253-0549.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%23F4A31C'/%3E%3Cpath d='M11 29 22 14l11 15' fill='none' stroke='%23101316' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M14 34h16' stroke='%23101316' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101316;
+    --ink-2:#171B1F;
+    --steel:#242A30;
+    --paper:#F5F2EC;
+    --paper-2:#EBE5D9;
+    --paper-3:#E2DACB;
+    --text:#252A30;
+    --text-soft:#565D65;
+    --flame:#F4A31C;
+    --flame-bright:#FFBC45;
+    --flame-ink:#8A5200;
+    --line:#D6CDBC;
+    --line-dark:rgba(245,242,236,.16);
+    --cream-soft:rgba(245,242,236,.76);
+    --cream-faint:rgba(245,242,236,.56);
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:6px;
+    --shadow:0 30px 60px -40px rgba(16,19,22,.75);
+    --header-h:74px;
+
+    --font-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+
+    --fs-hero:clamp(2.75rem,6.4vw,4.25rem);
+    --fs-h2:clamp(2rem,4.1vw,2.95rem);
+    --fs-h3:1.28rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.5vw,1.1875rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.72rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:calc(var(--header-h) + 12px);
+    -webkit-text-size-adjust:100%;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+
+  body{
+    background:var(--paper);
+    color:var(--text);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:800;
+    line-height:1;
+    letter-spacing:.005em;
+    text-transform:uppercase;
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:.9;}
+  h2{font-size:var(--fs-h2);line-height:.98;}
+  h3{font-size:var(--fs-h3);line-height:1.12;letter-spacing:.015em;}
+  p{max-width:66ch;}
+  strong{font-weight:600;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--flame);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+  .on-paper a:focus-visible,.on-paper button:focus-visible{outline-color:var(--flame-ink);}
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+  }
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--flame);color:var(--ink);font-weight:600;
+    padding:14px 22px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin:0 auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  section[id]{scroll-margin-top:calc(var(--header-h) + 12px);}
+
+  .section{padding-block:clamp(56px,8vw,96px);}
+  .on-dark{background:var(--ink);color:var(--paper);}
+  .on-dark h2,.on-dark h3{color:var(--paper);}
+  .on-paper{background:var(--paper);}
+  .on-cream{background:var(--paper-2);}
+
+  .eyebrow{
+    display:block;
+    font-family:var(--font-body);
+    font-size:var(--fs-eyebrow);
+    font-weight:600;
+    letter-spacing:.19em;
+    text-transform:uppercase;
+    color:var(--flame-ink);
+    margin-bottom:var(--s3);
+  }
+  .on-dark .eyebrow{color:var(--flame);}
+
+  .section-head{max-width:660px;margin-bottom:clamp(32px,5vw,56px);}
+  .section-head p{
+    color:var(--text-soft);
+    margin-top:var(--s4);
+    font-size:var(--fs-lead);
+    line-height:1.6;
+  }
+  .on-dark .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:0 26px;
+    border:1px solid transparent;border-radius:var(--radius);
+    font-family:var(--font-head);font-weight:700;font-size:1.08rem;
+    letter-spacing:.07em;text-transform:uppercase;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-primary{background:var(--flame);color:#1A1205;border-color:var(--flame);}
+  .btn-primary:hover{background:var(--flame-bright);border-color:var(--flame-bright);}
+  .btn-ghost{background:transparent;color:var(--paper);border-color:rgba(245,242,236,.42);}
+  .btn-ghost:hover{background:rgba(245,242,236,.1);border-color:var(--paper);}
+  .btn-dark{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .btn-dark:hover{background:var(--steel);border-color:var(--steel);}
+  .btn-outline{background:transparent;color:var(--text);border-color:#B9AD98;}
+  .btn-outline:hover{background:var(--paper-3);border-color:var(--ink);}
+
+  .link-arrow{
+    display:inline-flex;align-items:center;gap:9px;
+    min-height:44px;
+    font-weight:600;color:var(--flame-ink);text-decoration:none;
+    border-bottom:1px solid rgba(138,82,0,.3);
+  }
+  .link-arrow:hover{color:var(--ink);border-color:var(--ink);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(16,19,22,.96);
+    border-bottom:1px solid rgba(244,163,28,.18);
+  }
+  @supports (backdrop-filter:blur(10px)){
+    .site-head{background:rgba(16,19,22,.9);backdrop-filter:blur(10px);}
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s4);min-height:var(--header-h);
+  }
+  .brand{
+    display:flex;align-items:center;gap:12px;
+    min-height:48px;text-decoration:none;color:var(--paper);
+  }
+  .brand-mark{width:42px;height:42px;flex:none;}
+  .brand-name{
+    display:block;
+    font-family:var(--font-head);font-weight:800;
+    font-size:1.5rem;letter-spacing:.09em;line-height:1;
+  }
+  .brand-sub{
+    display:block;margin-top:4px;
+    font-family:var(--font-body);
+    font-size:.58rem;font-weight:500;letter-spacing:.24em;
+    text-transform:uppercase;color:rgba(245,242,236,.6);
+  }
+  .nav-links{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 12px;border-radius:2px;
+    color:rgba(245,242,236,.78);font-size:.9rem;font-weight:500;
+    text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--paper);background:rgba(245,242,236,.08);}
+  .nav-call{
+    display:inline-flex;align-items:center;gap:8px;
+    min-height:44px;padding:0 18px;border-radius:var(--radius);
+    background:var(--flame);color:#1A1205;
+    font-family:var(--font-head);font-weight:700;font-size:1.02rem;
+    letter-spacing:.045em;text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .nav-call:hover{background:var(--flame-bright);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;isolation:isolate;
+    display:flex;align-items:flex-end;
+    min-height:min(88vh,760px);
+    background:var(--ink);
+    color:var(--paper);
+    overflow:hidden;
+  }
+  .hero-img{
+    position:absolute;inset:0;z-index:-2;
+    width:100%;height:100%;object-fit:cover;object-position:center 42%;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      linear-gradient(90deg,rgba(9,11,13,.9) 0%,rgba(9,11,13,.66) 46%,rgba(9,11,13,.16) 100%),
+      linear-gradient(0deg,rgba(9,11,13,.86) 0%,rgba(9,11,13,.05) 52%,rgba(9,11,13,.24) 100%);
+  }
+  .hero-inner{
+    padding-block:clamp(56px,8vw,96px);
+    max-width:800px;
+  }
+  .hero-brandline{
+    display:flex;align-items:center;gap:12px;
+    font-family:var(--font-head);font-weight:700;
+    font-size:1.02rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--paper);
+    margin-bottom:var(--s5);
+  }
+  .hero-brandline .rule{
+    width:36px;height:2px;background:var(--flame);flex:none;
+  }
+  .hero .eyebrow{color:var(--flame);margin-bottom:var(--s2);}
+  .hero h1{margin-bottom:var(--s4);}
+  .hero h1 .hl{color:var(--flame);}
+  .hero-lead{
+    font-size:var(--fs-lead);
+    color:rgba(245,242,236,.92);
+    max-width:46ch;
+    line-height:1.6;
+    text-wrap:pretty;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5);}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:12px 28px;
+    margin-top:var(--s6);padding-top:var(--s4);
+    border-top:1px solid rgba(245,242,236,.22);
+    font-size:var(--fs-small);color:rgba(245,242,236,.82);
+    max-width:none;
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:9px;}
+  .hero-meta svg{flex:none;color:var(--flame);}
+
+  .sticker{
+    position:absolute;right:clamp(24px,5vw,64px);bottom:clamp(32px,7vw,72px);
+    width:216px;padding:var(--s3) var(--s4) var(--s4);
+    background:var(--paper);color:var(--ink);
+    border:2px solid var(--ink);
+    border-radius:var(--radius);
+    box-shadow:0 22px 40px -22px rgba(0,0,0,.8);
+    transform:rotate(-2.5deg);
+    z-index:1;
+  }
+  .sticker-kicker{
+    display:block;
+    font-family:var(--font-body);font-size:.6rem;font-weight:600;
+    letter-spacing:.22em;text-transform:uppercase;
+    color:var(--flame-ink);
+    padding-bottom:var(--s2);margin-bottom:var(--s2);
+    border-bottom:1px solid var(--line);
+  }
+  .sticker strong{
+    display:block;
+    font-family:var(--font-head);font-weight:800;
+    font-size:1.62rem;line-height:.95;text-transform:uppercase;
+    letter-spacing:.02em;
+  }
+  .sticker span.list{
+    display:block;margin-top:var(--s2);
+    font-size:.78rem;line-height:1.45;color:var(--text-soft);
+  }
+  @media (max-width:1040px){.sticker{display:none;}}
+
+  /* ---------- services ---------- */
+  .services-grid{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:0 clamp(32px,4vw,56px);
+    border-top:1px solid var(--line);
+  }
+  .service{
+    padding-block:clamp(24px,3vw,32px);
+    border-bottom:1px solid var(--line);
+    display:grid;grid-template-columns:48px 1fr;gap:var(--s3);
+    align-items:start;
+  }
+  .service-num{
+    font-family:var(--font-head);font-weight:700;font-size:.9rem;
+    letter-spacing:.1em;color:var(--flame-ink);
+    padding-top:6px;
+  }
+  .service h3{margin-bottom:var(--s2);}
+  .service p{color:var(--text-soft);font-size:1rem;line-height:1.58;}
+  @media (max-width:800px){
+    .services-grid{grid-template-columns:1fr;}
+    .service{grid-template-columns:40px 1fr;}
+  }
+
+  .shop-strip{
+    display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);
+    margin-top:clamp(32px,4vw,48px);
+  }
+  .shop-strip img{
+    width:100%;aspect-ratio:16/10;object-fit:cover;
+    border-radius:var(--radius);
+  }
+  .shop-strip figcaption{
+    margin-top:var(--s2);
+    font-size:.82rem;color:var(--text-soft);
+  }
+  @media (max-width:640px){.shop-strip{grid-template-columns:1fr;}}
+
+  /* ---------- welding ---------- */
+  .weld-grid{
+    display:grid;grid-template-columns:1fr .82fr;
+    gap:clamp(32px,6vw,80px);align-items:center;
+  }
+  .weld-copy p{color:var(--cream-soft);margin-top:var(--s4);}
+  .weld-copy h2{max-width:18ch;}
+  .weld-quote{
+    margin-top:var(--s5);padding-left:var(--s4);
+    border-left:3px solid var(--flame);
+    font-family:var(--font-head);font-weight:700;
+    font-size:1.45rem;line-height:1.16;text-transform:uppercase;
+    letter-spacing:.02em;color:var(--paper);
+    max-width:32ch;
+  }
+  .job-list{
+    display:flex;flex-wrap:wrap;gap:8px;
+    margin-top:var(--s5);
+  }
+  .job-list li{
+    font-size:.82rem;letter-spacing:.02em;
+    color:rgba(245,242,236,.86);
+    border:1px solid rgba(245,242,236,.24);
+    padding:7px 12px;border-radius:100px;
+  }
+  .weld-photo{position:relative;}
+  .weld-photo img{
+    width:100%;aspect-ratio:2/3;object-fit:cover;
+    border-radius:var(--radius);box-shadow:var(--shadow);
+  }
+  .weld-caption{
+    position:absolute;left:var(--s3);right:var(--s3);bottom:var(--s3);
+    background:rgba(16,19,22,.93);
+    border-left:3px solid var(--flame);
+    padding:var(--s3);
+    font-size:.8rem;line-height:1.45;color:var(--cream-soft);
+    border-radius:2px;
+  }
+  .weld-caption strong{
+    display:block;color:var(--paper);
+    font-family:var(--font-head);font-weight:700;
+    font-size:1rem;letter-spacing:.05em;text-transform:uppercase;
+    margin-bottom:2px;
+  }
+
+  /* ---------- mid call band ---------- */
+  .call-mid{
+    position:relative;isolation:isolate;
+    background:var(--ink-2);color:var(--paper);
+    padding-block:clamp(48px,6vw,72px);
+    overflow:hidden;
+  }
+  .call-mid-img{
+    position:absolute;inset:0;z-index:-2;
+    width:100%;height:100%;object-fit:cover;object-position:center 60%;
+    opacity:.5;
+  }
+  .call-mid::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(90deg,rgba(11,13,16,.95) 0%,rgba(11,13,16,.72) 55%,rgba(11,13,16,.42) 100%);
+  }
+  .call-mid-inner{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:var(--s6);
+  }
+  .call-mid h2{
+    font-size:clamp(1.75rem,3.4vw,2.5rem);
+    max-width:20ch;
+  }
+  .call-mid p{color:var(--cream-soft);margin-top:var(--s3);max-width:48ch;}
+  .call-mid-actions{
+    display:flex;flex-direction:column;gap:var(--s2);
+    min-width:min(100%,300px);
+  }
+  .call-mid-actions .btn{width:100%;}
+  .call-mid-actions small{
+    font-size:.8rem;color:var(--cream-faint);
+    text-align:center;margin-top:var(--s1);
+  }
+
+  /* ---------- inspections ---------- */
+  .insp-grid{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:clamp(32px,6vw,72px);align-items:center;
+  }
+  .insp-copy p{color:var(--text-soft);margin-top:var(--s3);}
+  .insp-list{
+    display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);
+    margin-top:var(--s5);
+  }
+  .insp-item{
+    display:flex;align-items:flex-start;gap:12px;
+    padding:var(--s3);
+    background:#FBF9F4;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    font-weight:500;font-size:.97rem;
+  }
+  .insp-item svg{flex:none;color:var(--flame-ink);margin-top:2px;}
+  .insp-note{
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line);
+    font-size:var(--fs-small);color:var(--text-soft);
+    max-width:52ch;
+  }
+  .insp-note strong{color:var(--text);}
+  .insp-media{position:relative;}
+  .insp-media img{
+    width:100%;aspect-ratio:5/4;object-fit:cover;
+    border-radius:var(--radius);box-shadow:var(--shadow);
+  }
+  .insp-tag{
+    position:absolute;top:var(--s3);left:var(--s3);
+    background:var(--flame);color:#1A1205;
+    font-family:var(--font-head);font-weight:700;
+    font-size:.92rem;letter-spacing:.09em;text-transform:uppercase;
+    padding:8px 12px;border-radius:2px;
+  }
+
+  /* ---------- owner ---------- */
+  .owner-grid{
+    display:grid;grid-template-columns:.9fr 1.1fr;
+    gap:clamp(32px,6vw,80px);align-items:center;
+  }
+  .owner-photo img{
+    width:100%;aspect-ratio:4/5;object-fit:cover;
+    border-radius:var(--radius);box-shadow:var(--shadow);
+  }
+  .owner-copy p{color:var(--text-soft);margin-top:var(--s3);}
+  .owner-sign{
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line);
+    display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;
+  }
+  .owner-name{
+    font-family:var(--font-head);font-weight:800;
+    font-size:1.32rem;letter-spacing:.05em;text-transform:uppercase;
+    line-height:1;color:var(--ink);
+  }
+  .owner-role{
+    display:block;margin-top:5px;
+    font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--flame-ink);font-weight:600;
+  }
+  .owner-sign .link-arrow{margin-left:auto;}
+
+  /* ---------- visit ---------- */
+  .visit-grid{
+    display:grid;grid-template-columns:.9fr 1.1fr;
+    gap:clamp(32px,6vw,80px);align-items:start;
+  }
+  .visit-copy p{color:var(--cream-soft);margin-top:var(--s4);}
+  .visit-copy .btn{margin-top:var(--s5);}
+  .loc-card{
+    background:rgba(245,242,236,.04);
+    border:1px solid var(--line-dark);
+    border-radius:var(--radius);
+    padding:clamp(20px,3vw,32px);
+  }
+  .loc-row{
+    display:flex;gap:var(--s3);align-items:flex-start;
+    padding-block:var(--s4);
+    border-bottom:1px solid var(--line-dark);
+  }
+  .loc-row:first-child{padding-top:0;}
+  .loc-row:last-of-type{border-bottom:0;}
+  .loc-row svg{flex:none;color:var(--flame);margin-top:3px;}
+  .loc-label{
+    display:block;
+    font-size:.66rem;font-weight:600;letter-spacing:.19em;
+    text-transform:uppercase;color:var(--cream-faint);
+    margin-bottom:3px;
+  }
+  .loc-value{font-size:1.05rem;color:var(--paper);max-width:none;line-height:1.45;}
+  .loc-value a{
+    text-decoration:none;border-bottom:1px solid rgba(245,242,236,.28);
+    display:inline-block;min-height:28px;
+  }
+  .loc-value a:hover{border-color:var(--flame);color:var(--flame-bright);}
+  .loc-actions{
+    display:flex;flex-wrap:wrap;gap:var(--s3);
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line-dark);
+  }
+  .loc-actions .btn{flex:1 1 160px;}
+
+  /* ---------- final band ---------- */
+  .call-band{
+    background:var(--flame);color:#1A1205;
+    padding-block:clamp(48px,6.5vw,80px);
+  }
+  .call-band-inner{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:var(--s6);
+  }
+  .call-band .eyebrow{color:#6B3F00;}
+  .call-band h2{
+    color:#1A1205;font-size:clamp(2.1rem,4.6vw,3.3rem);max-width:18ch;
+  }
+  .call-band p{margin-top:var(--s3);color:#3B2708;max-width:40ch;font-weight:500;}
+  .call-phone{
+    display:inline-flex;align-items:center;gap:12px;
+    font-family:var(--font-head);font-weight:800;
+    font-size:clamp(1.55rem,3.4vw,2.15rem);
+    letter-spacing:.03em;color:#1A1205;text-decoration:none;
+    border-bottom:3px solid rgba(26,18,5,.35);
+    padding-bottom:2px;min-height:48px;
+  }
+  .call-phone:hover{border-color:#1A1205;}
+  .call-band-actions{display:flex;flex-direction:column;gap:var(--s3);}
+  .call-band-actions .btn-dark{width:100%;}
+
+  /* ---------- footer ---------- */
+  .site-footer{
+    background:var(--ink);color:var(--cream-soft);
+    padding-block:var(--s7) var(--s5);
+    border-top:1px solid rgba(245,242,236,.1);
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:1.4fr .8fr .8fr;
+    gap:var(--s6);
+  }
+  .footer-brand{
+    display:inline-flex;align-items:center;gap:12px;
+    text-decoration:none;color:var(--paper);min-height:48px;
+  }
+  .footer-blurb{
+    margin-top:var(--s4);font-size:var(--fs-small);
+    color:var(--cream-faint);max-width:34ch;
+  }
+  .footer-col h3{
+    font-size:.78rem;letter-spacing:.18em;font-weight:700;
+    color:var(--paper);margin-bottom:var(--s3);
+  }
+  .footer-col li{margin-bottom:2px;}
+  .footer-col a,.footer-col span{
+    display:inline-block;padding-block:9px;
+    font-size:var(--fs-small);color:var(--cream-soft);text-decoration:none;
+    min-height:44px;
+  }
+  .footer-col a:hover{color:var(--flame-bright);}
+  .footer-col .addr{line-height:1.5;padding-block:6px;}
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;gap:var(--s3) var(--s5);
+    justify-content:space-between;align-items:center;
+    margin-top:var(--s6);padding-top:var(--s4);
+    border-top:1px solid rgba(245,242,236,.1);
+    font-size:.8rem;color:var(--cream-faint);
+  }
+  .footer-bottom a{color:var(--cream-soft);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;}
+  .footer-bottom a:hover{color:var(--flame-bright);}
+
+  /* ---------- mobile call bar ---------- */
+  .mobile-bar{
+    display:none;
+    position:fixed;left:0;right:0;bottom:0;z-index:80;
+    background:rgba(16,19,22,.97);
+    border-top:1px solid rgba(244,163,28,.28);
+    padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+    gap:8px;
+  }
+  .mobile-bar a{
+    flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:50px;border-radius:var(--radius);
+    font-family:var(--font-head);font-weight:700;font-size:1.05rem;
+    letter-spacing:.06em;text-transform:uppercase;text-decoration:none;
+  }
+  .mobile-bar .bar-call{background:var(--flame);color:#1A1205;}
+  .mobile-bar .bar-map{background:rgba(245,242,236,.1);color:var(--paper);border:1px solid rgba(245,242,236,.24);}
+  @media (max-width:780px){
+    .mobile-bar{display:flex;}
+    body{padding-bottom:70px;}
+    .nav-links{display:none;}
+    .section{padding-block:40px;}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:960px){
+    .weld-grid,.insp-grid,.owner-grid,.visit-grid{grid-template-columns:1fr;}
+    .weld-photo{order:-1;}
+    .weld-photo img{aspect-ratio:16/10;}
+    .owner-photo img{aspect-ratio:16/10;}
+    .owner-photo{order:-1;}
+    .insp-media{order:-1;}
+    .insp-media img{aspect-ratio:16/10;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .footer-brand-col{grid-column:1 / -1;}
+  }
+  @media (max-width:600px){
+    .hero{min-height:0;}
+    .hero-inner{padding-block:var(--s7) var(--s7);}
+    .hero-brandline{font-size:.9rem;margin-bottom:var(--s4);}
+    .hero-actions .btn{width:100%;}
+    .hero-meta{gap:10px 20px;font-size:.875rem;}
+    .insp-list{grid-template-columns:1fr;}
+    .call-mid-actions{width:100%;}
+    .footer-grid{grid-template-columns:1fr;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+    .service{grid-template-columns:1fr;gap:var(--s2);}
+    .service-num{padding-top:0;}
+  }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Horst Welding and Automotive, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="8" fill="#F4A31C"></rect>
+        <path d="M10 29 22 13l12 16" fill="none" stroke="#101316" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M13 34h18" stroke="#101316" stroke-width="3.4" stroke-linecap="round"></path>
+      </svg>
+      <span>
+        <span class="brand-name">HORST</span>
+        <span class="brand-sub">Welding &amp; Automotive</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">What we do</a>
+      <a href="#welding">Welding</a>
+      <a href="#inspections">Inspections</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="nav-call" href="tel:+15702530549">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+      (570) 253-0549
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-img" src="assets/hero.jpg" width="1800" height="1200" alt="A mechanic in safety gear welding the frame of a vehicle in a workshop, with sparks flying." fetchpriority="high" decoding="async">
+    <div class="wrap hero-inner">
+      <p class="hero-brandline"><span class="rule" aria-hidden="true"></span>Horst Welding &amp; Automotive</p>
+      <span class="eyebrow">Honesdale, PA &middot; Repair &middot; Welding &middot; Inspections</span>
+      <h1 id="hero-title">When duct tape fails, <span class="hl">weld it.</span></h1>
+      <p class="hero-lead">Jason Horst repairs vehicles, welds metal, runs a lathe and does PA safety inspections at 8 Ranner Dr. One shop, one set of hands, a straight answer about what your rig needs.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+15702530549">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          Call the shop
+        </a>
+        <a class="btn btn-ghost" href="https://maps.google.com/?q=8+Ranner+Dr+Honesdale+PA+18431" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+          Directions
+        </a>
+      </div>
+      <p class="hero-meta">
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+          8 Ranner Dr, Honesdale, PA
+        </span>
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17h2l2-5h10l2 5h2"></path><circle cx="7" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg>
+          Cars, bikes, trailers, medium trucks
+        </span>
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
+          Call for hours
+        </span>
+      </p>
+    </div>
+
+    <div class="sticker" aria-hidden="true">
+      <span class="sticker-kicker">PA safety inspections</span>
+      <strong>Sticker<br>day</strong>
+      <span class="list">Cars, motorcycles, trailers and medium trucks.</span>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section on-paper" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">01 / What we do</span>
+        <h2 id="services-title">Four kinds of work. One guy who does all four.</h2>
+        <p>Most repair shops send welding out. Most welders never touch a brake line. Here the same hands take the job from the first look to the last weld.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service">
+          <span class="service-num" aria-hidden="true">01</span>
+          <div>
+            <h3>Auto repair and service</h3>
+            <p>Cars and light trucks. Engine work, brakes, suspension, exhaust, and the rattle you cannot find. Tell us the symptom and we will track it down.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <span class="service-num" aria-hidden="true">02</span>
+          <div>
+            <h3>Welding and metal fabrication</h3>
+            <p>Repair work and custom fabrication. Trailer frames, plow mounts, brackets, gates, exhaust hangers and one off parts built to fit the job.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <span class="service-num" aria-hidden="true">03</span>
+          <div>
+            <h3>Machining work</h3>
+            <p>For the part you cannot buy off the shelf anymore. Bring the worn piece. We will measure it and make it fit again.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <span class="service-num" aria-hidden="true">04</span>
+          <div>
+            <h3>PA safety inspections</h3>
+            <p>State safety inspections for cars, motorcycles, trailers and medium trucks. We look it over and tell you what it needs before we start.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="shop-strip">
+        <figure>
+          <img src="assets/shop.jpg" width="1500" height="844" alt="A car raised on a lift inside a repair shop, with tools and equipment along the wall." loading="lazy" decoding="async">
+          <figcaption>Repair work on the lift, diagnostics on the bench.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/truck.jpg" width="1400" height="933" alt="Mechanics working on trucks inside a garage bay." loading="lazy" decoding="async">
+          <figcaption>Room for medium trucks, trailers and the odd oversized problem.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WELDING ============ -->
+  <section class="section on-dark" id="welding" aria-labelledby="welding-title">
+    <div class="wrap weld-grid">
+      <div class="weld-copy">
+        <span class="eyebrow">02 / Welding and fabrication</span>
+        <h2 id="welding-title">A repair that outlives the machine.</h2>
+        <p>Duct tape gets you home. A real weld gets you through next winter.</p>
+        <p>Cracked trailer frame, torn plow mount, a hinge nobody wants to touch. We cut out the bad metal, fit new steel and weld it so the fix holds. If the part cannot be bought, we build it from scratch.</p>
+        <p class="weld-quote">When ductape fails weld it.</p>
+        <ul class="job-list" aria-label="Common fabrication work">
+          <li>Trailer frames</li>
+          <li>Plow mounts</li>
+          <li>Gates</li>
+          <li>Exhaust hangers</li>
+          <li>Brackets</li>
+          <li>Hitches</li>
+          <li>One off parts</li>
+        </ul>
+      </div>
+
+      <div class="weld-photo">
+        <img src="assets/weld.jpg" width="1200" height="1800" alt="A welder in a shop welding a metal frame, with sparks coming off the joint." loading="lazy" decoding="async">
+        <div class="weld-caption">
+          <strong>Bring the broken part</strong>
+          <span>We will tell you if it can be repaired or if it needs to be rebuilt.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MID CALL ============ -->
+  <section class="call-mid" aria-labelledby="call-mid-title">
+    <img class="call-mid-img" src="assets/sparks.jpg" width="1200" height="1800" alt="" loading="lazy" decoding="async">
+    <div class="wrap call-mid-inner">
+      <div>
+        <span class="eyebrow">Talk to the shop</span>
+        <h2 id="call-mid-title">Something broke. Describe it to Jason.</h2>
+        <p>He will tell you if it is a weld, a part or a whole new bracket, and whether it is worth fixing at all. That saves you a tow and a week without the vehicle.</p>
+      </div>
+      <div class="call-mid-actions">
+        <a class="btn btn-primary" href="tel:+15702530549">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          (570) 253-0549
+        </a>
+        <small>Shop line. Mobile listed below.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSPECTIONS ============ -->
+  <section class="section on-paper" id="inspections" aria-labelledby="inspections-title">
+    <div class="wrap insp-grid">
+      <div class="insp-copy">
+        <span class="eyebrow">03 / PA safety inspections</span>
+        <h2 id="inspections-title">Sticker day, without the runaround.</h2>
+        <p>We inspect four kinds of vehicles. Call first, and we will tell you when to bring it and what to have ready.</p>
+
+        <ul class="insp-list">
+          <li class="insp-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16h16"></path><path d="M5 16l1.6-4.6A2 2 0 0 1 8.5 10h7a2 2 0 0 1 1.9 1.4L19 16"></path><path d="M4 16v2.5h3V16"></path><path d="M17 16v2.5h3V16"></path><path d="M7 10V8h10v2"></path></svg>
+            Cars
+          </li>
+          <li class="insp-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5.5" cy="17" r="3"></circle><circle cx="18" cy="17" r="3"></circle><path d="M5.5 17l3-6h5l4.5 6"></path><path d="M8.5 11l2-4h3"></path><path d="M16 11l2-2"></path></svg>
+            Motorcycles
+          </li>
+          <li class="insp-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8h13v9H3z"></path><circle cx="8.5" cy="18.5" r="2"></circle><path d="M16 11h5"></path><path d="M16 8l4 3"></path></svg>
+            Trailers
+          </li>
+          <li class="insp-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17V9h7l3 3h8v5"></path><path d="M10 9v8"></path><circle cx="7" cy="19" r="2"></circle><circle cx="17" cy="19" r="2"></circle><path d="M6 9V6h4v3"></path></svg>
+            Medium trucks
+          </li>
+        </ul>
+
+        <p class="insp-note"><strong>Need work to pass?</strong> We do the repair here, so you are not running your rig between two shops and waiting on a call back.</p>
+      </div>
+
+      <div class="insp-media">
+        <img src="assets/moto.jpg" width="1400" height="933" alt="A motorcycle on a stand in a repair shop, with a mechanic working at the front wheel." loading="lazy" decoding="async">
+        <span class="insp-tag">PA safety inspection</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OWNER ============ -->
+  <section class="section on-cream" id="about" aria-labelledby="about-title">
+    <div class="wrap owner-grid">
+      <div class="owner-photo">
+        <img src="assets/engine.jpg" width="1400" height="933" alt="A mechanic in blue coveralls checking under the hood of a car in a shop." loading="lazy" decoding="async">
+      </div>
+      <div class="owner-copy">
+        <span class="eyebrow">04 / The shop</span>
+        <h2 id="about-title">You talk to the man doing the work.</h2>
+        <p>Jason Horst owns the shop. When you call, you get Jason. When your truck goes on the lift, Jason is under it. No service writer, no phone tree, no ticket lost on a desk.</p>
+        <p>The line on the shop is <strong>"When ductape fails weld it."</strong> It is a joke and a standard. Duct tape is not a repair. A sound weld, a machined part and a real inspection are.</p>
+        <p>If you want to see the work, the shop posts jobs on Facebook. That page is the closest thing this place has to a lobby.</p>
+
+        <div class="owner-sign">
+          <div>
+            <span class="owner-name">Jason Horst</span>
+            <span class="owner-role">Owner</span>
+          </div>
+          <a class="link-arrow" href="https://facebook.com/weldislife" target="_blank" rel="noopener">
+            See the work on Facebook
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="section on-dark" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit-grid">
+      <div class="visit-copy">
+        <span class="eyebrow">05 / Find the shop</span>
+        <h2 id="visit-title">On Ranner Drive.</h2>
+        <p>Off the main road in Honesdale, next to the work that pays the bills. Call before you haul anything over, so Jason is at the shop and not out on a job.</p>
+        <p>Trailer in tow? Say so on the phone and he will tell you where to pull in.</p>
+        <a class="btn btn-primary" href="tel:+15702530549">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          Call (570) 253-0549
+        </a>
+      </div>
+
+      <div class="loc-card">
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+          <div>
+            <span class="loc-label">Address</span>
+            <p class="loc-value"><a href="https://maps.google.com/?q=8+Ranner+Dr+Honesdale+PA+18431" target="_blank" rel="noopener">8 Ranner Dr<br>Honesdale, PA 18431</a></p>
+          </div>
+        </div>
+
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          <div>
+            <span class="loc-label">Shop phone</span>
+            <p class="loc-value"><a href="tel:+15702530549">(570) 253-0549</a></p>
+          </div>
+        </div>
+
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M11 18.5h2"></path></svg>
+          <div>
+            <span class="loc-label">Mobile (call or text)</span>
+            <p class="loc-value"><a href="tel:+15705752315">(570) 575-2315</a></p>
+          </div>
+        </div>
+
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
+          <div>
+            <span class="loc-label">Hours</span>
+            <p class="loc-value">Call for hours. The schedule moves with the work on the bench.</p>
+          </div>
+        </div>
+
+        <div class="loc-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3l4 4v5h-3"></path><path d="M10 17H3V6h11v11"></path><circle cx="7" cy="18.5" r="1.8"></circle><circle cx="17" cy="18.5" r="1.8"></circle></svg>
+          <div>
+            <span class="loc-label">Facebook</span>
+            <p class="loc-value"><a href="https://facebook.com/weldislife" target="_blank" rel="noopener">facebook.com/weldislife</a></p>
+          </div>
+        </div>
+
+        <div class="loc-actions">
+          <a class="btn btn-dark" href="https://maps.google.com/?q=8+Ranner+Dr+Honesdale+PA+18431" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+            Open in Maps
+          </a>
+          <a class="btn btn-ghost" href="tel:+15705752315">Text the mobile</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALL BAND ============ -->
+  <section class="call-band" id="call" aria-labelledby="call-title">
+    <div class="wrap call-band-inner">
+      <div>
+        <span class="eyebrow">One call, straight answer</span>
+        <h2 id="call-title">Bring it in. Or call first.</h2>
+        <p>A strange noise, a cracked frame, a sticker that runs out this month. Start with a phone call.</p>
+      </div>
+      <div class="call-band-actions">
+        <a class="call-phone" href="tel:+15702530549">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+          (570) 253-0549
+        </a>
+        <a class="btn btn-dark" href="https://maps.google.com/?q=8+Ranner+Dr+Honesdale+PA+18431" target="_blank" rel="noopener">Directions to the shop</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <a class="footer-brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="8" fill="#F4A31C"></rect>
+            <path d="M10 29 22 13l12 16" fill="none" stroke="#101316" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M13 34h18" stroke="#101316" stroke-width="3.4" stroke-linecap="round"></path>
+          </svg>
+          <span>
+            <span class="brand-name">HORST</span>
+            <span class="brand-sub">Welding &amp; Automotive</span>
+          </span>
+        </a>
+        <p class="footer-blurb">Auto repair, welding and metal fabrication, machining, and PA safety inspections in Honesdale, PA.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Find us</h3>
+        <ul>
+          <li><a class="addr" href="https://maps.google.com/?q=8+Ranner+Dr+Honesdale+PA+18431" target="_blank" rel="noopener">8 Ranner Dr<br>Honesdale, PA 18431</a></li>
+          <li><a href="tel:+15702530549">Shop (570) 253-0549</a></li>
+          <li><a href="tel:+15705752315">Mobile (570) 575-2315</a></li>
+          <li><a href="https://facebook.com/weldislife" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Good to know</h3>
+        <ul>
+          <li><span>Hours: call for hours</span></li>
+          <li><span>Owner: Jason Horst</span></li>
+          <li><span>Inspections: cars, bikes, trailers, medium trucks</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Horst Welding and Automotive, Honesdale, PA</span>
+      <span>Photographs from Pexels.</span>
+      <a href="https://modularitynet.com/" target="_blank" rel="noopener">Demo site by Modularity Networks</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="bar-call" href="tel:+15702530549">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+    Call the shop
+  </a>
+  <a class="bar-map" href="https://maps.google.com/?q=8+Ranner+Dr+Honesdale+PA+18431" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+    Directions
+  </a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutomotiveBusiness",
+  "name": "Horst Welding and Automotive",
+  "description": "Automotive repair and service, welding and metal fabrication, machining work, and PA safety inspections for cars, motorcycles, trailers and medium trucks.",
+  "telephone": "+1-570-253-0549",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8 Ranner Dr",
+    "addressLocality": "Honesdale",
+    "addressRegion": "PA",
+    "postalCode": "18431",
+    "addressCountry": "US"
+  },
+  "areaServed": "Honesdale, PA",
+  "founder": { "@type": "Person", "name": "Jason Horst" },
+  "sameAs": ["https://facebook.com/weldislife"]
+}
+</script>
+
+</body>
+</html>
