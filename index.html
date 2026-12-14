@@ -1856,11 +1856,15 @@
         emptyStates.forEach(function (e) { e.classList.add('is-hidden'); });
 
         var matches = 0;
+        var seen = {};
         cards.forEach(function (c) {
           var hay = c.getAttribute('data-search') || '';
+          var href = c.getAttribute('href');
           var isMatch = hay.indexOf(query) !== -1;
+          // A business can sit in more than one area tab. Show it once.
+          if (isMatch && seen[href]) { isMatch = false; }
+          if (isMatch) { seen[href] = true; matches++; }
           c.classList.toggle('is-hidden', !isMatch);
-          if (isMatch) matches++;
         });
 
         searchStatus.textContent = matches === 0
