@@ -234,13 +234,13 @@
   }
   .hero-img{
     position:absolute;inset:0;z-index:-2;
-    width:100%;height:100%;object-fit:cover;object-position:center 42%;
+    width:100%;height:100%;object-fit:cover;object-position:center 46%;
   }
   .hero::after{
     content:"";position:absolute;inset:0;z-index:-1;
     background:
-      linear-gradient(90deg,rgba(9,11,13,.9) 0%,rgba(9,11,13,.66) 46%,rgba(9,11,13,.16) 100%),
-      linear-gradient(0deg,rgba(9,11,13,.86) 0%,rgba(9,11,13,.05) 52%,rgba(9,11,13,.24) 100%);
+      linear-gradient(90deg,rgba(9,11,13,.86) 0%,rgba(9,11,13,.58) 48%,rgba(9,11,13,.08) 100%),
+      linear-gradient(0deg,rgba(9,11,13,.84) 0%,rgba(9,11,13,.04) 54%,rgba(9,11,13,.2) 100%);
   }
   .hero-inner{
     padding-block:clamp(56px,8vw,96px);
@@ -332,7 +332,7 @@
   }
 
   .shop-strip{
-    display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);
+    display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);
     margin-top:clamp(32px,4vw,48px);
   }
   .shop-strip img{
@@ -343,7 +343,8 @@
     margin-top:var(--s2);
     font-size:.82rem;color:var(--text-soft);
   }
-  @media (max-width:640px){.shop-strip{grid-template-columns:1fr;}}
+  @media (max-width:860px){.shop-strip{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.shop-strip{grid-template-columns:1fr;}}
 
   /* ---------- welding ---------- */
   .weld-grid{
@@ -465,15 +466,24 @@
   }
 
   /* ---------- owner ---------- */
-  .owner-grid{
-    display:grid;grid-template-columns:.9fr 1.1fr;
-    gap:clamp(32px,6vw,80px);align-items:center;
-  }
-  .owner-photo img{
-    width:100%;aspect-ratio:4/5;object-fit:cover;
-    border-radius:var(--radius);box-shadow:var(--shadow);
-  }
+  .owner-inner{max-width:760px;}
   .owner-copy p{color:var(--text-soft);margin-top:var(--s3);}
+  .owner-copy p:first-of-type{margin-top:var(--s4);}
+  .owner-pull{
+    margin-top:var(--s5);padding:var(--s4) var(--s4) var(--s4) var(--s5);
+    background:#FBF9F4;border-left:4px solid var(--flame);
+    border-radius:0 var(--radius) var(--radius) 0;
+    font-family:var(--font-head);font-weight:700;
+    font-size:clamp(1.4rem,2.6vw,1.85rem);line-height:1.12;
+    text-transform:uppercase;letter-spacing:.02em;color:var(--ink);
+    max-width:34ch;
+  }
+  .owner-pull span{
+    display:block;margin-top:var(--s2);
+    font-family:var(--font-body);font-weight:400;
+    font-size:.88rem;line-height:1.5;letter-spacing:0;
+    text-transform:none;color:var(--text-soft);
+  }
   .owner-sign{
     margin-top:var(--s5);padding-top:var(--s4);
     border-top:1px solid var(--line);
@@ -521,7 +531,7 @@
   .loc-value{font-size:1.05rem;color:var(--paper);max-width:none;line-height:1.45;}
   .loc-value a{
     text-decoration:none;border-bottom:1px solid rgba(245,242,236,.28);
-    display:inline-block;min-height:28px;
+    display:inline-block;min-height:44px;padding-block:9px;
   }
   .loc-value a:hover{border-color:var(--flame);color:var(--flame-bright);}
   .loc-actions{
@@ -623,11 +633,9 @@
 
   /* ---------- responsive ---------- */
   @media (max-width:960px){
-    .weld-grid,.insp-grid,.owner-grid,.visit-grid{grid-template-columns:1fr;}
+    .weld-grid,.insp-grid,.visit-grid{grid-template-columns:1fr;}
     .weld-photo{order:-1;}
     .weld-photo img{aspect-ratio:16/10;}
-    .owner-photo img{aspect-ratio:16/10;}
-    .owner-photo{order:-1;}
     .insp-media{order:-1;}
     .insp-media img{aspect-ratio:16/10;}
     .footer-grid{grid-template-columns:1fr 1fr;}
@@ -769,6 +777,10 @@
           <figcaption>Repair work on the lift, diagnostics on the bench.</figcaption>
         </figure>
         <figure>
+          <img src="assets/engine.jpg" width="1400" height="933" alt="A mechanic in coveralls checking the engine bay of a car." loading="lazy" decoding="async">
+          <figcaption>Service work, from a rough idle to a brake job.</figcaption>
+        </figure>
+        <figure>
           <img src="assets/truck.jpg" width="1400" height="933" alt="Mechanics working on trucks inside a garage bay." loading="lazy" decoding="async">
           <figcaption>Room for medium trucks, trailers and the odd oversized problem.</figcaption>
         </figure>
@@ -864,27 +876,28 @@
 
   <!-- ============ OWNER ============ -->
   <section class="section on-cream" id="about" aria-labelledby="about-title">
-    <div class="wrap owner-grid">
-      <div class="owner-photo">
-        <img src="assets/engine.jpg" width="1400" height="933" alt="A mechanic in blue coveralls checking under the hood of a car in a shop." loading="lazy" decoding="async">
-      </div>
+    <div class="wrap owner-inner">
+      <span class="eyebrow">04 / The shop</span>
+      <h2 id="about-title">You talk to the man doing the work.</h2>
       <div class="owner-copy">
-        <span class="eyebrow">04 / The shop</span>
-        <h2 id="about-title">You talk to the man doing the work.</h2>
         <p>Jason Horst owns the shop. When you call, you get Jason. When your truck goes on the lift, Jason is under it. No service writer, no phone tree, no ticket lost on a desk.</p>
         <p>The line on the shop is <strong>"When ductape fails weld it."</strong> It is a joke and a standard. Duct tape is not a repair. A sound weld, a machined part and a real inspection are.</p>
         <p>If you want to see the work, the shop posts jobs on Facebook. That page is the closest thing this place has to a lobby.</p>
+      </div>
 
-        <div class="owner-sign">
-          <div>
-            <span class="owner-name">Jason Horst</span>
-            <span class="owner-role">Owner</span>
-          </div>
-          <a class="link-arrow" href="https://facebook.com/weldislife" target="_blank" rel="noopener">
-            See the work on Facebook
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
-          </a>
+      <p class="owner-pull">One shop. One set of hands. Every job.
+        <span>Repair, welding, machining and inspection under one roof at 8 Ranner Dr.</span>
+      </p>
+
+      <div class="owner-sign">
+        <div>
+          <span class="owner-name">Jason Horst</span>
+          <span class="owner-role">Owner</span>
         </div>
+        <a class="link-arrow" href="https://facebook.com/weldislife" target="_blank" rel="noopener">
+          See the work on Facebook
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+        </a>
       </div>
     </div>
   </section>
