@@ -343,7 +343,11 @@
     margin-top:var(--s2);
     font-size:.82rem;color:var(--text-soft);
   }
-  @media (max-width:860px){.shop-strip{grid-template-columns:1fr 1fr;}}
+  @media (max-width:860px){
+    .shop-strip{grid-template-columns:1fr 1fr;}
+    .shop-strip figure:last-child{grid-column:1 / -1;}
+    .shop-strip figure:last-child img{aspect-ratio:21/9;}
+  }
   @media (max-width:560px){.shop-strip{grid-template-columns:1fr;}}
 
   /* ---------- welding ---------- */
@@ -352,7 +356,8 @@
     gap:clamp(32px,6vw,80px);align-items:center;
   }
   .weld-copy p{color:var(--cream-soft);margin-top:var(--s4);}
-  .weld-copy h2{max-width:18ch;}
+  .weld-copy h2{max-width:20ch;}
+  @media (max-width:960px){.weld-copy h2{max-width:none;}}
   .weld-quote{
     margin-top:var(--s5);padding-left:var(--s4);
     border-left:3px solid var(--flame);
@@ -550,7 +555,7 @@
     display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
     gap:var(--s6);
   }
-  .call-band .eyebrow{color:#6B3F00;}
+  .call-band .eyebrow{color:#4E2D00;}
   .call-band h2{
     color:#1A1205;font-size:clamp(2.1rem,4.6vw,3.3rem);max-width:18ch;
   }
@@ -625,10 +630,12 @@
   .mobile-bar .bar-call{background:var(--flame);color:#1A1205;}
   .mobile-bar .bar-map{background:rgba(245,242,236,.1);color:var(--paper);border:1px solid rgba(245,242,236,.24);}
   @media (max-width:780px){
-    .mobile-bar{display:flex;}
-    body{padding-bottom:70px;}
     .nav-links{display:none;}
     .section{padding-block:40px;}
+  }
+  @media (max-width:720px){
+    .mobile-bar{display:flex;}
+    body{padding-bottom:70px;}
   }
 
   /* ---------- responsive ---------- */
@@ -653,6 +660,9 @@
     .footer-bottom{flex-direction:column;align-items:flex-start;}
     .service{grid-template-columns:1fr;gap:var(--s2);}
     .service-num{padding-top:0;}
+    .brand-sub{display:none;}
+    .brand-name{font-size:1.32rem;}
+    .nav-call{padding:0 14px;font-size:.96rem;}
   }
 </style>
 </head>
@@ -778,11 +788,11 @@
         </figure>
         <figure>
           <img src="assets/engine.jpg" width="1400" height="933" alt="A mechanic in coveralls checking the engine bay of a car." loading="lazy" decoding="async">
-          <figcaption>Service work, from a rough idle to a brake job.</figcaption>
+          <figcaption>Service work, from idle to brakes.</figcaption>
         </figure>
         <figure>
           <img src="assets/truck.jpg" width="1400" height="933" alt="Mechanics working on trucks inside a garage bay." loading="lazy" decoding="async">
-          <figcaption>Room for medium trucks, trailers and the odd oversized problem.</figcaption>
+          <figcaption>Room for trucks and trailers.</figcaption>
         </figure>
       </div>
     </div>
