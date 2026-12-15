@@ -1561,5 +1561,13 @@
     "category": "Puerto Rican Restaurant",
     "region": "Wallenpaupack",
     "added": "2026-12-10"
+  },
+  {
+    "slug": "electric-and-plumbing-services-honesdale",
+    "name": "Electric and Plumbing Services LLC",
+    "location": "Honesdale, PA",
+    "category": "Electrician, Plumber & Generator Dealer",
+    "region": "Wallenpaupack",
+    "added": "2026-12-15"
   }
 ]

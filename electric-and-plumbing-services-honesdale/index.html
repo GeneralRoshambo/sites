@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Electric and Plumbing Services LLC. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Electrical panel: ranjeet ., photo 27928762. Plumbing pipework: Anil Karakaya, photo 6419128.
+     Standby generator: Ezrah Lane, photo 5693845. Service van: Tima Miroshnichenko, photo 6196224. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111827">
+<title>Electric and Plumbing Services LLC | Electrician, Plumber and Generator Dealer in Honesdale, PA</title>
+<meta name="description" content="Electric and Plumbing Services LLC at 968 Main Street, Suite A, Honesdale, PA. Electrical and plumbing repair, installation and inspections, water heaters, and Generac and Cummins home standby generators. Open 24 hours. Call (570) 230-4880.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%230BB4EF'/%3E%3Cpath d='M25 7 12 25h8l-2 12 14-19h-8l1-11z' fill='%23111827'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --ink:#111827;
+    --ink-2:#0B1220;
+    --ink-3:#1B2434;
+    --paper:#F6F7F9;
+    --paper-2:#EDF0F4;
+    --white:#FFFFFF;
+    --text:#1F2937;
+    --text-soft:#4B5563;
+    --line:#DCE1E8;
+    --line-dark:rgba(255,255,255,.14);
+    --cream-soft:#C9D2DE;
+    --cream-faint:#A3AEBD;
+    --cyan:#0BB4EF;
+    --cyan-bright:#48C9F5;
+    --cyan-ink:#075E7E;
+    --cyan-wash:#E6F7FD;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:10px;
+    --header-h:76px;
+
+    --font-body:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+
+    --fs-hero:clamp(2.75rem,5.4vw,4rem);
+    --fs-h2:clamp(2rem,3.6vw,2.85rem);
+    --fs-h3:1.3rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.3vw,1.1875rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.75rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust:100%;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+
+  body{
+    background:var(--paper);
+    color:var(--text);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+  p{max-width:66ch;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:800;
+    line-height:1;
+    letter-spacing:.01em;
+    text-transform:uppercase;
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:.92;}
+  h2{font-size:var(--fs-h2);line-height:.96;}
+  h3{font-size:var(--fs-h3);line-height:1.1;letter-spacing:.02em;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--cyan);
+    outline-offset:2px;
+    border-radius:2px;
+  }
+  .on-paper a:focus-visible,.on-white a:focus-visible,.trust a:focus-visible{outline-color:var(--cyan-ink);}
+  .call-band a:focus-visible{outline-color:var(--ink);}
+  .emergency a:focus-visible{outline-color:var(--ink);}
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+  }
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--cyan);color:var(--ink-2);font-weight:600;
+    padding:14px 20px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin-inline:auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+
+  .section{padding-block:clamp(48px,7vw,96px);}
+  .on-paper{background:var(--paper);color:var(--text);}
+  .on-white{background:var(--white);color:var(--text);}
+  .on-dark{background:var(--ink);color:#E8ECF2;}
+  .on-ink{background:var(--ink-2);color:#E8ECF2;}
+  .on-cream{background:var(--paper-2);color:var(--text);}
+  .on-dark h2,.on-dark h3,.on-ink h2,.on-ink h3{color:var(--white);}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    font-family:var(--font-body);
+    font-size:var(--fs-eyebrow);
+    font-weight:600;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--cyan-ink);
+    margin-bottom:var(--s3);
+  }
+  .eyebrow::before{
+    content:"";width:24px;height:2px;background:currentColor;flex:none;
+  }
+  .on-dark .eyebrow,.on-ink .eyebrow{color:var(--cyan);}
+
+  .section-head{max-width:700px;margin-bottom:clamp(32px,4vw,48px);}
+  .section-head p{
+    color:var(--text-soft);
+    margin-top:var(--s3);
+    font-size:var(--fs-lead);
+    line-height:1.6;
+  }
+  .on-dark .section-head p,.on-ink .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+    min-height:52px;padding:0 var(--s4);
+    border:1px solid transparent;border-radius:var(--radius);
+    font-family:var(--font-head);font-weight:700;font-size:1.15rem;
+    letter-spacing:.05em;text-transform:uppercase;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-lg{min-height:58px;padding:0 var(--s5);font-size:1.32rem;}
+  .btn-primary{background:var(--cyan);color:var(--ink-2);border-color:var(--cyan);}
+  .btn-primary:hover{background:var(--cyan-bright);border-color:var(--cyan-bright);}
+  .btn-dark{background:var(--ink);color:var(--white);border-color:var(--ink);}
+  .btn-dark:hover{background:var(--ink-3);border-color:var(--ink-3);}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.42);}
+  .btn-ghost:hover{background:rgba(255,255,255,.1);border-color:var(--white);}
+
+  .link-arrow{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:44px;
+    font-weight:600;color:var(--cyan-ink);text-decoration:none;
+    border-bottom:1px solid rgba(7,94,126,.32);
+  }
+  .link-arrow:hover{color:var(--ink);border-color:var(--ink);}
+  .on-ink .link-arrow{color:var(--cyan);border-bottom-color:rgba(11,180,239,.4);}
+  .on-ink .link-arrow:hover{color:var(--white);border-color:var(--white);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:var(--ink);
+    border-bottom:1px solid rgba(11,180,239,.22);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s3);min-height:var(--header-h);
+  }
+  .brand{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:48px;text-decoration:none;color:var(--white);
+  }
+  .brand-mark{width:44px;height:44px;flex:none;}
+  .brand-text{display:flex;flex-direction:column;line-height:1;}
+  .brand-name{
+    display:block;
+    font-family:var(--font-head);font-weight:800;
+    font-size:clamp(1.05rem,2.1vw,1.5rem);letter-spacing:.04em;
+    line-height:1;text-transform:uppercase;white-space:nowrap;
+  }
+  .brand-sub{
+    display:block;margin-top:5px;
+    font-family:var(--font-body);
+    font-size:.6rem;font-weight:500;letter-spacing:.17em;
+    text-transform:uppercase;color:#A9C6D6;white-space:nowrap;
+  }
+  .nav-links{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 var(--s3);border-radius:6px;
+    color:#D5DCE6;font-size:.92rem;font-weight:500;
+    text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--white);background:rgba(255,255,255,.08);}
+  .nav-call{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:46px;padding:0 20px;border-radius:var(--radius);
+    background:var(--cyan);color:var(--ink-2);
+    font-family:var(--font-head);font-weight:700;
+    font-size:clamp(.98rem,1.4vw,1.12rem);letter-spacing:.04em;
+    text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .nav-call:hover{background:var(--cyan-bright);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;isolation:isolate;
+    display:flex;align-items:center;
+    min-height:min(86vh,760px);
+    background:var(--ink);
+    color:#EDF1F6;
+    overflow:hidden;
+  }
+  .hero-img{
+    position:absolute;inset:0;z-index:-2;
+    width:100%;height:100%;object-fit:cover;object-position:70% 38%;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      linear-gradient(90deg,rgba(11,14,22,.95) 0%,rgba(11,14,22,.87) 36%,rgba(11,14,22,.5) 68%,rgba(11,14,22,.24) 100%),
+      linear-gradient(0deg,rgba(11,14,22,.92) 0%,rgba(11,14,22,.12) 48%,rgba(11,14,22,0) 100%);
+  }
+  .hero-inner{padding-block:clamp(56px,8vw,96px);max-width:800px;}
+  .hero-brandline{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    font-family:var(--font-head);font-weight:700;
+    font-size:clamp(1rem,1.5vw,1.15rem);letter-spacing:.11em;text-transform:uppercase;
+    color:var(--white);
+    margin-bottom:var(--s3);
+  }
+  .hero-brandline .rule{width:32px;height:3px;background:var(--cyan);flex:none;}
+  .hero h1{margin-bottom:var(--s4);color:var(--white);max-width:16ch;}
+  .hero h1 .hl{color:var(--cyan);}
+  .hero-lead{
+    font-size:var(--fs-lead);
+    color:#DCE3EC;
+    max-width:52ch;
+    line-height:1.6;
+    text-wrap:pretty;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5);}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);
+    margin-top:var(--s6);padding-top:var(--s4);
+    border-top:1px solid rgba(255,255,255,.2);
+    font-size:var(--fs-small);color:#D3DBE5;
+    max-width:none;
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:var(--s2);}
+  .hero-meta svg{flex:none;color:var(--cyan);}
+
+  /* ---------- trust bar ---------- */
+  .trust{background:var(--white);border-bottom:1px solid var(--line);padding-block:var(--s5);}
+  .trust-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    gap:var(--s4) var(--s5);
+  }
+  .stat{
+    border-left:3px solid var(--cyan);padding-left:var(--s3);
+    display:flex;flex-direction:column;gap:var(--s1);
+  }
+  .stat strong{
+    font-family:var(--font-head);font-weight:800;
+    font-size:1.5rem;line-height:1.05;text-transform:uppercase;
+    letter-spacing:.02em;color:var(--ink);
+  }
+  .stat span{font-size:.9rem;line-height:1.45;color:var(--text-soft);}
+  .trust-note{
+    display:flex;align-items:center;gap:var(--s2);
+    margin-top:var(--s4);
+    font-size:.86rem;color:var(--text-soft);max-width:none;
+  }
+  .trust-note svg{flex:none;color:var(--cyan-ink);}
+
+  /* ---------- services ---------- */
+  .services-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:var(--s4);
+  }
+  .service{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:var(--s5) var(--s4) var(--s4);
+    display:flex;flex-direction:column;
+    box-shadow:0 1px 2px rgba(17,24,39,.04);
+    transition:box-shadow .18s ease,border-color .18s ease;
+  }
+  .service:hover{border-color:#B4C2D3;box-shadow:0 18px 34px -26px rgba(17,24,39,.5);}
+  .service-icon{
+    width:52px;height:52px;border-radius:var(--radius);
+    background:var(--cyan-wash);color:var(--cyan-ink);
+    display:grid;place-items:center;
+    margin-bottom:var(--s4);
+  }
+  .service h3{margin-bottom:var(--s2);color:var(--ink);}
+  .service p{color:var(--text-soft);font-size:1rem;line-height:1.58;}
+
+  /* ---------- emergency band ---------- */
+  .emergency{
+    background:var(--cyan);
+    color:var(--ink-2);
+    padding-block:clamp(48px,6vw,72px);
+  }
+  .emergency-inner{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:var(--s6);
+  }
+  .emergency-copy{flex:1 1 420px;min-width:0;}
+  .emergency .eyebrow{color:#05394D;}
+  .emergency h2{color:var(--ink-2);max-width:20ch;}
+  .emergency p{margin-top:var(--s3);color:#0A2A3A;max-width:50ch;font-weight:500;}
+  .emergency-actions{
+    display:flex;flex-direction:column;gap:var(--s2);
+    flex:0 1 320px;min-width:min(100%,280px);
+  }
+  .emergency-actions .btn{width:100%;}
+  .emergency-actions small{
+    font-size:.86rem;color:#0A2A3A;text-align:center;font-weight:500;
+  }
+
+  /* ---------- generators ---------- */
+  .gen-grid{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .gen-copy p{color:var(--cream-soft);margin-top:var(--s3);}
+  .gen-list{display:grid;gap:var(--s2);margin-top:var(--s5);}
+  .gen-list li{
+    display:flex;gap:var(--s2);align-items:flex-start;
+    color:#E8ECF2;font-size:1rem;line-height:1.5;
+  }
+  .gen-list svg{flex:none;color:var(--cyan);margin-top:4px;}
+  .gen-actions{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5);}
+  .gen-media{position:relative;}
+  .gen-media img{
+    width:100%;aspect-ratio:4/3;object-fit:cover;
+    border-radius:var(--radius);
+    box-shadow:0 30px 60px -40px rgba(0,0,0,.85);
+  }
+  .gen-tag{
+    position:absolute;top:var(--s3);left:var(--s3);
+    background:var(--cyan);color:var(--ink-2);
+    font-family:var(--font-head);font-weight:700;
+    font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;
+    padding:var(--s2) var(--s3);border-radius:6px;
+  }
+  .gen-cap{
+    position:absolute;left:var(--s3);right:var(--s3);bottom:var(--s3);
+    display:flex;align-items:center;gap:var(--s2);
+    background:rgba(11,18,32,.92);
+    border-left:3px solid var(--cyan);
+    padding:12px var(--s3);
+    font-size:.82rem;line-height:1.45;color:#D3DBE5;
+    border-radius:4px;
+  }
+
+  /* ---------- about ---------- */
+  .about-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;
+    gap:clamp(32px,6vw,72px);align-items:center;
+  }
+  .about-copy p{color:var(--text-soft);margin-top:var(--s3);}
+  .about-facts{display:grid;gap:var(--s2);margin-top:var(--s4);}
+  .about-facts li{
+    display:flex;gap:12px;align-items:flex-start;
+    font-size:1rem;font-weight:500;color:var(--text);
+    line-height:1.5;
+  }
+  .about-facts svg{flex:none;color:var(--cyan-ink);margin-top:3px;}
+  .about-media{display:grid;gap:var(--s3);}
+  .about-media figure{margin:0;}
+  .about-media img{
+    width:100%;aspect-ratio:16/10;object-fit:cover;
+    border-radius:var(--radius);
+    box-shadow:0 24px 48px -36px rgba(17,24,39,.6);
+  }
+  .about-media figcaption{
+    margin-top:var(--s2);
+    font-size:.84rem;color:var(--text-soft);
+  }
+
+  /* ---------- service area ---------- */
+  .area-grid{
+    display:grid;grid-template-columns:.95fr 1.05fr;
+    gap:clamp(32px,5vw,64px);align-items:center;
+  }
+  .area-copy p{color:var(--text-soft);margin-top:var(--s3);}
+  .area-copy .link-arrow{margin-top:var(--s4);}
+  .area-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:clamp(24px,3vw,32px);
+    box-shadow:0 20px 44px -36px rgba(17,24,39,.5);
+  }
+  .area-card h3{color:var(--ink);margin-bottom:var(--s4);}
+  .towns{display:flex;flex-wrap:wrap;gap:var(--s2);}
+  .towns li{
+    font-size:.95rem;font-weight:500;color:var(--text);
+    background:var(--paper);
+    border:1px solid var(--line);
+    padding:10px var(--s3);border-radius:100px;
+  }
+  .towns li.home{
+    background:var(--ink);color:var(--white);border-color:var(--ink);
+  }
+
+  /* ---------- contact ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;
+    gap:clamp(24px,4vw,48px);align-items:start;
+  }
+  .loc-card{
+    background:rgba(255,255,255,.04);
+    border:1px solid var(--line-dark);
+    border-radius:var(--radius);
+    padding:clamp(24px,3vw,32px);
+  }
+  .loc-row{
+    display:flex;gap:var(--s3);align-items:flex-start;
+    padding-block:var(--s4);
+    border-bottom:1px solid var(--line-dark);
+  }
+  .loc-row:first-child{padding-top:0;}
+  .loc-row:last-of-type{border-bottom:0;padding-bottom:0;}
+  .loc-row svg{flex:none;color:var(--cyan);margin-top:4px;}
+  .loc-label{
+    display:block;
+    font-size:.68rem;font-weight:600;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--cream-faint);
+    margin-bottom:2px;
+  }
+  .loc-value{
+    font-size:1.05rem;color:var(--white);max-width:none;line-height:1.5;
+    overflow-wrap:break-word;
+  }
+  .loc-value a{
+    text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);
+    display:inline-block;min-height:44px;padding-block:8px;color:var(--white);
+  }
+  .loc-value a:hover{color:var(--cyan);border-color:var(--cyan);}
+  .loc-value a[href^="mailto:"]{font-size:.92rem;}
+  .contact-grid > *,.gen-grid > *,.about-grid > *,.area-grid > *{min-width:0;}
+  .contact-cta{
+    background:var(--ink);
+    border:1px solid rgba(11,180,239,.3);
+    border-radius:var(--radius);
+    padding:clamp(24px,3vw,32px);
+  }
+  .contact-cta h3{color:var(--white);}
+  .contact-cta p{color:var(--cream-soft);font-size:var(--fs-small);margin-top:var(--s3);}
+  .contact-cta .btn{width:100%;margin-top:var(--s4);}
+  .contact-cta .btn + .btn{margin-top:var(--s3);}
+  .contact-note{
+    margin-top:var(--s4);font-size:var(--fs-small);
+    color:var(--cream-faint);text-align:center;max-width:none;
+  }
+
+  /* ---------- final call band ---------- */
+  .call-band{
+    background:var(--cyan);color:var(--ink-2);
+    padding-block:clamp(48px,6vw,80px);
+  }
+  .call-band-inner{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:var(--s6);
+  }
+  .call-band .eyebrow{color:#05394D;}
+  .call-band h2{
+    color:var(--ink-2);
+    font-size:clamp(2.1rem,4.4vw,3.2rem);
+    max-width:16ch;
+  }
+  .call-band p{margin-top:var(--s3);color:#0A2A3A;max-width:40ch;font-weight:500;}
+  .call-band-actions{
+    display:flex;flex-direction:column;gap:var(--s3);
+    min-width:min(100%,300px);
+  }
+  .call-phone{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--s3);
+    font-family:var(--font-head);font-weight:800;
+    font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:.02em;
+    color:var(--ink-2);text-decoration:none;
+    border-bottom:3px solid rgba(11,18,32,.4);
+    padding-bottom:2px;min-height:56px;white-space:nowrap;
+  }
+  .call-phone:hover{border-color:var(--ink-2);}
+  .call-band-actions .btn{width:100%;}
+
+  /* ---------- footer ---------- */
+  .site-footer{
+    background:var(--ink-2);color:var(--cream-soft);
+    padding-block:var(--s7) var(--s5);
+    border-top:1px solid rgba(255,255,255,.08);
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr .9fr .9fr;gap:var(--s6);}
+  .footer-brand{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    text-decoration:none;color:var(--white);min-height:48px;
+  }
+  .footer-blurb{
+    margin-top:var(--s4);font-size:var(--fs-small);
+    color:var(--cream-faint);max-width:36ch;
+  }
+  .footer-col h3{
+    font-family:var(--font-body);font-weight:600;
+    font-size:.78rem;letter-spacing:.16em;color:var(--white);
+    margin-bottom:var(--s3);
+  }
+  .footer-col li{margin-bottom:2px;}
+  .footer-col a,.footer-col span{
+    display:inline-block;padding-block:10px;min-height:44px;
+    font-size:var(--fs-small);color:var(--cream-soft);
+    text-decoration:none;overflow-wrap:anywhere;
+  }
+  .footer-col a:hover{color:var(--cyan);}
+  .footer-col a[href^="mailto:"]{font-size:.82rem;}
+  .footer-col .addr{padding-block:8px;line-height:1.5;}
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;gap:var(--s3) var(--s5);
+    justify-content:space-between;align-items:center;
+    margin-top:var(--s6);padding-top:var(--s4);
+    border-top:1px solid rgba(255,255,255,.1);
+    font-size:.82rem;color:var(--cream-faint);
+  }
+  .footer-bottom a{
+    color:var(--cream-soft);text-decoration:none;
+    display:inline-flex;align-items:center;min-height:44px;
+  }
+  .footer-bottom a:hover{color:var(--cyan);}
+
+  /* ---------- mobile call bar ---------- */
+  .mobile-bar{
+    display:none;
+    position:fixed;left:0;right:0;bottom:0;z-index:80;
+    background:rgba(11,18,32,.97);
+    border-top:1px solid rgba(11,180,239,.32);
+    padding:var(--s2) 10px calc(var(--s2) + env(safe-area-inset-bottom));
+    gap:var(--s2);
+  }
+  .mobile-bar a{
+    flex:1;display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+    min-height:50px;border-radius:var(--radius);
+    font-family:var(--font-head);font-weight:700;font-size:1.1rem;
+    letter-spacing:.05em;text-transform:uppercase;text-decoration:none;
+  }
+  .mobile-bar .bar-call{background:var(--cyan);color:var(--ink-2);flex:1.6;}
+  .mobile-bar .bar-map{background:rgba(255,255,255,.08);color:var(--white);border:1px solid rgba(255,255,255,.22);}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1040px){
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .trust-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:980px){
+    .nav-links{display:none;}
+    .gen-grid,.about-grid,.area-grid,.contact-grid{grid-template-columns:1fr;}
+    .gen-media{order:-1;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .footer-brand-col{grid-column:1 / -1;}
+  }
+  @media (max-width:720px){
+    .mobile-bar{display:flex;}
+    body{padding-bottom:calc(84px + env(safe-area-inset-bottom));}
+    .section{padding-block:48px;}
+    .hero::after{
+      background:linear-gradient(180deg,rgba(11,14,22,.9) 0%,rgba(11,14,22,.85) 45%,rgba(11,14,22,.95) 100%);
+    }
+    .hero{min-height:0;}
+    .hero-inner{padding-block:var(--s6) var(--s7);}
+    .emergency-inner{align-items:flex-start;}
+    .call-band-inner{flex-direction:column;align-items:flex-start;}
+    .call-band-actions{width:100%;}
+  }
+  @media (max-width:640px){
+    .trust-grid{grid-template-columns:1fr;}
+    .services-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+    .gen-actions .btn{width:100%;}
+  }
+  @media (max-width:560px){
+    .hero-inner{padding-block:var(--s4) var(--s6);}
+    .hero-brandline{margin-bottom:var(--s3);}
+    .hero h1{font-size:2.3rem;margin-bottom:var(--s2);}
+    .hero-actions{margin-top:var(--s4);}
+    .hero-meta{font-size:.85rem;gap:var(--s1) var(--s3);margin-top:var(--s5);padding-top:var(--s3);}
+    .brand-mark{width:36px;height:36px;}
+    .brand{gap:var(--s2);}
+    .brand-name{font-size:1rem;letter-spacing:.03em;}
+    .brand-sub{display:none;}
+    .nav-call{font-size:.92rem;padding:0 12px;gap:6px;min-height:44px;}
+    .footer-grid{grid-template-columns:1fr;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+    .hero-meta{gap:var(--s2) var(--s3);font-size:.9rem;}
+    .hero-brandline{font-size:.95rem;}
+    .gen-cap{position:static;margin-top:var(--s2);border-radius:4px;}
+    .gen-media img{aspect-ratio:4/3;}
+  }
+  @media (max-width:390px){
+    .brand-name{font-size:.94rem;}
+    .nav-call{font-size:.88rem;padding:0 10px;}
+    .nav-call svg{display:none;}
+    .btn{font-size:1.08rem;padding:0 var(--s3);}
+    .btn-lg{font-size:1.18rem;}
+    .mobile-bar a{font-size:1rem;}
+  }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Electric and Plumbing Services LLC, back to top">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+        <rect width="48" height="48" rx="10" fill="#0BB4EF"></rect>
+        <path d="M19 8 8.5 26h7.5l-2 14 11.5-19H18l1-13z" fill="#0B1220"></path>
+        <path d="M36 21c3.6 4.7 6.5 7.9 6.5 11.2a6.5 6.5 0 0 1-13 0c0-3.3 2.9-6.5 6.5-11.2z" fill="#0B1220"></path>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Electric &amp; Plumbing</span>
+        <span class="brand-sub">Services LLC &middot; Honesdale, PA</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#generators">Generators</a>
+      <a href="#area">Service area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="nav-call" href="tel:+15702304880" aria-label="Call Electric and Plumbing Services at (570) 230-4880">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      (570) 230-4880
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-img" src="assets/electrical-panel.jpg" width="1600" height="1200" alt="An electrician using a cordless drill on an open electrical breaker panel." fetchpriority="high" decoding="async">
+    <div class="wrap hero-inner">
+      <p class="hero-brandline"><span class="rule" aria-hidden="true"></span>Electric and Plumbing Services LLC</p>
+      <h1 id="hero-title">Your electrician and plumber in Honesdale. <span class="hl">Day or night.</span></h1>
+      <p class="hero-lead">Full service electrical and plumbing for homes and businesses. We also sell, stock and install Generac and Cummins home standby generators and power management systems.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="tel:+15702304880">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call (570) 230-4880
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#services">See what we do</a>
+      </div>
+      <p class="hero-meta">
+        <span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Open 24 hours
+        </span>
+        <span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          Emergency service available
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <div class="trust" aria-label="Why call us">
+    <div class="wrap trust-grid">
+      <div class="stat">
+        <strong>24/7</strong>
+        <span>Open 24 hours, emergency service available</span>
+      </div>
+      <div class="stat">
+        <strong>20+ years</strong>
+        <span>As a residential and commercial electrician</span>
+      </div>
+      <div class="stat">
+        <strong>Generac &amp; Cummins</strong>
+        <span>Authorized dealer</span>
+      </div>
+      <div class="stat">
+        <strong>Licensed &amp; insured</strong>
+        <span>NCCER certified plumbers and pipe fitters</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="trust-note">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        Rated 4.5 from 90 Google reviews.
+      </p>
+    </div>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section on-paper" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">01 / What we do</span>
+        <h2 id="services-title">Electrical, plumbing and backup power. One call.</h2>
+        <p>We work on homes and businesses across Honesdale and Wayne County. Here is what we handle.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          <h3>Electrical repair</h3>
+          <p>Repairs for outlets, switches, lighting, panels and wiring. Residential and commercial.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9 2v6M15 2v6"></path><path d="M6 8h12v3a6 6 0 0 1-12 0V8z"></path><path d="M12 17v5"></path></svg>
+          </div>
+          <h3>Electrical installation and replacement</h3>
+          <p>Installation and replacement of wiring, fixtures, equipment and electrical panels.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1"></rect><path d="M9 14l2 2 4-4"></path></svg>
+          </div>
+          <h3>Electrical inspections</h3>
+          <p>Electrical inspections for homes and businesses. Call to schedule a visit.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3s6 6.2 6 11a6 6 0 0 1-12 0c0-4.8 6-11 6-11z"></path></svg>
+          </div>
+          <h3>Plumbing repair, installation and inspections</h3>
+          <p>Plumbing repairs, new installation and inspections. NCCER certified plumbers and pipe fitters.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M12 7c1.5 1.6 2.2 2.8 2.2 3.9a2.2 2.2 0 0 1-4.4 0C9.8 9.8 10.5 8.6 12 7z"></path><path d="M9 18h6"></path></svg>
+          </div>
+          <h3>Water heaters</h3>
+          <p>Water heater installation, repair and replacement for homes and businesses.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M13 7l-4 6h3l-1 4 4-6h-3l1-4z"></path></svg>
+          </div>
+          <h3>Generator sales, installation and service</h3>
+          <p>Authorized Generac and Cummins dealer. We sell, stock and install home standby generators and home power management systems.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EMERGENCY CALL BAND ============ -->
+  <section class="emergency" id="emergency" aria-labelledby="emergency-title">
+    <div class="wrap emergency-inner">
+      <div class="emergency-copy">
+        <span class="eyebrow">24 hour emergency call out</span>
+        <h2 id="emergency-title">Burst pipe? No power? Call now.</h2>
+        <p>Open 24 hours. Emergency service available. Call day or night and tell us what is wrong.</p>
+      </div>
+      <div class="emergency-actions">
+        <a class="btn btn-dark btn-lg" href="tel:+15702304880">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call (570) 230-4880
+        </a>
+        <small>968 Main Street, Suite A, Honesdale, PA</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GENERATORS ============ -->
+  <section class="section on-dark" id="generators" aria-labelledby="generators-title">
+    <div class="wrap gen-grid">
+      <div class="gen-copy">
+        <span class="eyebrow">02 / Standby power</span>
+        <h2 id="generators-title">Keep the power on when the grid goes down.</h2>
+        <p>Electric and Plumbing Services LLC is an authorized Generac and Cummins dealer. We sell, stock and install home standby generators and home power management systems.</p>
+        <ul class="gen-list" aria-label="Generator work">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Authorized Generac and Cummins dealer
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Home standby generators sold, stocked and installed
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Home power management systems
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Generator service
+          </li>
+        </ul>
+        <div class="gen-actions">
+          <a class="btn btn-primary" href="tel:+15702304880">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call about a generator
+          </a>
+          <a class="btn btn-ghost" href="mailto:electricandplumbingservices@gmail.com">Email the shop</a>
+        </div>
+      </div>
+
+      <figure class="gen-media">
+        <img src="assets/standby-generator.jpg" width="1200" height="900" alt="A standby generator unit mounted outdoors beside a concrete building wall, with fuel piping and conduit." loading="lazy" decoding="async">
+        <span class="gen-tag">Generac &amp; Cummins dealer</span>
+        <figcaption class="gen-cap">Standby generator with fuel piping and conduit.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section on-white" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <span class="eyebrow">03 / Who you are calling</span>
+        <h2 id="about-title">Licensed, insured and certified for the work.</h2>
+        <p>Electric and Plumbing Services LLC is a full service electrical and plumbing contractor for homes and businesses, based at 968 Main Street, Suite A in Honesdale.</p>
+        <ul class="about-facts" aria-label="Credentials">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            NCCER certified plumbers and pipe fitters
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            More than 20 years as a residential and commercial electrician
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Licensed and insured
+          </li>
+        </ul>
+        <p>We are open 24 hours, and emergency service is available. When something stops working, call and tell us what is happening.</p>
+      </div>
+
+      <div class="about-media">
+        <figure>
+          <img src="assets/plumbing-pipes.jpg" width="1200" height="800" alt="A plumber's hands fitting steel pipe connections under a fixture." loading="lazy" decoding="async">
+          <figcaption>Plumbing repair and pipework.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/service-van.jpg" width="1200" height="800" alt="A service technician in orange coveralls with a ladder at the open back of a white work van outside a house." loading="lazy" decoding="async">
+          <figcaption>Service calls, day or night.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE AREA ============ -->
+  <section class="section on-cream" id="area" aria-labelledby="area-title">
+    <div class="wrap area-grid">
+      <div class="area-copy">
+        <span class="eyebrow">04 / Where we work</span>
+        <h2 id="area-title">Honesdale, Hawley, Waymart and the rest of Wayne County.</h2>
+        <p>We serve Honesdale, Greentown, Cherry Ridge, Waymart, Equinunk, Lake Ariel, Hawley, Lords Valley, Carbondale and the rest of Wayne County, PA.</p>
+        <a class="link-arrow" href="tel:+15702304880">
+          Not sure if you are in range? Call (570) 230-4880
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+
+      <div class="area-card">
+        <h3>Towns we serve</h3>
+        <ul class="towns" aria-label="Service area towns">
+          <li class="home">Honesdale</li>
+          <li>Greentown</li>
+          <li>Cherry Ridge</li>
+          <li>Waymart</li>
+          <li>Equinunk</li>
+          <li>Lake Ariel</li>
+          <li>Hawley</li>
+          <li>Lords Valley</li>
+          <li>Carbondale</li>
+          <li>Wayne County</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section on-ink" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">05 / Contact</span>
+        <h2 id="contact-title">Call day or night. We answer the phone.</h2>
+        <p>For emergency service, repairs, installations or generator questions, call or email.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="loc-card">
+          <div class="loc-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <div>
+              <span class="loc-label">Address</span>
+              <p class="loc-value"><a href="https://maps.google.com/?q=968+Main+Street+Suite+A+Honesdale+PA+18431" target="_blank" rel="noopener">968 Main Street, Suite A<br>Honesdale, PA 18431</a></p>
+            </div>
+          </div>
+
+          <div class="loc-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <div>
+              <span class="loc-label">Phone</span>
+              <p class="loc-value"><a href="tel:+15702304880">(570) 230-4880</a></p>
+            </div>
+          </div>
+
+          <div class="loc-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <div>
+              <span class="loc-label">Email</span>
+              <p class="loc-value"><a href="mailto:electricandplumbingservices@gmail.com">electricandplumbingservices<wbr>@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="loc-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <div>
+              <span class="loc-label">Hours</span>
+              <p class="loc-value">Open 24 hours. Emergency service available.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-cta">
+          <h3>Need an electrician or plumber?</h3>
+          <p>Call for emergency service, repairs, installations or generator questions.</p>
+          <a class="btn btn-primary btn-lg" href="tel:+15702304880">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 230-4880
+          </a>
+          <a class="btn btn-ghost" href="mailto:electricandplumbingservices@gmail.com">Email the shop</a>
+          <p class="contact-note">Open 24 hours. Licensed and insured.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CALL BAND ============ -->
+  <section class="call-band" id="call" aria-labelledby="call-title">
+    <div class="wrap call-band-inner">
+      <div>
+        <span class="eyebrow">One call, day or night</span>
+        <h2 id="call-title">Call Electric and Plumbing Services.</h2>
+        <p>Open 24 hours. Emergency service available. Serving Honesdale and Wayne County, PA.</p>
+      </div>
+      <div class="call-band-actions">
+        <a class="call-phone" href="tel:+15702304880">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          (570) 230-4880
+        </a>
+        <a class="btn btn-dark btn-lg" href="mailto:electricandplumbingservices@gmail.com">Email the shop</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <a class="footer-brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <rect width="48" height="48" rx="10" fill="#0BB4EF"></rect>
+            <path d="M19 8 8.5 26h7.5l-2 14 11.5-19H18l1-13z" fill="#0B1220"></path>
+            <path d="M36 21c3.6 4.7 6.5 7.9 6.5 11.2a6.5 6.5 0 0 1-13 0c0-3.3 2.9-6.5 6.5-11.2z" fill="#0B1220"></path>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Electric &amp; Plumbing</span>
+            <span class="brand-sub">Services LLC &middot; Honesdale, PA</span>
+          </span>
+        </a>
+        <p class="footer-blurb">Electrical and plumbing contractor in Honesdale, PA. Authorized Generac and Cummins dealer for home standby generators.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15702304880">(570) 230-4880</a></li>
+          <li><a href="mailto:electricandplumbingservices@gmail.com">electricandplumbingservices@gmail.com</a></li>
+          <li><a class="addr" href="https://maps.google.com/?q=968+Main+Street+Suite+A+Honesdale+PA+18431" target="_blank" rel="noopener">968 Main Street, Suite A<br>Honesdale, PA 18431</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Good to know</h3>
+        <ul>
+          <li><span>Open 24 hours</span></li>
+          <li><span>Emergency service available</span></li>
+          <li><span>Licensed and insured</span></li>
+          <li><span>Honesdale and Wayne County, PA</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Electric and Plumbing Services LLC, Honesdale, PA</span>
+      <span>Demo photographs from Pexels.</span>
+      <a href="https://modularitynet.com/" target="_blank" rel="noopener">Demo site by Modularity Networks</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="bar-call" href="tel:+15702304880">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    Call (570) 230-4880
+  </a>
+  <a class="bar-map" href="https://maps.google.com/?q=968+Main+Street+Suite+A+Honesdale+PA+18431" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+    Directions
+  </a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Electrician", "Plumber"],
+  "name": "Electric and Plumbing Services LLC",
+  "description": "Full service electrical and plumbing contractor for residential and commercial work, and an authorized Generac and Cummins dealer that sells, stocks and installs home standby generators and home power management systems.",
+  "telephone": "+1-570-230-4880",
+  "email": "electricandplumbingservices@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "968 Main Street, Suite A",
+    "addressLocality": "Honesdale",
+    "addressRegion": "PA",
+    "postalCode": "18431",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Honesdale, PA",
+    "Greentown, PA",
+    "Cherry Ridge, PA",
+    "Waymart, PA",
+    "Equinunk, PA",
+    "Lake Ariel, PA",
+    "Hawley, PA",
+    "Lords Valley, PA",
+    "Carbondale, PA",
+    "Wayne County, PA"
+  ],
+  "openingHours": "Mo-Su 00:00-23:59",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "90"
+  }
+}
+</script>
+
+</body>
+</html>
