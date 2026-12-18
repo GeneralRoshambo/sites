@@ -1585,5 +1585,13 @@
     "category": "Excavation & Site Work",
     "region": "Wallenpaupack",
     "added": "2026-12-18"
+  },
+  {
+    "slug": "north-atlantic-properties-matamoras",
+    "name": "North Atlantic Properties",
+    "location": "Matamoras, PA",
+    "category": "New Home Builder",
+    "region": "DelawareValley",
+    "added": "2026-12-18"
   }
 ]

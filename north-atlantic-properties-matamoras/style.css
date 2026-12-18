@@ -1,0 +1,84 @@
+/* Palette sampled from the logo. Reference: a gold job-site sign over black. */
+:root{--gold:#E8CF4F;--brass:#B59246;--ink:#0B0B0C;--slate:#3C3D41;--chalk:#F6F1DC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1.0625rem/1.55 Archivo,system-ui,sans-serif;background:var(--gold);color:var(--ink)}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h1,h2{font-stretch:125%;font-weight:700;line-height:1;text-wrap:balance}
+h1{font-size:clamp(2.5rem,6.6vw,6.25rem);letter-spacing:-.025em}
+h2{font-size:clamp(2rem,4.4vw,3.75rem);letter-spacing:-.02em}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--ink);color:var(--chalk);padding:8px 12px;z-index:9}
+
+.top,.hero,.build,.buying,footer{padding-inline:max(24px,calc((100% - 1280px)/2))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:20px;background:var(--ink);color:var(--chalk)}
+.top img{width:clamp(200px,24vw,290px)}
+.top nav{display:flex;gap:32px;align-items:center;font-weight:500}
+.top nav a{text-decoration:none}.top nav a:hover{text-decoration:underline}
+.top nav .num{font-weight:700;font-stretch:112%}
+
+.hero{display:grid;grid-template-columns:1fr minmax(260px,340px);gap:48px;align-items:end;padding-top:clamp(40px,9vh,112px);padding-bottom:clamp(56px,6vw,96px)}
+.hero p{margin-bottom:24px;font-size:1.1875rem}
+.btn{display:inline-block;background:var(--ink);color:var(--chalk);padding:16px 40px;font-weight:600;font-stretch:112%;text-decoration:none;border-radius:4px}
+.btn:hover{background:var(--slate)}
+
+.roofline{display:block;width:100%;height:clamp(110px,21vw,300px)}
+.roofline .fill{fill:var(--ink)}
+
+.build{background:var(--ink);color:var(--chalk);padding-block:48px 112px;margin-top:-1px}
+.lede{margin-top:16px;max-width:46ch;color:#C9C4B0}
+.build-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px;margin-top:48px}
+.drawing{position:sticky;top:12vh;align-self:start}
+.drawing svg{display:block;width:100%;height:auto}
+#house path,#house circle{fill:none;stroke:var(--chalk);stroke-width:4;stroke-linejoin:miter}
+#house .thin{stroke-width:2}
+#house .faint{stroke:#6d6b62;stroke-width:1.25}
+#house .dash{stroke-dasharray:6 8}
+#house .solid{fill:var(--slate);stroke-width:3}
+#house .wall{fill:#17171a}
+#house .pane{fill:var(--ink);stroke-width:3}
+#house .gold{fill:var(--gold);stroke:var(--gold)}
+#house .glow{fill:var(--gold);stroke:none}
+#house .roof{stroke:var(--gold);stroke-width:16;stroke-miterlimit:6}
+#house .l{transition:opacity .45s ease,transform .45s ease}
+#house[data-stage="1"] :is(.l2,.l3,.l4,.l5,.l6),
+#house[data-stage="2"] :is(.l3,.l4,.l5,.l6),
+#house[data-stage="3"] :is(.l4,.l5,.l6),
+#house[data-stage="4"] :is(.l5,.l6),
+#house[data-stage="5"] .l6{opacity:0;transform:translateY(-14px)}
+.stages{list-style:none}
+.stages li{min-height:44vh;border-top:1px solid #ffffff22;padding-top:24px}
+.stages li:last-child{min-height:36vh}
+.stages button{font:600 1.625rem/1.2 Archivo,system-ui,sans-serif;font-stretch:125%;background:none;border:0;color:#8f8c80;cursor:pointer;text-align:left;transition:color .2s}
+.stages button:hover{color:var(--chalk)}
+.stages p{margin-top:12px;max-width:40ch;color:#C9C4B0}
+.stages .on button{color:var(--gold)}
+
+.buying{display:grid;grid-template-columns:5fr 6fr;gap:64px;padding-block:112px}
+.buying h2+p{margin-top:24px;max-width:40ch}
+dt{font-stretch:112%;font-weight:700;font-size:1.3125rem;border-top:3px solid var(--ink);padding-top:16px}
+dd{margin:8px 0 40px;max-width:52ch}
+dd:last-child{margin-bottom:0}
+
+footer{background:var(--slate);color:var(--chalk);padding-block:96px 48px}
+.big{display:block;width:fit-content;margin-top:24px;font-size:clamp(2.25rem,8.4vw,7.5rem);font-stretch:125%;font-weight:700;line-height:1.1;color:var(--gold);text-decoration:none}
+.big:hover{text-decoration:underline}
+footer p{margin-top:16px}
+.foot{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-top:96px}
+.foot img{width:300px}
+address{font-style:normal;text-align:right}
+
+@media(max-width:860px){
+  .top{flex-wrap:wrap}
+  .top nav a:not(.num){display:none}
+  .hero,.buying{grid-template-columns:1fr}
+  .hero{gap:24px}
+  .buying{gap:48px;padding-block:72px}
+  .build-grid{display:block}
+  .drawing{top:0;background:var(--ink);padding-block:12px;z-index:1}
+  .stages li{min-height:38vh}
+  address{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#house .l,.stages button{transition:none}}
