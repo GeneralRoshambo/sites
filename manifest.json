@@ -1593,5 +1593,13 @@
     "category": "New Home Builder",
     "region": "DelawareValley",
     "added": "2026-12-18"
+  },
+  {
+    "slug": "pocono-tree-landscape-services-honesdale",
+    "name": "Pocono Tree & Landscape Services",
+    "location": "Honesdale, PA",
+    "category": "Tree Service & Landscape",
+    "region": "Wallenpaupack",
+    "added": "2026-12-24"
   }
 ]

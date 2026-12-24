@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Pocono Tree & Landscape Services. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Arborist cutting tree: Henk Schuurmans, photo 31127615. Chainsaw cutting log: Bram van Egmond, photo 8489859.
+     Hedge shears: Magda Ehlers, photo 38936334. Garden path: Jakob Andersson, photo 32137181.
+     String trimmer on lawn: Sergei Starostin, photo 29288279. Hand pruners on branches: Boryslav, photo 20579988.
+     Snow plow: Antonio Tose, photo 13603742. Snow shovel: Karola G, photo 6952447. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123528">
+<title>Pocono Tree &amp; Landscape Services | Tree Service and Land Care in Honesdale, PA</title>
+<meta name="description" content="Pocono Tree &amp; Landscape Services at 639 Old Willow Ave, Honesdale, PA. Tree removal, trimming and pruning, landscaping, lawn maintenance, organic lawn care, poison ivy removal and snow removal. Call or text (570) 253-3207.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%23123528'/%3E%3Cpath d='M22 7 12 21h6l-5 8h18l-5-8h6z' fill='%23F4EFE3'/%3E%3Crect x='20' y='29' width='4' height='8' fill='%23E27A2C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --pine:#123528;
+    --pine-deep:#0B241B;
+    --pine-soft:#1B4A3A;
+    --paper:#F4EFE3;
+    --paper-2:#E8E0CF;
+    --white:#FFFFFF;
+    --ink:#1C2A23;
+    --muted:#4E5E55;
+    --line:#DCD3C1;
+    --line-dark:rgba(244,239,227,.16);
+    --cream-soft:#D8D1C1;
+    --cream-faint:#A9B4AC;
+    --amber:#E27A2C;
+    --amber-bright:#F08C3E;
+    --amber-ink:#9A4610;
+    --amber-wash:#FBECDE;
+    --focus:#9A4610;
+    --focus-dark:#FFC48F;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:12px;
+    --radius-lg:20px;
+    --header-h:76px;
+
+    --font-body:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Bitter',Georgia,serif;
+
+    --fs-hero:clamp(2.75rem,5.2vw,4rem);
+    --fs-h2:clamp(2rem,3.5vw,2.75rem);
+    --fs-h3:1.3rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.35vw,1.1875rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.75rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust:100%;
+  }
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+  p{max-width:66ch;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:700;
+    line-height:1.08;
+    letter-spacing:-.01em;
+    color:var(--pine);
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:1.02;}
+  h2{font-size:var(--fs-h2);}
+  h3{font-size:var(--fs-h3);line-height:1.2;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--focus);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-foot a:focus-visible,.mobile-bar a:focus-visible{outline-color:var(--focus-dark);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--amber);color:var(--pine-deep);font-weight:700;
+    padding:14px 20px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin-inline:auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+  .section{padding-block:clamp(48px,7vw,96px);}
+
+  .on-paper{background:var(--paper);color:var(--ink);}
+  .on-white{background:var(--white);color:var(--ink);}
+  .on-cream{background:var(--paper-2);color:var(--ink);}
+  .on-dark{background:var(--pine);color:#F1ECE0;}
+  .on-ink{background:var(--pine-deep);color:#F1ECE0;}
+  .on-dark h2,.on-dark h3,.on-ink h2,.on-ink h3{color:var(--white);}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    font-size:var(--fs-eyebrow);font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--amber-ink);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{content:"";width:24px;height:2px;background:currentColor;flex:none;}
+  .on-dark .eyebrow,.on-ink .eyebrow{color:var(--amber);}
+
+  .section-head{max-width:720px;margin-bottom:clamp(32px,4vw,48px);}
+  .section-head p{color:var(--muted);margin-top:var(--s3);font-size:var(--fs-lead);line-height:1.6;}
+  .on-dark .section-head p,.on-ink .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+    min-height:52px;padding:0 var(--s4);
+    border:1.5px solid transparent;border-radius:var(--radius);
+    font-family:var(--font-body);font-weight:700;font-size:1rem;
+    letter-spacing:.01em;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-lg{min-height:58px;padding:0 var(--s5);font-size:1.0625rem;}
+  .btn-primary{background:var(--amber);color:var(--pine-deep);border-color:var(--amber);}
+  .btn-primary:hover{background:var(--amber-bright);border-color:var(--amber-bright);}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.1);border-color:var(--white);}
+  .btn-line{background:transparent;color:var(--pine);border-color:rgba(18,53,40,.4);}
+  .btn-line:hover{background:var(--paper-2);border-color:var(--pine);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:var(--pine-deep);
+    border-bottom:1px solid rgba(226,122,44,.35);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s3);min-height:var(--header-h);
+  }
+  .brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--white);}
+  .brand-mark{width:42px;height:42px;flex:none;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.05;}
+  .brand-name{
+    font-family:var(--font-head);font-weight:800;font-size:1.2rem;
+    color:var(--white);letter-spacing:-.01em;
+  }
+  .brand-sub{
+    margin-top:3px;font-size:.64rem;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--amber);
+  }
+  .nav-links ul{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 12px;border-radius:8px;
+    font-weight:600;font-size:.95rem;color:#D9D3C7;text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--white);background:rgba(255,255,255,.09);}
+  .head-call{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:48px;padding:0 18px;border-radius:var(--radius);
+    background:var(--amber);color:var(--pine-deep);
+    font-weight:700;font-size:1rem;text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .head-call:hover{background:var(--amber-bright);}
+  .nav-toggle{
+    display:none;align-items:center;justify-content:center;
+    width:48px;height:48px;background:transparent;
+    border:1.5px solid rgba(255,255,255,.4);border-radius:var(--radius);
+    cursor:pointer;
+  }
+  .nav-toggle-bars{display:block;width:20px;height:14px;position:relative;}
+  .nav-toggle-bars span{position:absolute;left:0;width:20px;height:2.5px;background:var(--white);border-radius:2px;transition:transform .2s ease,opacity .2s ease;}
+  .nav-toggle-bars span:nth-child(1){top:0;}
+  .nav-toggle-bars span:nth-child(2){top:6px;}
+  .nav-toggle-bars span:nth-child(3){top:12px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:var(--pine);
+    color:#F1ECE0;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='220' viewBox='0 0 360 220'%3E%3Cpath d='M0 150 C60 110 90 170 150 130 S260 120 360 70' fill='none' stroke='%23F4EFE3' stroke-opacity='.12' stroke-width='1.2'/%3E%3Cpath d='M0 178 C70 140 110 196 180 154 S280 146 360 100' fill='none' stroke='%23F4EFE3' stroke-opacity='.08' stroke-width='1.2'/%3E%3Cpath d='M0 205 C80 170 130 220 210 180 S300 172 360 132' fill='none' stroke='%23F4EFE3' stroke-opacity='.06' stroke-width='1.2'/%3E%3C/svg%3E");
+    background-size:360px 220px;
+  }
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+    padding-block:clamp(48px,6vw,88px);
+  }
+  .hero h1{color:var(--white);margin-bottom:var(--s4);max-width:14ch;}
+  .hero-lead{font-size:var(--fs-lead);color:#D8D1C1;max-width:50ch;line-height:1.6;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .hero-points{
+    display:flex;flex-wrap:wrap;gap:8px 24px;
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line-dark);
+    font-size:.94rem;color:#EDE8DC;
+  }
+  .hero-points li{display:inline-flex;align-items:center;gap:8px;}
+  .hero-points svg{color:var(--amber);flex:none;}
+
+  .hero-media{position:relative;}
+  .hero-photo{
+    border-radius:var(--radius-lg);overflow:hidden;
+    border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.7);
+    aspect-ratio:4/3;
+    background:var(--pine-deep);
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:clamp(-12px,-1vw,0px);bottom:-24px;
+    display:flex;align-items:center;gap:12px;
+    background:var(--paper);color:var(--pine);
+    border-left:4px solid var(--amber);
+    padding:14px 18px;border-radius:0 var(--radius) var(--radius) 0;
+    box-shadow:0 16px 36px -18px rgba(0,0,0,.55);
+    max-width:calc(100% - 16px);
+  }
+  .hero-badge svg{color:var(--amber-ink);flex:none;}
+  .hero-badge strong{display:block;font-size:.95rem;line-height:1.25;color:var(--pine);}
+  .hero-badge span{display:block;font-size:.8rem;color:var(--muted);}
+
+  /* ---------- facts band ---------- */
+  .facts{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .facts-row{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:var(--s4);padding-block:var(--s5);
+  }
+  .fact{display:flex;flex-direction:column;gap:2px;border-left:2px solid var(--amber);padding-left:var(--s3);}
+  .fact strong{font-family:var(--font-head);font-weight:700;font-size:1.05rem;color:var(--pine);line-height:1.25;}
+  .fact span{font-size:.9rem;color:var(--muted);line-height:1.45;}
+
+  /* ---------- services ---------- */
+  .service-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s3);
+  }
+  .service{
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);padding:var(--s5) var(--s4);
+    display:flex;flex-direction:column;
+    transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .service:hover{border-color:#C6B89D;transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(18,53,40,.35);}
+  .service-icon{
+    width:46px;height:46px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--amber-wash);color:var(--amber-ink);
+    margin-bottom:var(--s4);
+  }
+  .service h3{margin-bottom:var(--s2);}
+  .service p{color:var(--muted);font-size:1rem;}
+  .service-wide{grid-column:1 / -1;flex-direction:row;align-items:center;gap:var(--s4);padding-block:var(--s4);}
+  .service-wide .service-icon{margin-bottom:0;flex:none;}
+  .service-wide p{max-width:72ch;}
+  .services-note{margin-top:var(--s5);color:var(--muted);font-size:.9375rem;}
+  .services-note a{display:inline-flex;align-items:center;min-height:44px;color:var(--amber-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;}
+  .services-note a:hover{color:var(--pine);}
+
+  /* ---------- call band ---------- */
+  .call-band{
+    background:var(--amber);color:var(--pine-deep);
+    padding-block:clamp(32px,4vw,48px);
+  }
+  .call-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;}
+  .call-band h2{color:var(--pine-deep);font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:6px;}
+  .call-band p{font-size:1rem;max-width:52ch;color:#3A2A1D;}
+  .call-band-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .call-band .btn-dark{background:var(--pine-deep);color:var(--white);border-color:var(--pine-deep);}
+  .call-band .btn-dark:hover{background:var(--pine);border-color:var(--pine);}
+  .call-band .btn-line{border-color:rgba(18,53,40,.55);color:var(--pine-deep);}
+  .call-band .btn-line:hover{background:rgba(18,53,40,.1);}
+
+  /* ---------- work photo grid ---------- */
+  .work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3);}
+  .work-item{
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;
+  }
+  .work-item figure{aspect-ratio:4/3;overflow:hidden;background:var(--paper-2);}
+  .work-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+  .work-item:hover img{transform:scale(1.03);}
+  .work-item figcaption{
+    padding:var(--s3) var(--s4);
+    display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);
+  }
+  .work-item figcaption strong{font-family:var(--font-head);font-weight:700;color:var(--pine);font-size:1.05rem;}
+  .work-item figcaption span{font-size:.82rem;color:var(--muted);} 
+  .work-note{margin-top:var(--s4);font-size:.875rem;color:var(--muted);}
+
+  /* ---------- arborist / area ---------- */
+  .arb-grid{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(32px,5vw,64px);align-items:start;
+  }
+  .arb-grid h2{margin-bottom:var(--s3);}
+  .arb-grid p{color:var(--muted);margin-bottom:var(--s4);}
+  .arb-grid p:last-child{margin-bottom:0;}
+  .seal{
+    display:inline-flex;align-items:center;gap:12px;
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);padding:var(--s3) var(--s4);
+    margin-bottom:var(--s4);
+  }
+  .seal svg{color:var(--amber-ink);flex:none;}
+  .seal strong{display:block;font-family:var(--font-head);font-weight:700;color:var(--pine);font-size:1.1rem;line-height:1.2;}
+  .seal span{display:block;font-size:.85rem;color:var(--muted);}
+  .legal-note{font-size:.875rem;color:var(--muted);border-top:1px solid var(--line);padding-top:var(--s3);margin-top:var(--s4);}
+  .area-card{
+    background:var(--pine);color:#F1ECE0;border-radius:var(--radius-lg);
+    padding:clamp(24px,3.5vw,40px);
+    box-shadow:0 24px 50px -30px rgba(18,53,40,.6);
+  }
+  .area-card h3{color:var(--white);margin-bottom:var(--s2);}
+  .area-card > p{color:var(--cream-soft);font-size:1rem;margin-bottom:var(--s4);}
+  .area-list{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:var(--s4);}
+  .area-list li{
+    background:rgba(244,239,227,.1);border:1px solid rgba(244,239,227,.24);
+    border-radius:999px;padding:7px 14px;font-size:.9rem;color:#F1ECE0;
+  }
+  .area-card address{font-style:normal;font-size:1rem;color:#F1ECE0;line-height:1.5;}
+  .area-card address a{
+    display:inline-flex;align-items:center;min-height:44px;color:var(--amber);font-weight:600;
+    text-decoration:underline;text-underline-offset:3px;
+  }
+  .area-card address a:hover{color:var(--amber-bright);}
+
+  /* ---------- contact ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .contact-grid h2{margin-bottom:var(--s3);}
+  .contact-grid .contact-lead{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .contact-info{display:grid;gap:var(--s4);}
+  .contact-row{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .contact-row svg{color:var(--amber);margin-top:3px;}
+  .contact-row dt{
+    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cream-faint);margin-bottom:2px;
+  }
+  .contact-row dd{font-size:1.0625rem;color:var(--white);font-weight:500;}
+  .contact-row dd a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--amber);font-weight:700;text-decoration:underline;
+    text-decoration-thickness:1.5px;text-underline-offset:3px;
+  }
+  .contact-row dd a:hover{color:var(--amber-bright);}
+  .contact-row dd small{display:block;font-size:.9rem;color:var(--cream-faint);font-weight:400;margin-top:2px;}
+  .contact-legal{margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--line-dark);font-size:.875rem;color:var(--cream-faint);}
+
+  /* ---------- footer ---------- */
+  .site-foot{background:#081C15;color:#C5C0B2;padding-block:var(--s7) var(--s5);}
+  .foot-grid{
+    display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);
+    gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:var(--s3);}
+  .foot-brand span{font-family:var(--font-head);font-weight:800;font-size:1.15rem;color:#F3EDE0;}
+  .foot-blurb{font-size:.9375rem;color:#A6A295;max-width:36ch;}
+  .foot-col h3{
+    font-family:var(--font-body);font-weight:700;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--amber);
+    margin-bottom:var(--s3);
+  }
+  .foot-col li{color:#C5C0B2;font-size:.95rem;}
+  .foot-col a{display:flex;align-items:center;min-height:44px;font-size:.95rem;color:#C5C0B2;text-decoration:none;}
+  .foot-col a:hover{color:var(--white);text-decoration:underline;text-underline-offset:3px;}
+  .foot-col p{padding-block:2px;font-size:.95rem;color:#C5C0B2;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);
+    padding-top:var(--s4);font-size:.85rem;color:#8E8E82;
+  }
+
+  /* ---------- mobile bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
+    gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(11,36,27,.97);border-top:1px solid rgba(226,122,44,.4);
+    backdrop-filter:blur(6px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 12px;font-size:.98rem;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1000px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-media{max-width:620px;}
+    .hero-badge{bottom:-20px;}
+    .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .arb-grid,.contact-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .foot-grid > div:first-child{grid-column:1 / -1;}
+  }
+  @media (max-width:880px){
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--pine-deep);border-bottom:1px solid rgba(226,122,44,.35);
+      box-shadow:0 24px 40px -20px rgba(0,0,0,.6);
+    }
+    .nav-links.open{display:block;}
+    .nav-links ul{flex-direction:column;align-items:stretch;gap:0;padding:var(--s2) clamp(20px,4vw,40px) var(--s3);}
+    .nav-links li + li{border-top:1px solid rgba(255,255,255,.1);}
+    .nav-links a{min-height:52px;font-size:1rem;}
+    .nav-toggle{display:inline-flex;}
+    .head-call{display:none;}
+    .facts-row{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:700px){
+    :root{--header-h:66px;}
+    .section{padding-block:clamp(44px,8vw,56px);}
+    .mobile-bar{display:flex;}
+    body{padding-bottom:88px;}
+    .brand-name{font-size:1.05rem;}
+    .hero-photo{aspect-ratio:4/3;}
+    .call-band .wrap{flex-direction:column;align-items:flex-start;}
+    .call-band-actions{width:100%;}
+    .call-band-actions .btn{flex:1;min-width:150px;}
+    .work-grid{grid-template-columns:1fr;}
+    .service-wide{flex-direction:column;align-items:flex-start;gap:var(--s3);}
+    .foot-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:520px){
+    .facts-row{grid-template-columns:1fr;gap:var(--s3);padding-block:var(--s4);}
+    .service-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+    .contact-actions .btn{width:100%;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{position:static;margin-top:var(--s3);border-radius:var(--radius);max-width:none;box-shadow:none;}
+  }
+  @media (max-width:400px){
+    .brand-sub{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+</style>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Pocono Tree and Landscape Services, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="10" fill="#0B241B"/>
+        <path d="M22 6 11.5 21H17l-5.5 9h21L27 21h5.5z" fill="#F4EFE3"/>
+        <rect x="20" y="30" width="4" height="8" fill="#E27A2C"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Pocono Tree &amp; Landscape</span>
+        <span class="brand-sub">Honesdale, PA</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="siteNav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#area">Service area</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="head-call" href="tel:+15702533207" aria-label="Call Pocono Tree and Landscape Services at (570) 253-3207">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      (570) 253-3207
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Tree service &amp; land care &middot; Honesdale, PA</p>
+        <h1 id="hero-title">Tree work and land care in the Poconos.</h1>
+        <p class="hero-lead">Pocono Tree &amp; Landscape Services handles tree removal, trimming and pruning, landscaping, lawn care and snow removal for homes and properties around Honesdale.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15702533207">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 253-3207
+          </a>
+          <a class="btn btn-ghost btn-lg" href="sms:+15702533207">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            Text 570-253-3207
+          </a>
+        </div>
+        <ul class="hero-points">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            ISA Certified Arborist
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            639 Old Willow Ave, Honesdale
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            Call for hours
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-photo">
+          <img src="assets/hero-arborist.jpg" width="1600" height="1067" alt="An arborist in safety gear cuts the top of a tree trunk with a chainsaw, with sawdust in the air against a blue sky." fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"></path><polyline points="8.5 12 11 14.5 15.5 9.5"></polyline></svg>
+          <p><strong>Listed as an ISA Certified Arborist</strong><span>Wayne County arborist list</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FACTS BAND ============ -->
+  <section class="facts" aria-label="Services at a glance">
+    <div class="wrap">
+      <div class="facts-row">
+        <div class="fact">
+          <strong>Tree removal</strong>
+          <span>Tree removal, trimming and pruning</span>
+        </div>
+        <div class="fact">
+          <strong>Landscaping</strong>
+          <span>Landscaping and landscape design</span>
+        </div>
+        <div class="fact">
+          <strong>Lawn care</strong>
+          <span>Lawn maintenance and organic lawn care</span>
+        </div>
+        <div class="fact">
+          <strong>Snow removal</strong>
+          <span>Plowing, shoveling, salt and sand</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section on-paper" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2 id="services-title">From a leaning tree to a winter driveway.</h2>
+        <p>One local business for the trees, the yard and the snow. Call or text and tell us what you need.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 2 6 10h3l-4 6h14l-4-6h3z"></path><path d="M12 16v6"></path><path d="M9 19h6"></path></svg>
+          </div>
+          <h3>Tree removal</h3>
+          <p>Tree removal for homes and properties around Honesdale and northeast PA.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.12 15.88"></path><path d="M14.47 14.48 20 20"></path><path d="M8.12 8.12 12 12"></path></svg>
+          </div>
+          <h3>Tree trimming &amp; pruning</h3>
+          <p>Trimming and pruning to keep trees in shape and clear of the places you use.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 21c1-6 4-9 10-10"></path><path d="M9 21c0-4 2-7 6-8"></path><path d="M12 21c1-3 3-5 6-5"></path><path d="M5 21h16"></path></svg>
+          </div>
+          <h3>Landscaping</h3>
+          <p>Landscaping and landscape design for yards and properties around the house.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 20h18"></path><path d="M5 20V9l7-5 7 5v11"></path><path d="M9 20v-6h6v6"></path></svg>
+          </div>
+          <h3>Lawn maintenance</h3>
+          <p>Regular lawn maintenance to keep the grass cut and the property looking cared for.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 22c5-3 7-7 7-12a7 7 0 0 0-14 0c0 5 2 9 7 12z"></path><path d="M12 6v10"></path><path d="M8.5 10.5c1.5 1 2.5 1 3.5 0"></path><path d="M15.5 14.5c-1.5-1-2.5-1-3.5 0"></path></svg>
+          </div>
+          <h3>Organic lawn care</h3>
+          <p>Organic lawn care for homeowners who want to care for the lawn without a heavy chemical program.</p>
+        </article>
+
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 22c4 0 7-3 7-7-3 0-5 1-7 3-2-2-4-3-7-3 0 4 3 7 7 7z"></path><path d="M12 18V8"></path><path d="M12 8c0-3 2-5 5-5 0 3-2 5-5 5z"></path><path d="M12 11c0-2-2-4-5-4 0 2 2 4 5 4z"></path></svg>
+          </div>
+          <h3>Poison ivy removal</h3>
+          <p>Poison ivy removal to clear it from the spots where people and pets spend time.</p>
+        </article>
+
+        <article class="service service-wide">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 12h20"></path><path d="m12 2 4 8-4 2-4-2z"></path><path d="M6 20l3-4M12 21v-5M18 20l-3-4"></path></svg>
+          </div>
+          <div>
+            <h3>Snow removal</h3>
+            <p>Plowing, shoveling, salt and sand for driveways and walkways through the winter.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="services-note">Not sure which service fits? <a href="tel:+15702533207">Call (570) 253-3207</a> and describe the job.</p>
+    </div>
+  </section>
+
+  <!-- ============ CALL BAND ============ -->
+  <section class="call-band" aria-label="Call or text for a quote">
+    <div class="wrap">
+      <div>
+        <h2>Have a tree down or a yard that needs work?</h2>
+        <p>Call or text with the address and a short description of the job.</p>
+      </div>
+      <div class="call-band-actions">
+        <a class="btn btn-dark" href="tel:+15702533207">Call (570) 253-3207</a>
+        <a class="btn btn-line" href="sms:+15702533207">Text 570-253-3207</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section on-white" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Tree work and land care</p>
+        <h2 id="work-title">The work, up close.</h2>
+        <p>Tree removal, pruning, landscaping, lawn care, poison ivy removal and snow removal, all in one place.</p>
+      </div>
+
+      <div class="work-grid">
+        <div class="work-item">
+          <figure>
+            <img src="assets/tree-removal.jpg" width="1000" height="1500" alt="A chainsaw cutting through a large felled tree trunk, with sawdust flying." loading="lazy" decoding="async">
+            <figcaption><strong>Tree removal</strong><span>Demo photo</span></figcaption>
+          </figure>
+        </div>
+        <div class="work-item">
+          <figure>
+            <img src="assets/hedge-shears.jpg" width="1200" height="800" alt="Hands using hedge shears to trim the top of a green hedge." loading="lazy" decoding="async">
+            <figcaption><strong>Trimming &amp; pruning</strong><span>Demo photo</span></figcaption>
+          </figure>
+        </div>
+        <div class="work-item">
+          <figure>
+            <img src="assets/garden-path.jpg" width="1200" height="1598" alt="A stone walkway winding through flowering shrubs and trees in a landscaped garden." loading="lazy" decoding="async">
+            <figcaption><strong>Landscaping</strong><span>Demo photo</span></figcaption>
+          </figure>
+        </div>
+        <div class="work-item">
+          <figure>
+            <img src="assets/lawn-trim.jpg" width="1200" height="800" alt="A string trimmer cutting grass along the edge of a green lawn." loading="lazy" decoding="async">
+            <figcaption><strong>Lawn care</strong><span>Demo photo</span></figcaption>
+          </figure>
+        </div>
+        <div class="work-item">
+          <figure>
+            <img src="assets/brush-pruning.jpg" width="1200" height="800" alt="A hand pruner cutting back thin shrub branches in a garden." loading="lazy" decoding="async">
+            <figcaption><strong>Brush &amp; poison ivy</strong><span>Demo photo</span></figcaption>
+          </figure>
+        </div>
+        <div class="work-item">
+          <figure>
+            <img src="assets/snow-plow.jpg" width="1200" height="800" alt="An orange snow plow truck pushing snow off a snowy road." loading="lazy" decoding="async">
+            <figcaption><strong>Snow removal</strong><span>Demo photo</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <p class="work-note">Demo photos are free stock images from Pexels. They are not photos of this business.</p>
+    </div>
+  </section>
+
+  <!-- ============ ARBORIST + AREA ============ -->
+  <section class="section on-paper" id="area" aria-labelledby="area-title">
+    <div class="wrap arb-grid">
+      <div>
+        <p class="eyebrow">Local and certified</p>
+        <h2 id="area-title">An ISA Certified Arborist in Honesdale.</h2>
+        <div class="seal">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"></path><polyline points="8.5 12 11 14.5 15.5 9.5"></polyline></svg>
+          <div>
+            <strong>ISA Certified Arborist</strong>
+            <span>Listed in the Wayne County arborist list</span>
+          </div>
+        </div>
+        <p>Pocono Tree &amp; Landscape Services is listed as an ISA Certified Arborist in the Wayne County arborist list. The business is based at 639 Old Willow Ave in Honesdale and works across the surrounding northeast PA area.</p>
+        <p>Work covers tree removal, tree trimming and pruning, landscaping, lawn maintenance, organic lawn care, poison ivy removal and snow removal.</p>
+        <p class="legal-note">Legal entity: Dar Ls Inc TA Pocono Tree and Landscape Service.</p>
+      </div>
+
+      <div class="area-card on-dark">
+        <h3>Where we work</h3>
+        <p>Honesdale and the towns around it in northeast PA.</p>
+        <ul class="area-list">
+          <li>Honesdale</li>
+          <li>Hawley</li>
+          <li>Waymart</li>
+          <li>Beach Lake</li>
+          <li>Damascus</li>
+          <li>Lake Ariel</li>
+          <li>Greentown</li>
+          <li>Surrounding northeast PA</li>
+        </ul>
+        <address>
+          639 Old Willow Ave<br>
+          Honesdale, PA 18431<br>
+          <a href="https://maps.google.com/?q=639+Old+Willow+Ave+Honesdale+PA+18431" target="_blank" rel="noopener">Open in Maps</a>
+        </address>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section on-dark" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-title">Call or text to talk about the job.</h2>
+        <p class="contact-lead">Tell us where you are and what you need. We will talk through the work and set up a time.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15702533207">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 253-3207
+          </a>
+          <a class="btn btn-ghost btn-lg" href="sms:+15702533207">Text 570-253-3207</a>
+        </div>
+      </div>
+
+      <dl class="contact-info">
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <div>
+            <dt>Address</dt>
+            <dd><a href="https://maps.google.com/?q=639+Old+Willow+Ave+Honesdale+PA+18431" target="_blank" rel="noopener">639 Old Willow Ave, Honesdale, PA 18431</a></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+15702533207">(570) 253-3207</a><small>Call or text.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+          <div>
+            <dt>Hours</dt>
+            <dd>Call for hours.</dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"></path><path d="M1 14h6M9 8h6M17 16h6"></path></svg>
+          <div>
+            <dt>Services</dt>
+            <dd>Tree removal, trimming and pruning, landscaping, lawn maintenance, organic lawn care, poison ivy removal and snow removal.</dd>
+          </div>
+        </div>
+      </dl>
+    </div>
+    <div class="wrap">
+      <p class="contact-legal">Dar Ls Inc TA Pocono Tree and Landscape Service &middot; 639 Old Willow Ave, Honesdale, PA 18431</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="38" height="38" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="10" fill="#123528"/>
+            <path d="M22 6 11.5 21H17l-5.5 9h21L27 21h5.5z" fill="#F4EFE3"/>
+            <rect x="20" y="30" width="4" height="8" fill="#E27A2C"/>
+          </svg>
+          <span>Pocono Tree &amp; Landscape</span>
+        </div>
+        <p class="foot-blurb">Tree removal, trimming and pruning, landscaping, lawn care and snow removal around Honesdale and northeast PA.</p>
+      </div>
+
+      <div class="foot-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15702533207">(570) 253-3207</a></li>
+          <li><a href="sms:+15702533207">Text 570-253-3207</a></li>
+          <li><a href="https://maps.google.com/?q=639+Old+Willow+Ave+Honesdale+PA+18431" target="_blank" rel="noopener">Directions</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h3>Find us</h3>
+        <ul>
+          <li><p>639 Old Willow Ave</p></li>
+          <li><p>Honesdale, PA 18431</p></li>
+          <li><p>Call for hours.</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>&copy; 2026 Pocono Tree &amp; Landscape Services.</span>
+      <span>Site by Modularity Networks</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15702533207">Call now</a>
+  <a class="btn btn-ghost" href="sms:+15702533207">Text us</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Pocono Tree & Landscape Services",
+  "legalName": "Dar Ls Inc TA Pocono Tree and Landscape Service",
+  "description": "Tree service and landscape contractor in Honesdale, PA. Tree removal, tree trimming and pruning, landscaping, lawn maintenance, organic lawn care, poison ivy removal and snow removal.",
+  "telephone": "+1-570-253-3207",
+  "url": "https://modularity.site/pocono-tree-landscape-services-honesdale/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "639 Old Willow Ave",
+    "addressLocality": "Honesdale",
+    "addressRegion": "PA",
+    "postalCode": "18431",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Honesdale, PA",
+    "Hawley, PA",
+    "Waymart, PA",
+    "Beach Lake, PA",
+    "Damascus, PA",
+    "Lake Ariel, PA",
+    "Greentown, PA",
+    "Northeast PA"
+  ],
+  "knowsAbout": [
+    "Tree removal",
+    "Tree trimming and pruning",
+    "Landscaping",
+    "Lawn maintenance",
+    "Organic lawn care",
+    "Poison ivy removal",
+    "Snow removal"
+  ]
+}
+</script>
+
+<script>
+  (function(){
+    var btn = document.getElementById('navToggle');
+    var nav = document.getElementById('siteNav');
+    if(!btn || !nav) return;
+
+    function closeNav(){
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+      btn.setAttribute('aria-label','Open menu');
+    }
+    function openNav(){
+      nav.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+      btn.setAttribute('aria-label','Close menu');
+    }
+
+    btn.addEventListener('click', function(){
+      if(nav.classList.contains('open')){ closeNav(); } else { openNav(); }
+    });
+
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){ closeNav(); }
+    });
+
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && nav.classList.contains('open')){
+        closeNav();
+        btn.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>
