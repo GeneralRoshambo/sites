@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Grandview Auto Service LLC. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Garage interior: Renee Razumov, photo 33814732. Vehicle on a lift for inspection: Artem Podrez, photo 8985662.
+     Pouring engine oil: Daniel Andraski, photo 13065696. Engine close-up: Fatih Erden, photo 10490621.
+     Car air vent: Karola G, photo 6130. Car key fob: Shadow Photography, photo 39901070.
+     Oil dipstick check: Erik Mclean, photo 41253526. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#16283A">
+<title>Grandview Auto Service LLC | PA Inspections and Auto Repair in Honesdale, PA</title>
+<meta name="description" content="Grandview Auto Service LLC at 194 Grandview Ave, Honesdale, PA. PennDOT licensed inspection station FS07 for cars and medium trucks. State inspections, oil changes, engine repair, A/C diagnosis and repair, remote start installs and general vehicle repair. Call (570) 228-2320.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%230D1A26'/%3E%3Ctext x='22' y='31' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23F5F2EB' text-anchor='middle'%3EG%3C/text%3E%3Crect x='12' y='35' width='20' height='3' rx='1.5' fill='%23E07A2A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --steel:#16283A;
+    --steel-deep:#0D1A26;
+    --steel-soft:#223A50;
+    --paper:#F5F2EB;
+    --paper-2:#E9E4D9;
+    --white:#FFFFFF;
+    --ink:#1B2530;
+    --muted:#4E5A66;
+    --line:#DAD3C6;
+    --line-dark:rgba(245,242,235,.16);
+    --cream-soft:#D5D2C8;
+    --cream-faint:#A8B0B8;
+    --amber:#E07A2A;
+    --amber-bright:#EE8C3E;
+    --amber-ink:#96440D;
+    --amber-wash:#FBECDE;
+    --focus:#96440D;
+    --focus-dark:#FFC48F;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:12px;
+    --radius-lg:20px;
+    --header-h:76px;
+
+    --font-body:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Bitter',Georgia,serif;
+
+    --fs-hero:clamp(2.4rem,5vw,4rem);
+    --fs-h2:clamp(2rem,3.5vw,2.75rem);
+    --fs-h3:1.3rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.35vw,1.1875rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.75rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust:100%;
+  }
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+  p{max-width:66ch;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:700;
+    line-height:1.08;
+    letter-spacing:-.01em;
+    color:var(--steel);
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:1.04;}
+  h2{font-size:var(--fs-h2);}
+  h3{font-size:var(--fs-h3);line-height:1.2;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--focus);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-foot a:focus-visible,.mobile-bar a:focus-visible,
+  .on-ink a:focus-visible,.on-ink button:focus-visible{outline-color:var(--focus-dark);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--amber);color:var(--steel-deep);font-weight:700;
+    padding:14px 20px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin-inline:auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+  .section{padding-block:clamp(48px,7vw,96px);}
+
+  .on-paper{background:var(--paper);color:var(--ink);}
+  .on-white{background:var(--white);color:var(--ink);}
+  .on-cream{background:var(--paper-2);color:var(--ink);}
+  .on-dark{background:var(--steel);color:#F1EEE7;}
+  .on-ink{background:var(--steel-deep);color:#F1EEE7;}
+  .on-dark h2,.on-dark h3,.on-ink h2,.on-ink h3{color:var(--white);}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    font-size:var(--fs-eyebrow);font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--amber-ink);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{content:"";width:24px;height:2px;background:currentColor;flex:none;}
+  .on-dark .eyebrow,.on-ink .eyebrow{color:var(--amber);}
+
+  .section-head{max-width:720px;margin-bottom:clamp(32px,4vw,48px);}
+  .section-head p{color:var(--muted);margin-top:var(--s3);font-size:var(--fs-lead);line-height:1.6;}
+  .on-dark .section-head p,.on-ink .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+    min-height:52px;padding:0 var(--s4);
+    border:1.5px solid transparent;border-radius:var(--radius);
+    font-family:var(--font-body);font-weight:700;font-size:1rem;
+    letter-spacing:.01em;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-lg{min-height:58px;padding:0 var(--s5);font-size:1.0625rem;}
+  .btn-primary{background:var(--amber);color:var(--steel-deep);border-color:var(--amber);}
+  .btn-primary:hover{background:var(--amber-bright);border-color:var(--amber-bright);}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.1);border-color:var(--white);}
+  .btn-line{background:transparent;color:var(--steel);border-color:rgba(22,40,58,.4);}
+  .btn-line:hover{background:var(--paper-2);border-color:var(--steel);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:var(--steel-deep);
+    border-bottom:1px solid rgba(224,122,42,.35);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s3);min-height:var(--header-h);
+  }
+  .brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--white);}
+  .brand-mark{width:42px;height:42px;flex:none;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.05;}
+  .brand-name{
+    font-family:var(--font-head);font-weight:800;font-size:1.2rem;
+    color:var(--white);letter-spacing:-.01em;
+  }
+  .brand-sub{
+    margin-top:3px;font-size:.64rem;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--amber);
+  }
+  .nav-links ul{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 12px;border-radius:8px;
+    font-weight:600;font-size:.95rem;color:#D9D5CC;text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--white);background:rgba(255,255,255,.09);}
+  .head-call{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:48px;padding:0 18px;border-radius:var(--radius);
+    background:var(--amber);color:var(--steel-deep);
+    font-weight:700;font-size:1rem;text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .head-call:hover{background:var(--amber-bright);}
+  .nav-toggle{
+    display:none;align-items:center;justify-content:center;
+    width:48px;height:48px;background:transparent;
+    border:1.5px solid rgba(255,255,255,.4);border-radius:var(--radius);
+    cursor:pointer;
+  }
+  .nav-toggle-bars{display:block;width:20px;height:14px;position:relative;}
+  .nav-toggle-bars span{position:absolute;left:0;width:20px;height:2.5px;background:var(--white);border-radius:2px;transition:transform .2s ease,opacity .2s ease;}
+  .nav-toggle-bars span:nth-child(1){top:0;}
+  .nav-toggle-bars span:nth-child(2){top:6px;}
+  .nav-toggle-bars span:nth-child(3){top:12px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:var(--steel);
+    color:#F1EEE7;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='220' viewBox='0 0 360 220'%3E%3Cpath d='M0 150 C60 110 90 170 150 130 S260 120 360 70' fill='none' stroke='%23F5F2EB' stroke-opacity='.10' stroke-width='1.2'/%3E%3Cpath d='M0 178 C70 140 110 196 180 154 S280 146 360 100' fill='none' stroke='%23F5F2EB' stroke-opacity='.07' stroke-width='1.2'/%3E%3Cpath d='M0 205 C80 170 130 220 210 180 S300 172 360 132' fill='none' stroke='%23F5F2EB' stroke-opacity='.05' stroke-width='1.2'/%3E%3C/svg%3E");
+    background-size:360px 220px;
+  }
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+    padding-block:clamp(48px,6vw,88px);
+  }
+  .hero h1{color:var(--white);margin-bottom:var(--s4);max-width:16ch;}
+  .hero-lead{font-size:var(--fs-lead);color:#D5D2C8;max-width:50ch;line-height:1.6;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .hero-points{
+    display:flex;flex-wrap:wrap;gap:8px 24px;
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line-dark);
+    font-size:.94rem;color:#EDEAE3;
+  }
+  .hero-points li{display:inline-flex;align-items:center;gap:8px;}
+  .hero-points svg{color:var(--amber);flex:none;}
+
+  .hero-media{position:relative;}
+  .hero-photo{
+    border-radius:var(--radius-lg);overflow:hidden;
+    border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.7);
+    aspect-ratio:4/3;
+    background:var(--steel-deep);
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:clamp(-12px,-1vw,0px);bottom:-24px;
+    display:flex;align-items:center;gap:12px;
+    background:var(--paper);color:var(--steel);
+    border-left:4px solid var(--amber);
+    padding:14px 18px;border-radius:0 var(--radius) var(--radius) 0;
+    box-shadow:0 16px 36px -18px rgba(0,0,0,.55);
+    max-width:calc(100% - 16px);
+  }
+  .hero-badge svg{color:var(--amber-ink);flex:none;}
+  .hero-badge strong{display:block;font-size:.95rem;line-height:1.25;color:var(--steel);}
+  .hero-badge span{display:block;font-size:.8rem;color:var(--muted);}
+
+  /* ---------- trust strip ---------- */
+  .facts{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .facts-row{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s4);padding-block:var(--s5);
+  }
+  .fact{display:flex;flex-direction:column;gap:2px;border-left:2px solid var(--amber);padding-left:var(--s3);}
+  .fact strong{font-family:var(--font-head);font-weight:700;font-size:1.05rem;color:var(--steel);line-height:1.25;}
+  .fact span{font-size:.93rem;color:var(--muted);line-height:1.45;}
+
+  /* ---------- services ---------- */
+  .service-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s4);
+  }
+  .service{
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .service:hover{border-color:#C6BBA6;transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(22,40,58,.35);}
+  .service-media{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);}
+  .service-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+  .service:hover .service-media img{transform:scale(1.03);}
+  .service-body{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2);flex:1;}
+  .service h3{margin-bottom:0;}
+  .service p{color:var(--muted);font-size:1rem;}
+  .service-tag{
+    align-self:flex-start;margin-top:auto;padding-top:var(--s2);
+    font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--amber-ink);
+  }
+  .services-note{margin-top:var(--s5);color:var(--muted);font-size:.96rem;}
+  .services-note a{display:inline-flex;align-items:center;min-height:44px;color:var(--amber-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;}
+  .services-note a:hover{color:var(--steel);}
+  .photo-note{margin-top:var(--s2);font-size:.875rem;color:var(--muted);}
+
+  /* ---------- call band ---------- */
+  .call-band{
+    background:var(--amber);color:var(--steel-deep);
+    padding-block:clamp(32px,4vw,48px);
+  }
+  .call-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;}
+  .call-band h2{color:var(--steel-deep);font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:6px;}
+  .call-band p{font-size:1rem;max-width:52ch;color:#3A2A1D;}
+  .call-band-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .call-band .btn-dark{background:var(--steel-deep);color:var(--white);border-color:var(--steel-deep);}
+  .call-band .btn-dark:hover{background:var(--steel);border-color:var(--steel);}
+  .call-band .btn-line{border-color:rgba(22,40,58,.55);color:var(--steel-deep);}
+  .call-band .btn-line:hover{background:rgba(22,40,58,.1);}
+
+  /* ---------- book ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .contact-grid h2{margin-bottom:var(--s3);}
+  .contact-grid .contact-lead{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .contact-info{display:grid;gap:var(--s4);}
+  .contact-row{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .contact-row svg{color:var(--amber);margin-top:3px;}
+  .contact-row dt{
+    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cream-faint);margin-bottom:2px;
+  }
+  .contact-row dd{font-size:1.0625rem;color:var(--white);font-weight:500;}
+  .contact-row dd a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--amber);font-weight:700;text-decoration:underline;
+    text-decoration-thickness:1.5px;text-underline-offset:3px;
+    overflow-wrap:anywhere;
+  }
+  .contact-row dd a:hover{color:var(--amber-bright);}
+  .contact-row dd small{display:block;font-size:.9rem;color:var(--cream-faint);font-weight:400;margin-top:2px;}
+
+  /* ---------- location ---------- */
+  .loc-grid{
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,64px);align-items:start;
+  }
+  .loc-grid h2{margin-bottom:var(--s3);}
+  .loc-grid p{color:var(--muted);margin-bottom:var(--s4);}
+  .loc-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .loc-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:clamp(24px,3vw,32px);
+  }
+  .loc-card h3{margin-bottom:var(--s3);}
+  .loc-card address{font-style:normal;font-size:1.125rem;line-height:1.55;color:var(--ink);font-weight:500;margin-bottom:var(--s4);}
+  .loc-card address a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--amber-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;
+  }
+  .loc-card address a:hover{color:var(--steel);}
+  .loc-list{border-top:1px solid var(--line);padding-top:var(--s3);display:grid;gap:var(--s2);}
+  .loc-list div{display:flex;justify-content:space-between;gap:var(--s3);font-size:.97rem;flex-wrap:wrap;}
+  .loc-list dt{color:var(--muted);font-weight:600;}
+  .loc-list dd{color:var(--ink);font-weight:600;}
+  .loc-list dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--amber-ink);text-decoration:underline;text-underline-offset:3px;}
+  .loc-list dd a:hover{color:var(--steel);}
+
+  /* ---------- closing ---------- */
+  .closing{
+    background:var(--steel-deep);color:#F1EEE7;
+    border-top:4px solid var(--amber);
+    padding-block:clamp(56px,7vw,96px);
+    text-align:center;
+  }
+  .closing .wrap{display:flex;flex-direction:column;align-items:center;}
+  .closing h2{color:var(--white);max-width:18ch;margin-bottom:var(--s3);}
+  .closing p{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .closing-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+
+  /* ---------- footer ---------- */
+  .site-foot{background:#08121A;color:#C5C2B9;padding-block:var(--s7) var(--s5);}
+  .foot-grid{
+    display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);
+    gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:var(--s3);}
+  .foot-brand span{font-family:var(--font-head);font-weight:800;font-size:1.15rem;color:#F3EFE6;}
+  .foot-blurb{font-size:.9375rem;color:#A6A49A;max-width:38ch;}
+  .foot-col h3{
+    font-family:var(--font-body);font-weight:700;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--amber);
+    margin-bottom:var(--s3);
+  }
+  .foot-col li{color:#C5C2B9;font-size:.95rem;}
+  .foot-col a{display:flex;align-items:center;min-height:44px;font-size:.95rem;color:#C5C2B9;text-decoration:none;overflow-wrap:anywhere;}
+  .foot-col a:hover{color:var(--white);text-decoration:underline;text-underline-offset:3px;}
+  .foot-col p{padding-block:2px;font-size:.95rem;color:#C5C2B9;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);
+    padding-top:var(--s4);font-size:.85rem;color:#8E8E82;
+  }
+
+  /* ---------- mobile bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
+    gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(13,26,38,.97);border-top:1px solid rgba(224,122,42,.4);
+    backdrop-filter:blur(6px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 10px;font-size:.93rem;white-space:nowrap;}
+  .mobile-bar .btn-ghost{flex:0 0 auto;padding:0 20px;font-size:.98rem;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1000px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-media{max-width:620px;}
+    .hero-badge{bottom:-20px;}
+    .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .contact-grid,.loc-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .foot-grid > div:first-child{grid-column:1 / -1;}
+  }
+  @media (max-width:880px){
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--steel-deep);border-bottom:1px solid rgba(224,122,42,.35);
+      box-shadow:0 24px 40px -20px rgba(0,0,0,.6);
+    }
+    .nav-links.open{display:block;}
+    .nav-links ul{flex-direction:column;align-items:stretch;gap:0;padding:var(--s2) clamp(20px,4vw,40px) var(--s3);}
+    .nav-links li + li{border-top:1px solid rgba(255,255,255,.1);}
+    .nav-links a{min-height:52px;font-size:1rem;}
+    .nav-toggle{display:inline-flex;}
+    .head-call{display:none;}
+    .facts-row{grid-template-columns:1fr;}
+  }
+  @media (max-width:700px){
+    :root{--header-h:66px;}
+    .section{padding-block:clamp(44px,8vw,56px);}
+    .mobile-bar{display:flex;}
+    body{padding-bottom:88px;}
+    .brand-name{font-size:1.05rem;}
+    .call-band .wrap{flex-direction:column;align-items:flex-start;}
+    .call-band-actions{width:100%;}
+    .call-band-actions .btn{flex:1;min-width:150px;}
+    .foot-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:520px){
+    .facts-row{gap:var(--s3);padding-block:var(--s4);}
+    .service-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+    .contact-actions .btn{width:100%;}
+    .loc-actions .btn{width:100%;}
+    .closing-actions{width:100%;}
+    .closing-actions .btn{width:100%;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{position:static;margin-top:var(--s3);border-radius:var(--radius);max-width:none;box-shadow:none;}
+  }
+  @media (max-width:400px){
+    .brand-sub{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+</style>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Grandview Auto Service, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="10" fill="#16283A"/>
+        <text x="22" y="30" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" fill="#F5F2EB" text-anchor="middle">G</text>
+        <rect x="12" y="34" width="20" height="3" rx="1.5" fill="#E07A2A"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Grandview Auto Service</span>
+        <span class="brand-sub">Honesdale, PA</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="siteNav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#book">Book</a></li>
+        <li><a href="#location">Where we are</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="head-call" href="tel:+15702282320" aria-label="Call Grandview Auto Service at (570) 228-2320">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      (570) 228-2320
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Auto repair &amp; PA inspections &middot; Honesdale, PA</p>
+        <h1 id="hero-title">Grandview Auto Service LLC</h1>
+        <p class="hero-lead">PennDOT inspections and auto repair in Honesdale, PA. Call the shop to set up a state inspection, an oil change or a repair on Grandview Ave.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15702282320">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 228-2320
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#services">See services</a>
+        </div>
+        <ul class="hero-points">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"></path><polyline points="8.5 12 11 14.5 15.5 9.5"></polyline></svg>
+            PennDOT station FS07
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            194 Grandview Ave, Honesdale
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            Mon to Fri, 9 AM to 5 PM
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-photo">
+          <img src="assets/hero-garage.jpg" width="1600" height="1067" alt="Cars raised on lifts inside an auto repair garage with long fluorescent lights overhead." fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"></path><polyline points="8.5 12 11 14.5 15.5 9.5"></polyline></svg>
+          <p><strong>PennDOT licensed inspection station</strong><span>Station FS07 &middot; Cars and medium trucks</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="facts" aria-label="Why choose Grandview Auto Service">
+    <div class="wrap">
+      <div class="facts-row">
+        <div class="fact">
+          <strong>PennDOT inspection station FS07</strong>
+          <span>Licensed for Pennsylvania state inspections</span>
+        </div>
+        <div class="fact">
+          <strong>5.0 Google rating</strong>
+          <span>From 9 Google reviews</span>
+        </div>
+        <div class="fact">
+          <strong>Cars and medium trucks</strong>
+          <span>Certified for both at station FS07</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section on-paper" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2 id="services-title">From your state inspection to a repair.</h2>
+        <p>Grandview Auto Service is a PennDOT licensed inspection station for cars and medium trucks. Here is the work the shop advertises.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/state-inspection.jpg" width="1600" height="900" alt="A mechanic checks a vehicle raised on a lift in a bright auto repair shop." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>PA state inspections</h3>
+            <p>Pennsylvania state inspections at a PennDOT licensed station. Station FS07, certified for cars and medium trucks.</p>
+            <span class="service-tag">Station FS07</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/oil-change.jpg" width="1600" height="1067" alt="Gloved hands pour fresh oil from a bottle into a car engine." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Oil changes</h3>
+            <p>Oil changes for your car or truck. Call the shop to set up a time.</p>
+            <span class="service-tag">Routine service</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/engine-repair.jpg" width="1600" height="1067" alt="A gloved hand works on a car engine under the hood." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Engine repair</h3>
+            <p>Engine repair when something is wrong under the hood.</p>
+            <span class="service-tag">Repair</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/ac-repair.jpg" width="1600" height="1067" alt="Close view of a car dashboard air conditioning vent." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>A/C diagnosis and repair</h3>
+            <p>A/C diagnosis and repair to find the problem and fix it.</p>
+            <span class="service-tag">Diagnosis &amp; repair</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/remote-start.jpg" width="1600" height="1067" alt="A black car key fob with buttons resting on a light surface." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Remote start installs</h3>
+            <p>Remote start installs. Call the shop to ask about your vehicle.</p>
+            <span class="service-tag">Install</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/general-repair.jpg" width="1600" height="1067" alt="A mechanic checks the engine oil with a dipstick and a cloth under the hood." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>General vehicle repair</h3>
+            <p>General vehicle repair for cars and medium trucks.</p>
+            <span class="service-tag">Cars &amp; medium trucks</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="services-note">Not sure what your vehicle needs? <a href="tel:+15702282320" aria-label="Call Grandview Auto Service at (570) 228-2320">Call (570) 228-2320</a> and describe the problem.</p>
+      <p class="photo-note">Demo photos are free stock images from Pexels. They are not photos of this business.</p>
+    </div>
+  </section>
+
+  <!-- ============ CALL BAND ============ -->
+  <section class="call-band" aria-label="Call or email to book">
+    <div class="wrap">
+      <div>
+        <h2>Need an inspection or a repair?</h2>
+        <p>Call the shop to set up a time. You can also send an email.</p>
+      </div>
+      <div class="call-band-actions">
+        <a class="btn btn-dark" href="tel:+15702282320">Call (570) 228-2320</a>
+        <a class="btn btn-line" href="mailto:grandviewautoservice@gmail.com">Email the shop</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOK ============ -->
+  <section class="section on-dark" id="book" aria-labelledby="book-title">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Book an inspection or repair</p>
+        <h2 id="book-title">Call the shop to book your visit.</h2>
+        <p class="contact-lead">Call to set up a state inspection or a repair. If you send an email, include your vehicle and what you need.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15702282320">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 228-2320
+          </a>
+          <a class="btn btn-ghost btn-lg" href="mailto:grandviewautoservice@gmail.com">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+            Email the shop
+          </a>
+        </div>
+      </div>
+
+      <dl class="contact-info">
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+15702282320">(570) 228-2320</a><small>The fastest way to book a visit.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:grandviewautoservice@gmail.com">grandviewautoservice@gmail.com</a><small>Include your vehicle and what you need.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+          <div>
+            <dt>Hours</dt>
+            <dd>Monday to Friday, 9 AM to 5 PM<small>Closed Saturday and Sunday.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <div>
+            <dt>Address</dt>
+            <dd><a href="https://maps.google.com/?q=194+Grandview+Ave,+Honesdale,+PA+18431" target="_blank" rel="noopener">194 Grandview Ave, Honesdale, PA 18431</a></dd>
+          </div>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ WHERE WE ARE ============ -->
+  <section class="section on-white" id="location" aria-labelledby="location-title">
+    <div class="wrap loc-grid">
+      <div>
+        <p class="eyebrow">Where we are</p>
+        <h2 id="location-title">On Grandview Ave in Honesdale.</h2>
+        <p>Grandview Auto Service is at 194 Grandview Ave, Honesdale, PA 18431. Open Monday to Friday, 9 AM to 5 PM. Closed Saturday and Sunday.</p>
+        <div class="loc-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=194+Grandview+Ave,+Honesdale,+PA+18431" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 3 10l7 3 3 7z"></path></svg>
+            Get directions
+          </a>
+          <a class="btn btn-line" href="tel:+15702282320">Call (570) 228-2320</a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <h3>Visit the shop</h3>
+        <address>
+          194 Grandview Ave<br>
+          Honesdale, PA 18431<br>
+          <a href="https://maps.google.com/?q=194+Grandview+Ave,+Honesdale,+PA+18431" target="_blank" rel="noopener">Open in Maps</a>
+        </address>
+        <dl class="loc-list">
+          <div><dt>Phone</dt><dd><a href="tel:+15702282320">(570) 228-2320</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:grandviewautoservice@gmail.com">grandviewautoservice@gmail.com</a></dd></div>
+          <div><dt>Hours</dt><dd>Mon to Fri, 9 AM to 5 PM</dd></div>
+          <div><dt>Weekend</dt><dd>Closed Saturday and Sunday</dd></div>
+          <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/p/Grandview-Auto-Service-61586645722693" target="_blank" rel="noopener">Grandview Auto Service</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CALL TO ACTION ============ -->
+  <section class="closing on-ink" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h2 id="contact-title">Ready for your inspection or repair?</h2>
+      <p>Call Grandview Auto Service or send an email to set up a time.</p>
+      <div class="closing-actions">
+        <a class="btn btn-primary btn-lg" href="tel:+15702282320">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call (570) 228-2320
+        </a>
+        <a class="btn btn-ghost btn-lg" href="mailto:grandviewautoservice@gmail.com">Email the shop</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="38" height="38" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="10" fill="#16283A"/>
+            <text x="22" y="30" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" fill="#F5F2EB" text-anchor="middle">G</text>
+            <rect x="12" y="34" width="20" height="3" rx="1.5" fill="#E07A2A"/>
+          </svg>
+          <span>Grandview Auto Service</span>
+        </div>
+        <p class="foot-blurb">PennDOT licensed inspection station FS07 for cars and medium trucks. State inspections, oil changes, engine repair, A/C service, remote start installs and general vehicle repair in Honesdale, PA.</p>
+      </div>
+
+      <div class="foot-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15702282320">(570) 228-2320</a></li>
+          <li><a href="mailto:grandviewautoservice@gmail.com">grandviewautoservice@gmail.com</a></li>
+          <li><a href="https://maps.google.com/?q=194+Grandview+Ave,+Honesdale,+PA+18431" target="_blank" rel="noopener">Directions</a></li>
+          <li><a href="https://www.facebook.com/p/Grandview-Auto-Service-61586645722693" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h3>Find us</h3>
+        <ul>
+          <li><p>194 Grandview Ave</p></li>
+          <li><p>Honesdale, PA 18431</p></li>
+          <li><p>Mon to Fri, 9 AM to 5 PM</p></li>
+          <li><p>Closed Saturday and Sunday</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>&copy; 2026 Grandview Auto Service LLC. All rights reserved.</span>
+      <span>Site by Modularity Networks</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15702282320" aria-label="Call Grandview Auto Service at (570) 228-2320">Call (570) 228-2320</a>
+  <a class="btn btn-ghost" href="mailto:grandviewautoservice@gmail.com">Email</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Grandview Auto Service LLC",
+  "description": "PennDOT licensed inspection station FS07 for cars and medium trucks in Honesdale, PA. State inspections, oil changes, engine repair, A/C diagnosis and repair, remote start installs and general vehicle repair.",
+  "telephone": "+1-570-228-2320",
+  "email": "grandviewautoservice@gmail.com",
+  "url": "https://modularity.site/grandview-auto-service-honesdale/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "194 Grandview Ave",
+    "addressLocality": "Honesdale",
+    "addressRegion": "PA",
+    "postalCode": "18431",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "9"
+  },
+  "sameAs": [
+    "https://www.facebook.com/p/Grandview-Auto-Service-61586645722693"
+  ],
+  "knowsAbout": [
+    "PA state inspections",
+    "Oil changes",
+    "Engine repair",
+    "A/C diagnosis and repair",
+    "Remote start installs",
+    "General vehicle repair"
+  ]
+}
+</script>
+
+<script>
+  (function(){
+    var btn = document.getElementById('navToggle');
+    var nav = document.getElementById('siteNav');
+    if(!btn || !nav) return;
+
+    function closeNav(){
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+      btn.setAttribute('aria-label','Open menu');
+    }
+    function openNav(){
+      nav.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+      btn.setAttribute('aria-label','Close menu');
+    }
+
+    btn.addEventListener('click', function(){
+      if(nav.classList.contains('open')){ closeNav(); } else { openNav(); }
+    });
+
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){ closeNav(); }
+    });
+
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && nav.classList.contains('open')){
+        closeNav();
+        btn.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>
