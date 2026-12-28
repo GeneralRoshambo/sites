@@ -1609,5 +1609,13 @@
     "category": "Auto Repair & Inspections",
     "region": "Wallenpaupack",
     "added": "2026-12-25"
+  },
+  {
+    "slug": "wallenpaupack-bowling-and-sports-center",
+    "name": "Wallenpaupack Bowling and Sports Center",
+    "location": "Hawley, PA",
+    "category": "Bowling & Family Entertainment",
+    "region": "Wallenpaupack",
+    "added": "2026-12-28"
   }
 ]
