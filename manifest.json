@@ -1617,5 +1617,13 @@
     "category": "Bowling & Family Entertainment",
     "region": "Wallenpaupack",
     "added": "2026-12-28"
+  },
+  {
+    "slug": "half-baked-sandwich-joint",
+    "name": "Half Baked Sandwich Joint",
+    "location": "Honesdale, PA",
+    "category": "Sandwich Shop & Deli",
+    "region": "Honesdale",
+    "added": "2026-12-29"
   }
 ]

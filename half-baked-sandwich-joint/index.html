@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Half Baked Sandwich Joint. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Lined up sandwiches (hero): David Disponett, photo 2161636. Bread on the counter: Ilo Frey, photo 38277649.
+     Hand-stretched mozzarella: Kampus Production, photo 6605183. Bowl of soup: Alex Bayev, photo 12077976.
+     Cut sandwich with fresh mozzarella: Kaue Barbier, photo 37314753. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Half Baked Sandwich Joint | Honesdale, PA</title>
+<meta name="description" content="Artisan sandwiches, hot and cold, at 1008 Main St in Honesdale, PA. Bread baked in house daily, fresh mozzarella hand-stretched daily, soups, salads and house-made pickles. Open Tuesday to Saturday, 11:00 am to 4:00 pm. Call (570) 228-2720.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* warm paper, dark crust, tomato action, mustard emphasis, pickle green */
+    --paper:#FBF5E9;
+    --paper-2:#FFFDF8;
+    --sand:#F1E3C8;
+    --sand-deep:#E7D3AE;
+    --crust:#2A1B11;
+    --crust-deep:#1A110A;
+    --crust-soft:#6B5442;
+    --tomato:#B9371E;
+    --tomato-deep:#962B16;
+    --tomato-pale:#FBE7DF;
+    --mustard:#E8A51B;
+    --mustard-pale:#FCEDC8;
+    --mustard-deep:#7A5200;
+    --green:#2F6B3F;
+    --ink:#2B1F17;
+    --muted:#5E4B3A;
+    --line:#E5D5B9;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --radius:18px;
+    --radius-sm:12px;
+    --shadow-sm:0 1px 2px rgba(42,27,17,.07), 0 3px 10px -6px rgba(42,27,17,.18);
+    --shadow-md:0 2px 4px rgba(42,27,17,.06), 0 22px 44px -24px rgba(42,27,17,.34);
+    --maxw:1180px;
+    --header-h:78px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Public Sans',system-ui,-apple-system,sans-serif;
+    font-size:1.125rem;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  ul,ol{list-style:none;}
+
+  h1,h2,h3,.display{
+    font-family:'Bricolage Grotesque','Public Sans',system-ui,sans-serif;
+    font-weight:700;
+    color:var(--crust);
+    line-height:1.05;
+    letter-spacing:-.015em;
+  }
+  h1{font-size:clamp(2.6rem,5.4vw,4rem);font-weight:800;line-height:1;}
+  h2{font-size:clamp(1.9rem,3.4vw,2.75rem);line-height:1.08;}
+  h3{font-size:1.3125rem;line-height:1.22;letter-spacing:-.005em;}
+  p{max-width:66ch;}
+
+  /* focus ring: never removed */
+  a:focus-visible,button:focus-visible{outline:3px solid var(--tomato);outline-offset:3px;border-radius:6px;}
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-footer a:focus-visible,.mobile-bar a:focus-visible{outline-color:#FFD37A;}
+
+  .shell{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:clamp(20px,4vw,40px);}
+  .section{padding-block:clamp(48px,6.5vw,96px);}
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--crust);color:var(--paper);
+    padding:12px 20px;border-radius:0 0 10px 0;font-weight:600;
+  }
+  .skip:focus{left:0;}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:0 24px;
+    border:1.5px solid transparent;border-radius:var(--radius-sm);
+    font-family:'Public Sans',sans-serif;font-weight:600;font-size:1rem;
+    letter-spacing:.005em;cursor:pointer;text-align:center;white-space:nowrap;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:var(--tomato);color:#FFF9F0;box-shadow:var(--shadow-sm);}
+  .btn-primary:hover{background:var(--tomato-deep);}
+  .btn-ghost{background:transparent;color:var(--crust);border-color:#C9B08A;}
+  .btn-ghost:hover{background:var(--sand);border-color:var(--crust);}
+  .btn-cream{background:var(--paper-2);color:var(--crust);box-shadow:var(--shadow-sm);}
+  .btn-cream:hover{background:#fff;}
+  .btn-outline-light{background:transparent;color:#FFF6E4;border-color:rgba(255,246,228,.55);}
+  .btn-outline-light:hover{background:rgba(255,246,228,.12);border-color:#FFF6E4;}
+  .btn-lg{min-height:58px;padding:0 30px;font-size:1.0625rem;}
+  .btn svg{flex-shrink:0;}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(251,245,233,.97);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:var(--header-h);}
+  .brand{display:flex;align-items:center;gap:12px;min-height:48px;}
+  .brand-mark{width:44px;height:44px;flex-shrink:0;}
+  .brand-text{display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.125rem;line-height:1.08;color:var(--crust);letter-spacing:-.01em;}
+  .brand-sub{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tomato);margin-top:3px;font-weight:700;}
+
+  .site-nav ul{display:flex;align-items:center;gap:var(--s4);}
+  .site-nav a{
+    display:inline-flex;align-items:center;min-height:48px;
+    font-size:.9375rem;font-weight:600;color:var(--muted);
+    border-bottom:2px solid transparent;transition:color .18s ease,border-color .18s ease;
+  }
+  .site-nav a:hover{color:var(--crust);border-bottom-color:var(--mustard);}
+  .header-actions{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+  .header-call .call-short{display:none;}
+
+  /* ---------- hero ---------- */
+  .hero{padding-block:clamp(32px,4.5vw,64px) clamp(40px,5vw,72px);position:relative;overflow:hidden;}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(32px,4.5vw,64px);align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.78rem;font-weight:700;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--tomato);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--mustard);}
+  .hero h1{margin-bottom:var(--s3);}
+  .hero-tagline{
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:600;
+    font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.28;letter-spacing:-.005em;
+    color:var(--crust-soft);margin-bottom:var(--s3);max-width:28ch;
+  }
+  .hero .lede{color:var(--muted);font-size:1.0625rem;max-width:48ch;margin-bottom:var(--s5);}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:var(--s4);}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font-size:.9375rem;font-weight:600;color:var(--muted);}
+  .hero-meta li{display:flex;align-items:center;gap:8px;}
+  .hero-meta li + li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--mustard);margin-right:var(--s4);}
+
+  .hero-side{display:grid;gap:var(--s3);}
+  .hero-photo{
+    position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-md);background:var(--sand);
+  }
+  .hero-photo img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;}
+  .hero-stamp{
+    position:absolute;left:var(--s3);bottom:var(--s3);
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(26,17,10,.88);color:#FFF6E4;
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:.875rem;letter-spacing:.01em;
+    padding:10px 14px;border-radius:100px;backdrop-filter:blur(4px);
+  }
+  .hero-stamp svg{color:var(--mustard);flex-shrink:0;}
+
+  .status-card{
+    background:var(--paper-2);border:1px solid var(--line);border-left:5px solid var(--green);
+    border-radius:var(--radius-sm);padding:var(--s3) var(--s4);box-shadow:var(--shadow-sm);
+    display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;justify-content:space-between;
+  }
+  .status-card.is-closed{border-left-color:#9B7350;}
+  .status-main{display:grid;gap:1px;}
+  .status-kicker{
+    font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--muted);
+  }
+  .status-title{
+    display:flex;align-items:center;gap:8px;
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.1875rem;color:var(--green);
+    line-height:1.2;
+  }
+  .status-card.is-closed .status-title{color:#7A5334;}
+  .status-dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex-shrink:0;}
+  .status-card.is-closed .status-dot{background:#9B7350;}
+  .status-detail{font-size:.9375rem;color:var(--muted);max-width:none;}
+  .status-hours{font-size:.875rem;font-weight:600;color:var(--crust-soft);line-height:1.35;text-align:right;}
+
+  /* ---------- facts ribbon ---------- */
+  .facts{background:var(--crust);color:#F5E9D5;padding-block:var(--s5);border-top:6px solid var(--mustard);}
+  .facts .shell{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4);}
+  .fact{display:flex;align-items:center;gap:var(--s3);min-width:0;}
+  .fact svg{color:var(--mustard);flex-shrink:0;}
+  .fact span{
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:1.0625rem;line-height:1.25;color:#FFF6E4;
+  }
+  .fact + .fact{border-left:1px solid rgba(245,233,213,.18);padding-left:var(--s4);}
+
+  /* ---------- section heads ---------- */
+  .sec-head{max-width:46rem;margin-bottom:clamp(28px,3.5vw,48px);}
+  .sec-head h2{margin-bottom:var(--s3);}
+  .sec-head p{color:var(--muted);font-size:1.0625rem;}
+  .sec-head .eyebrow{margin-bottom:var(--s2);}
+  .sec-head.center{margin-inline:auto;text-align:center;}
+  .sec-head.center p{margin-inline:auto;}
+
+  /* ---------- scratch (bread + mozzarella) ---------- */
+  .scratch{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .scratch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5);align-items:stretch;}
+  .make-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  }
+  .make-card figure{background:var(--sand);overflow:hidden;}
+  .make-card figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;}
+  .make-card.bread figure img{object-position:center 38%;}
+  .make-card .make-body{padding:clamp(24px,2.6vw,32px);display:flex;flex-direction:column;gap:var(--s3);flex:1;}
+  .make-tag{
+    display:inline-flex;align-items:center;gap:6px;align-self:flex-start;
+    font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--tomato);background:var(--tomato-pale);padding:6px 12px;border-radius:100px;min-height:28px;
+  }
+  .make-card p{color:var(--muted);font-size:1.0625rem;}
+  .bread-list{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:auto;padding-top:var(--s2);}
+  .bread-list li{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:100px;
+    padding:8px 16px;font-weight:600;font-size:.9375rem;color:var(--crust);
+  }
+  .bread-list li.highlight{background:var(--mustard-pale);border-color:#EBCF8A;color:#5E3D00;}
+
+  /* ---------- food ---------- */
+  .food{background:var(--paper);}
+  .food-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,4.5vw,64px);align-items:start;}
+  .food-photos{display:grid;gap:var(--s3);}
+  .food-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);background:var(--sand);}
+  .food-figure img{width:100%;height:auto;object-fit:cover;}
+  .food-figure.sandwich img{aspect-ratio:4/3;}
+  .food-figure.soup img{aspect-ratio:16/9;object-position:center 42%;}
+  .food-list{display:grid;gap:var(--s1);}
+  .food-item{
+    display:grid;grid-template-columns:52px minmax(0,1fr);gap:var(--s3);
+    padding-block:var(--s4);border-bottom:1px solid var(--line);
+  }
+  .food-item:first-child{padding-top:0;}
+  .food-num{
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.375rem;color:var(--mustard);line-height:1.1;
+  }
+  .food-item h3{margin-bottom:6px;}
+  .food-item p{color:var(--muted);font-size:1.0625rem;}
+  .pizza-note{
+    margin-top:var(--s5);display:flex;gap:var(--s3);align-items:flex-start;
+    background:var(--mustard-pale);border:1px solid #EBCF8A;border-left:5px solid var(--mustard);
+    border-radius:var(--radius-sm);padding:var(--s4);
+  }
+  .pizza-note svg{flex-shrink:0;color:var(--mustard-deep);margin-top:3px;}
+  .pizza-note h3{font-size:1.125rem;margin-bottom:4px;}
+  .pizza-note p{color:#5C4520;font-size:1rem;margin-bottom:var(--s3);}
+  .inline-link{
+    display:inline-flex;align-items:center;gap:6px;min-height:44px;
+    font-weight:700;color:var(--tomato);
+    text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;
+  }
+  .inline-link:hover{color:var(--tomato-deep);}
+  .food-cta{margin-top:var(--s5);display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+
+  /* ---------- find the door ---------- */
+  .find{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .find-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center;}
+  .steps{display:grid;gap:var(--s3);margin-top:var(--s5);}
+  .step{
+    display:grid;grid-template-columns:44px minmax(0,1fr);gap:var(--s3);align-items:start;
+    background:rgba(255,253,248,.72);border:1px solid var(--line);border-radius:var(--radius-sm);
+    padding:var(--s3) var(--s4);
+  }
+  .step-num{
+    width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    background:var(--mustard);color:var(--crust-deep);
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.0625rem;
+  }
+  .step p{color:var(--ink);font-size:1.0625rem;margin:0;padding-top:8px;}
+  .step strong{font-weight:700;color:var(--crust);}
+
+  .address-card{
+    background:var(--crust);color:#F5E9D5;border-radius:var(--radius);
+    padding:clamp(28px,3.2vw,40px);box-shadow:var(--shadow-md);position:relative;overflow:hidden;
+  }
+  .address-card::after{
+    content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;
+    border:26px solid rgba(232,165,27,.16);pointer-events:none;
+  }
+  .address-kicker{
+    font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mustard);margin-bottom:var(--s3);
+  }
+  .address-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:var(--s1);}
+  .address-num{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(3.5rem,7vw,5rem);line-height:.95;color:#FFF6E4;letter-spacing:-.02em;}
+  .address-street{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.1;color:#FFF6E4;}
+  .address-city{font-size:1.125rem;color:#E3D3BA;margin-bottom:var(--s5);}
+  .address-card .btn-row{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1;}
+  .address-card .btn{flex:1 1 190px;}
+
+  /* ---------- hours ---------- */
+  .hours{background:var(--paper-2);}
+  .hours-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .hours-side .sec-head{margin-bottom:var(--s4);}
+  .hours-side .btn{margin-top:var(--s2);}
+  .hours-aside{
+    margin-top:var(--s5);padding:var(--s3) var(--s4);border-left:4px solid var(--mustard);
+    background:var(--mustard-pale);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+    font-size:.9688rem;color:#5C4520;max-width:46ch;
+  }
+  .hours-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(24px,2.8vw,36px);box-shadow:var(--shadow-sm);
+  }
+  .hours-card-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;margin-bottom:var(--s3);}
+  .hours-card-head h3{display:flex;align-items:center;gap:10px;}
+  .hours-card-head svg{color:var(--tomato);flex-shrink:0;}
+  .now-pill{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.8125rem;font-weight:700;padding:6px 14px;border-radius:100px;
+    background:#E8F1E6;color:var(--green);border:1px solid #C4DCC2;
+  }
+  .now-pill.is-closed{background:#F4E9DA;color:#7A5334;border-color:#E2CFB4;}
+  .now-pill .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table th,.hours-table td{
+    padding:14px 12px;text-align:left;font-size:1.0625rem;border-top:1px solid #EFE2CB;vertical-align:middle;
+  }
+  .hours-table thead th{
+    border-top:0;padding-top:0;padding-bottom:10px;
+    font-family:'Public Sans',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  }
+  .hours-table tbody th{font-weight:600;color:var(--crust-soft);width:42%;}
+  .hours-table td{font-weight:600;color:var(--crust);}
+  .hours-table tr.is-closed td{color:#8A7561;font-weight:500;}
+  .hours-table tr.is-today{background:var(--mustard-pale);}
+  .hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--crust-deep);font-weight:700;}
+  .hours-table tr.is-today th{border-radius:10px 0 0 10px;}
+  .hours-table tr.is-today td{border-radius:0 10px 10px 0;}
+  .hours-note{margin-top:var(--s4);font-size:.9375rem;color:var(--muted);max-width:none;}
+
+  /* ---------- visit ---------- */
+  .visit{background:var(--paper);border-top:1px solid var(--line);}
+  .visit-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .visit h2{margin-bottom:var(--s3);}
+  .visit .intro{color:var(--muted);margin-bottom:var(--s5);}
+  .detail-list{display:grid;gap:var(--s4);}
+  .detail{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .detail svg{margin-top:4px;color:var(--tomato);flex-shrink:0;}
+  .detail dt{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1px;}
+  .detail dd{font-size:1.0625rem;color:var(--crust);font-weight:500;line-height:1.4;}
+  .detail dd a{
+    color:var(--crust);font-weight:600;
+    text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;
+    display:inline-block;padding-block:12px;margin-block:-12px;overflow-wrap:anywhere;
+  }
+  .detail dd a:hover{color:var(--tomato);}
+  .detail dd .sub{display:block;font-size:.9375rem;color:var(--muted);font-weight:400;margin-top:2px;}
+  .visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .social-row{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4);}
+  .social-btn{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;
+    border:1.5px solid #C9B08A;border-radius:100px;font-weight:600;font-size:.9375rem;color:var(--crust);
+    transition:background-color .18s ease,border-color .18s ease;
+  }
+  .social-btn:hover{background:var(--sand);border-color:var(--crust);}
+
+  .know-card{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(24px,2.8vw,36px);box-shadow:var(--shadow-sm);
+  }
+  .know-card h3{display:flex;align-items:center;gap:10px;margin-bottom:var(--s4);padding-bottom:var(--s3);border-bottom:1px solid var(--line);}
+  .know-card h3 svg{color:var(--mustard-deep);flex-shrink:0;}
+  .know-list{display:grid;gap:var(--s3);}
+  .know-list li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;font-size:1.0625rem;color:var(--ink);}
+  .know-list svg{margin-top:4px;color:var(--green);flex-shrink:0;}
+  .know-list strong{font-weight:700;color:var(--crust);}
+  .know-foot{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;}
+  .know-foot span{font-size:.9375rem;color:var(--muted);}
+
+  /* ---------- call band ---------- */
+  .call-band{background:var(--tomato);color:#FFF6E4;padding-block:clamp(48px,6vw,80px);}
+  .call-band .shell{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;}
+  .call-band h2{color:#FFF6E4;margin-bottom:var(--s2);font-size:clamp(1.85rem,3.2vw,2.5rem);}
+  .call-band p{color:#FDE4D8;font-size:1.0625rem;max-width:46ch;}
+  .call-band .btn-row{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0;}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:var(--crust-deep);color:#D8C7AE;padding-block:var(--s7) var(--s5);}
+  .footer-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid #3B2A1D;}
+  .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:var(--s3);}
+  .footer-brand span{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.125rem;color:#FFF6E4;}
+  .footer-blurb{font-size:.9375rem;color:#B9A78E;max-width:38ch;}
+  .footer-col h3{
+    font-family:'Public Sans',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--mustard);margin-bottom:var(--s3);
+  }
+  .footer-col li{margin:0;}
+  .footer-col a{display:flex;align-items:center;min-height:44px;font-size:.9688rem;color:#D8C7AE;overflow-wrap:anywhere;}
+  .footer-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px;}
+  .footer-col p{font-size:.9688rem;color:#D8C7AE;padding-block:2px;}
+  .foot-note{
+    margin-top:var(--s5);padding:var(--s4);border:1px solid #3B2A1D;border-radius:var(--radius-sm);
+    background:rgba(255,246,228,.03);font-size:.875rem;line-height:1.6;color:#B9A78E;max-width:none;
+  }
+  .foot-note strong{color:#F1E3C8;font-weight:600;}
+  .foot-note a{color:#F1E3C8;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding-block:12px;margin-block:-12px;}
+  .foot-note a:hover{color:#fff;}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);padding-top:var(--s4);font-size:.85rem;color:#9E8C75;}
+  .footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:#D8C7AE;}
+  .footer-bottom a:hover{color:#fff;text-decoration:underline;}
+
+  /* ---------- mobile call bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:110;gap:10px;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(251,245,233,.98);border-top:1px solid var(--line);
+    backdrop-filter:blur(8px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 14px;font-size:.9688rem;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1040px){
+    .facts .shell{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--s5);}
+    .fact:nth-child(3){border-left:0;padding-left:0;}
+    .footer-top{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .footer-brand-col{grid-column:1 / -1;}
+  }
+  @media (max-width:940px){
+    .site-nav{display:none;}
+    .find-grid,.hours-grid,.visit-grid{grid-template-columns:1fr;}
+    .address-card{max-width:600px;}
+  }
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-side{max-width:600px;}
+    .food-grid{grid-template-columns:1fr;}
+    .food-photos{grid-template-columns:1.2fr 1fr;align-items:stretch;}
+    .food-figure img{height:100%;}
+    .food-figure.sandwich img,.food-figure.soup img{aspect-ratio:auto;min-height:220px;}
+  }
+  @media (max-width:720px){
+    :root{--header-h:68px;}
+    body{padding-bottom:96px;}
+    .mobile-bar{display:flex;}
+    .brand-mark{width:40px;height:40px;}
+    .brand-text{font-size:1.0313rem;}
+    .scratch-grid{grid-template-columns:1fr;}
+    .call-band .shell{flex-direction:column;align-items:flex-start;}
+    .call-band .btn-row{width:100%;}
+    .call-band .btn{flex:1;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+    .status-hours{text-align:left;}
+  }
+  @media (max-width:560px){
+    body{font-size:1.0625rem;}
+    .header-call .call-num{display:none;}
+    .header-call .call-short{display:inline;}
+    .brand-sub{font-size:.66rem;letter-spacing:.1em;}
+    .hero-actions .btn{width:100%;}
+    .hero-meta{gap:6px 12px;}
+    .hero-meta li + li::before{display:none;}
+    .facts .shell{grid-template-columns:1fr;gap:var(--s3);}
+    .fact + .fact{border-left:0;padding-left:0;border-top:1px solid rgba(245,233,213,.16);padding-top:var(--s3);}
+    .food-photos{grid-template-columns:1fr;}
+    .food-figure.sandwich img{aspect-ratio:4/3;min-height:0;}
+    .food-figure.soup img{aspect-ratio:16/10;min-height:0;}
+    .step{grid-template-columns:44px minmax(0,1fr);padding:var(--s3);}
+    .address-card .btn{flex:1 1 100%;}
+    .hours-table th,.hours-table td{padding:13px 8px;font-size:1rem;}
+    .visit-actions .btn{width:100%;}
+    .call-band .btn-row{flex-direction:column;}
+    .call-band .btn{width:100%;}
+    .footer-top{grid-template-columns:1fr;}
+    .footer-brand-col{grid-column:auto;}
+  }
+  @media (max-width:400px){
+    .brand-text{font-size:.9375rem;}
+    .header-call svg{display:none;}
+    .header-call{padding:0 16px;}
+    .hero-stamp{font-size:.78rem;padding:8px 12px;left:var(--s2);bottom:var(--s2);}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#top" aria-label="Half Baked Sandwich Joint, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="12" fill="#2A1B11"/>
+        <path d="M9 21c2-6 7-9 13-9s11 3 13 9c0 2-2 3-4 3H13c-2 0-4-1-4-3z" fill="#E8A51B"/>
+        <path d="M11 25.5h22" stroke="#FFF6E4" stroke-width="3" stroke-linecap="round"/>
+        <path d="M11 31.5c3 1 5-1 8 0s5-1 8 0 4-1 6 0" fill="none" stroke="#C9502F" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <span class="brand-text">Half Baked Sandwich Joint</span>
+        <span class="brand-sub">Honesdale, PA</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#scratch">From scratch</a></li>
+        <li><a href="#food">Sandwiches &amp; more</a></li>
+        <li><a href="#find">Find the door</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary header-call" href="tel:+15702282720" aria-label="Call Half Baked Sandwich Joint on (570) 228-2720">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span class="call-num">(570) 228-2720</span>
+        <span class="call-short">Call</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="shell hero-grid">
+      <div>
+        <p class="eyebrow">Sandwich shop on Main Street &middot; Honesdale, PA</p>
+        <h1>Half Baked Sandwich Joint</h1>
+        <p class="hero-tagline">Artisan sandwiches, hot and cold. Bread baked here every day.</p>
+        <p class="lede">Dine in, take out or sit outside. Bread is baked in house daily, fresh mozzarella is hand-stretched daily, and every sandwich comes with a side of chips.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15702282720">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (570) 228-2720
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#find">Find the door</a>
+        </div>
+        <ul class="hero-meta" aria-label="At a glance">
+          <li>1008 Main St</li>
+          <li>Tuesday to Saturday</li>
+          <li>11:00 am to 4:00 pm</li>
+        </ul>
+      </div>
+
+      <div class="hero-side">
+        <figure class="hero-photo">
+          <img src="assets/hero-sandwiches.jpg" width="1600" height="1067" alt="A row of fresh sandwiches lined up on a wooden counter. Demo photo from Pexels, not a photo of the shop." fetchpriority="high">
+          <figcaption class="hero-stamp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22V8"/><path d="M12 8c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 12c0-4-3-6-7-6 0 4 3 6 7 6z"/><path d="M12 17c0-3.5-2.5-5-6-5 0 3.5 2.5 5 6 5z"/></svg>
+            Bread baked here daily
+          </figcaption>
+        </figure>
+
+        <div class="status-card" id="statusCard">
+          <div class="status-main">
+            <p class="status-kicker">Right now</p>
+            <p class="status-title"><span class="status-dot" aria-hidden="true"></span><span id="statusText">Open Tuesday to Saturday</span></p>
+            <p class="status-detail" id="statusDetail">11:00 am to 4:00 pm. Closed Sunday and Monday.</p>
+          </div>
+          <p class="status-hours">Tue to Sat<br>11 am to 4 pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts on-dark" aria-label="What makes the shop">
+    <div class="shell">
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22V8"/><path d="M12 8c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 12c0-4-3-6-7-6 0 4 3 6 7 6z"/><path d="M12 17c0-3.5-2.5-5-6-5 0 3.5 2.5 5 6 5z"/></svg>
+        <span>Bread baked in house every day</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4"/><path d="M12 16v2"/></svg>
+        <span>Fresh mozzarella, hand-stretched daily</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h10"/><path d="M6 7h12v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7z"/><path d="M9 11h6"/><path d="M9 15h6"/></svg>
+        <span>House-made pickles</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 14c1.5-5 5-8 9-8s7.5 3 9 8c0 2-1.5 3-3.5 3h-11C4.5 17 3 16 3 14z"/><path d="M6.5 20h11"/></svg>
+        <span>Chips with every sandwich</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section scratch" id="scratch">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">From scratch</p>
+        <h2>Bread from the oven. Mozzarella from the curd.</h2>
+        <p>Two things are made here every day, before the sandwiches are built: the bread and the fresh mozzarella.</p>
+      </div>
+
+      <div class="scratch-grid">
+        <article class="make-card bread">
+          <figure>
+            <img src="assets/bread.jpg" width="1200" height="1800" alt="Crusty artisan loaves lined up on a wooden bakery counter. Demo photo from Pexels, not a photo of the shop." loading="lazy">
+          </figure>
+          <div class="make-body">
+            <span class="make-tag">Baked in house, every day</span>
+            <h3>Five breads, baked here each day</h3>
+            <p>They bake their own bread in house every day. Pick your sandwich bread from the case:</p>
+            <ul class="bread-list" aria-label="Breads baked in house daily">
+              <li>Baguettes</li>
+              <li>Seeded rye</li>
+              <li>White</li>
+              <li>Whole wheat</li>
+              <li>Multigrain</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="make-card mozzarella">
+          <figure>
+            <img src="assets/mozzarella.jpg" width="1200" height="801" alt="Hands stretching a ball of fresh mozzarella over a metal bowl in a kitchen. Demo photo from Pexels, not a photo of the shop." loading="lazy">
+          </figure>
+          <div class="make-body">
+            <span class="make-tag">Hand-stretched daily</span>
+            <h3>Fresh mozzarella, stretched by hand</h3>
+            <p>Fresh mozzarella is hand-stretched here every day, before the lunch rush starts.</p>
+            <p>House-made pickles come from this kitchen too.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section food" id="food">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">Sandwiches, soups and salads</p>
+        <h2>Hot or cold, built on bread made here.</h2>
+        <p>Artisan sandwiches, hot and cold. Add soup or a salad, and save room for a pickle.</p>
+      </div>
+
+      <div class="food-grid">
+        <div class="food-photos">
+          <figure class="food-figure sandwich">
+            <img src="assets/sandwich-display.jpg" width="1000" height="1500" alt="Close-up of a cut sandwich on crusty bread with fresh mozzarella and herbs. Demo photo from Pexels, not a photo of the shop." loading="lazy">
+          </figure>
+          <figure class="food-figure soup">
+            <img src="assets/soup.jpg" width="1000" height="1471" alt="A bowl of hot soup with fresh herbs and a spoon. Demo photo from Pexels, not a photo of the shop." loading="lazy">
+          </figure>
+        </div>
+
+        <div>
+          <ul class="food-list">
+            <li class="food-item">
+              <span class="food-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Artisan sandwiches, hot and cold</h3>
+                <p>Hot or cold, on baguettes, seeded rye, white, whole wheat or multigrain bread baked in house. Every sandwich comes with a side of chips.</p>
+              </div>
+            </li>
+            <li class="food-item">
+              <span class="food-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Soups and salads</h3>
+                <p>Soup and salad are on the menu alongside the sandwiches, for a lighter lunch or a bowl on the side.</p>
+              </div>
+            </li>
+            <li class="food-item">
+              <span class="food-num" aria-hidden="true">03</span>
+              <div>
+                <h3>House-made pickles</h3>
+                <p>Pickles are made in house. Fresh mozzarella, hand-stretched here daily, is another house favorite.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="pizza-note">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 16c1.2-5 4.5-9 9-9s7.8 4 9 9H3z"/><path d="M8 9c1-2.5 2.5-4 4-4s3 1.5 4 4"/><circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="12.5" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></svg>
+            <div>
+              <h3>Pizza days happen now and then</h3>
+              <p>They are not on a set schedule. Follow the shop on Facebook for pizza days and daily specials.</p>
+              <a class="inline-link" href="https://www.facebook.com/HalfBakedSandwichJoint" target="_blank" rel="noopener">
+                Follow Half Baked on Facebook
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="food-cta">
+            <a class="btn btn-primary" href="tel:+15702282720">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call to order: (570) 228-2720
+            </a>
+            <a class="btn btn-ghost" href="https://maps.google.com/?q=1008+Main+St,+Honesdale,+PA+18431" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section find" id="find">
+    <div class="shell">
+      <div class="find-grid">
+        <div>
+          <p class="eyebrow">Find the door</p>
+          <h2>The second door on the left.</h2>
+          <p style="color:var(--muted);margin-top:var(--s3);">The address is 1008 Main St, but the door is easy to walk past. Here is how to spot it from the street.</p>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num" aria-hidden="true">1</span>
+              <p>Find Main Street and head <strong>down the Alley Whey side of the street</strong>.</p>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">2</span>
+              <p>Look for <strong>the Cooperage</strong>. The shop is right next to it.</p>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">3</span>
+              <p>Take <strong>the second door on the left</strong>. That is Half Baked Sandwich Joint.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="address-card on-dark">
+          <p class="address-kicker">The address</p>
+          <p class="address-line"><span class="address-num">1008</span><span class="address-street">Main St</span></p>
+          <p class="address-city">Honesdale, PA 18431</p>
+          <div class="btn-row">
+            <a class="btn btn-cream" href="https://maps.google.com/?q=1008+Main+St,+Honesdale,+PA+18431" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Open in Maps
+            </a>
+            <a class="btn btn-outline-light" href="tel:+15702282720">Call the shop</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hours" id="hours">
+    <div class="shell">
+      <div class="hours-grid">
+        <div class="hours-side">
+          <div class="sec-head">
+            <p class="eyebrow">Hours</p>
+            <h2>Lunch, Tuesday to Saturday.</h2>
+            <p>Open five days a week. Closed Sunday and Monday.</p>
+          </div>
+          <a class="btn btn-primary" href="tel:+15702282720">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (570) 228-2720
+          </a>
+          <p class="hours-aside">Hours come from their Google Business Profile. For daily specials and pizza days, check their Facebook page.</p>
+        </div>
+
+        <div class="hours-card">
+          <div class="hours-card-head">
+            <h3>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Opening hours
+            </h3>
+            <span class="now-pill is-closed" id="nowPill"><span class="dot" aria-hidden="true"></span><span id="nowPillText">Closed now</span></span>
+          </div>
+          <table class="hours-table" id="hoursTable">
+            <caption class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">Opening hours by day</caption>
+            <thead>
+              <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+            </thead>
+            <tbody>
+              <tr data-day="1" class="is-closed"><th scope="row">Monday</th><td>Closed</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>11:00 am to 4:00 pm</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>11:00 am to 4:00 pm</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>11:00 am to 4:00 pm</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>11:00 am to 4:00 pm</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>11:00 am to 4:00 pm</td></tr>
+              <tr data-day="0" class="is-closed"><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">Call ahead to check the kitchen is open before you drive over.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="shell">
+      <div class="visit-grid">
+        <div>
+          <p class="eyebrow">Visit</p>
+          <h2>Come by on Main Street.</h2>
+          <p class="intro">Half Baked Sandwich Joint is at 1008 Main St in Honesdale, the second door on the left, next to the Cooperage, down the Alley Whey side of the street.</p>
+
+          <dl class="detail-list">
+            <div class="detail">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <dt>Address</dt>
+                <dd><a href="https://maps.google.com/?q=1008+Main+St,+Honesdale,+PA+18431" target="_blank" rel="noopener">1008 Main St, Honesdale, PA 18431</a></dd>
+              </div>
+            </div>
+            <div class="detail">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+15702282720">(570) 228-2720</a></dd>
+              </div>
+            </div>
+            <div class="detail">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:halfbakedsandwichjoint@gmail.com">halfbakedsandwichjoint@gmail.com</a></dd>
+              </div>
+            </div>
+          </dl>
+
+          <div class="visit-actions">
+            <a class="btn btn-primary btn-lg" href="tel:+15702282720">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call (570) 228-2720
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://maps.google.com/?q=1008+Main+St,+Honesdale,+PA+18431" target="_blank" rel="noopener">Open in Maps</a>
+          </div>
+
+          <div class="social-row">
+            <a class="social-btn" href="https://www.facebook.com/HalfBakedSandwichJoint" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.6V4.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.3H7.6V14h2.7v8h3.2z"/></svg>
+              Facebook
+            </a>
+            <a class="social-btn" href="https://www.instagram.com/halfbakedsandwichjoint" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="know-card">
+          <h3>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22V8"/><path d="M12 8c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 12c0-4-3-6-7-6 0 4 3 6 7 6z"/><path d="M12 17c0-3.5-2.5-5-6-5 0 3.5 2.5 5 6 5z"/></svg>
+            Good to know
+          </h3>
+          <ul class="know-list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+              <span><strong>Dine in, take out or sit outside.</strong> There is outdoor seating at the shop.</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+              <span><strong>Wheelchair accessible.</strong> Wheelchair accessible parking and seating are available.</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+              <span><strong>Chips come with every sandwich.</strong> Soups, salads and house-made pickles are on the menu too.</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+              <span><strong>Pizza days happen now and then.</strong> Follow <a class="inline-link" href="https://www.facebook.com/HalfBakedSandwichJoint" target="_blank" rel="noopener">Facebook</a> for daily specials.</span>
+            </li>
+          </ul>
+          <div class="know-foot">
+            <span>Tuesday to Saturday, 11:00 am to 4:00 pm</span>
+            <a class="inline-link" href="#find">How to find the door</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="call-band on-dark" id="call" aria-label="Call Half Baked Sandwich Joint">
+    <div class="shell">
+      <div>
+        <h2>Hungry for lunch?</h2>
+        <p>Call the shop, or come by 1008 Main St. Open Tuesday to Saturday, 11:00 am to 4:00 pm.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-cream btn-lg" href="tel:+15702282720">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (570) 228-2720
+        </a>
+        <a class="btn btn-outline-light btn-lg" href="https://maps.google.com/?q=1008+Main+St,+Honesdale,+PA+18431" target="_blank" rel="noopener">Open in Maps</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <svg viewBox="0 0 44 44" width="38" height="38" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="12" fill="#E8A51B"/>
+            <path d="M9 21c2-6 7-9 13-9s11 3 13 9c0 2-2 3-4 3H13c-2 0-4-1-4-3z" fill="#2A1B11"/>
+            <path d="M11 25.5h22" stroke="#FFF6E4" stroke-width="3" stroke-linecap="round"/>
+            <path d="M11 31.5c3 1 5-1 8 0s5-1 8 0 4-1 6 0" fill="none" stroke="#B9371E" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <span>Half Baked Sandwich Joint</span>
+        </div>
+        <p class="footer-blurb">Artisan sandwiches, hot and cold, at 1008 Main St in Honesdale, Pennsylvania. Bread baked in house daily and fresh mozzarella hand-stretched daily.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15702282720">(570) 228-2720</a></li>
+          <li><a href="mailto:halfbakedsandwichjoint@gmail.com">halfbakedsandwichjoint@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/HalfBakedSandwichJoint" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/halfbakedsandwichjoint" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://maps.google.com/?q=1008+Main+St,+Honesdale,+PA+18431" target="_blank" rel="noopener">Directions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Find us</h3>
+        <ul>
+          <li><p>1008 Main St</p></li>
+          <li><p>Honesdale, PA 18431</p></li>
+          <li><p>Second door on the left, next to the Cooperage</p></li>
+          <li><p>Tue to Sat, 11:00 am to 4:00 pm</p></li>
+          <li><p>Closed Sunday and Monday</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="foot-note">
+      <strong>This is a demo site built by Modularity Networks to show Half Baked Sandwich Joint what a home online could look like. Not the business&rsquo;s official site.</strong>
+      The phone number, address, email, hours and details shown here come from the business&rsquo;s public listings and its Google Business Profile. Demo photos are stock images from Pexels and are not photos of this business. <a href="https://modularitynet.com/" target="_blank" rel="noopener">modularitynet.com</a>
+    </p>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Half Baked Sandwich Joint. All rights reserved.</span>
+      <span>Demo site by <a href="https://modularitynet.com/" target="_blank" rel="noopener">Modularity Networks</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="group" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15702282720">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call
+  </a>
+  <a class="btn btn-ghost" href="https://maps.google.com/?q=1008+Main+St,+Honesdale,+PA+18431" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Directions
+  </a>
+</div>
+
+<script>
+  (function(){
+    var SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+    var LONG = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var OPEN_DAYS = [2,3,4,5,6];
+    var OPEN_MIN = 11 * 60;
+    var CLOSE_MIN = 16 * 60;
+
+    var statusCard = document.getElementById('statusCard');
+    var statusText = document.getElementById('statusText');
+    var statusDetail = document.getElementById('statusDetail');
+    var nowPill = document.getElementById('nowPill');
+    var nowPillText = document.getElementById('nowPillText');
+    var hoursTable = document.getElementById('hoursTable');
+    if(!statusCard || !hoursTable) return;
+
+    var now;
+    try{
+      var parts = new Intl.DateTimeFormat('en-US',{
+        timeZone:'America/New_York', weekday:'short', hour:'numeric', minute:'numeric', hourCycle:'h23'
+      }).formatToParts(new Date());
+      var map = {};
+      parts.forEach(function(p){ map[p.type] = p.value; });
+      var day = SHORT.indexOf(map.weekday);
+      if(day === -1) return;
+      now = { day:day, minutes: parseInt(map.hour,10) * 60 + parseInt(map.minute,10) };
+    }catch(e){ return; }
+
+    var openToday = OPEN_DAYS.indexOf(now.day) !== -1;
+    var isOpen = openToday && now.minutes >= OPEN_MIN && now.minutes < CLOSE_MIN;
+
+    function nextOpen(){
+      for(var i = 0; i <= 7; i++){
+        var d = (now.day + i) % 7;
+        if(OPEN_DAYS.indexOf(d) === -1) continue;
+        if(i === 0 && now.minutes >= OPEN_MIN) continue;
+        return { label: i === 0 ? 'today' : LONG[d] };
+      }
+      return null;
+    }
+
+    if(isOpen){
+      statusCard.classList.remove('is-closed');
+      statusText.textContent = 'Open now';
+      statusDetail.textContent = 'Today. Closes at 4:00 pm.';
+      if(nowPill){ nowPill.classList.remove('is-closed'); nowPillText.textContent = 'Open now'; }
+    }else{
+      statusCard.classList.add('is-closed');
+      statusText.textContent = 'Closed now';
+      var next = nextOpen();
+      statusDetail.textContent = next ? 'Opens ' + next.label + ' at 11:00 am.' : 'Tuesday to Saturday, 11:00 am to 4:00 pm.';
+      if(nowPill){ nowPill.classList.add('is-closed'); nowPillText.textContent = 'Closed now'; }
+    }
+
+    var rows = hoursTable.querySelectorAll('tbody tr[data-day]');
+    for(var i = 0; i < rows.length; i++){
+      if(parseInt(rows[i].getAttribute('data-day'),10) === now.day){
+        rows[i].classList.add('is-today');
+        rows[i].setAttribute('aria-current','date');
+      }
+    }
+  })();
+</script>
+</body>
+</html>
