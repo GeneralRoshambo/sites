@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Theresa's Hair Revue. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Salon floor with stylist and client (hero): photo 3992877. Color application at the bowl: photo 3993446.
+     Stylist with cape: photo 3992876. Shampoo at the basin: photo 3993449. Men's haircut: photo 3998429. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theresa's Hair Revue | Hair Salon in Hawley, PA</title>
+<meta name="description" content="Theresa's Hair Revue is a hair salon at 509 Keystone St in Hawley, PA. Cuts, color, styling and blow-dry for men and women. Open Tuesday to Saturday. Call (570) 226-3715 to book.">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='12' fill='%23111827'/%3E%3Cg stroke='%230BB4EF' stroke-width='2.4' fill='none' stroke-linecap='round'%3E%3Ccircle cx='15' cy='30' r='4'/%3E%3Ccircle cx='29' cy='30' r='4'/%3E%3Cpath d='M18 27L30 10M26 27L14 10'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/hero-salon.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Modularity demo palette: cyan accent, dark ink, light neutral surfaces */
+    --cyan:#0BB4EF;
+    --cyan-hover:#099FD3;
+    --cyan-text:#08708F;
+    --cyan-pale:#E7F7FE;
+    --cyan-line:#B5E6FA;
+    --ink:#111827;
+    --ink-2:#1F2937;
+    --muted:#475569;
+    --paper:#FFFFFF;
+    --paper-2:#F4F7FA;
+    --line:#E2E8F0;
+    --line-strong:#CBD5E1;
+    --green:#157F3C;
+    --green-pale:#E7F5EC;
+    --closed:#8A5300;
+    --closed-pale:#FDF3DC;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --radius:18px;
+    --radius-sm:12px;
+    --shadow-sm:0 1px 2px rgba(17,24,39,.06), 0 3px 10px -6px rgba(17,24,39,.16);
+    --shadow-md:0 2px 4px rgba(17,24,39,.05), 0 22px 44px -24px rgba(17,24,39,.3);
+    --maxw:1180px;
+    --header-h:78px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Poppins',system-ui,-apple-system,sans-serif;
+    font-size:1.125rem;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  ul,ol{list-style:none;}
+
+  h1,h2,h3{
+    font-family:'Poppins',system-ui,-apple-system,sans-serif;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1.12;
+    letter-spacing:-.02em;
+  }
+  h1{font-size:clamp(2.75rem,5.2vw,3.75rem);font-weight:800;line-height:1.05;letter-spacing:-.03em;}
+  h2{font-size:clamp(1.875rem,3.3vw,2.5rem);}
+  h3{font-size:1.25rem;line-height:1.25;letter-spacing:-.01em;}
+  p{max-width:64ch;}
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+
+  /* focus ring: never removed */
+  a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px;}
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-footer a:focus-visible{outline-color:var(--cyan);}
+  .call-band a:focus-visible{outline-color:var(--ink);}
+
+  .shell{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:clamp(20px,4vw,40px);}
+  .section{padding-block:clamp(48px,6.5vw,96px);}
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--ink);color:#fff;
+    padding:12px 20px;border-radius:0 0 10px 0;font-weight:600;
+  }
+  .skip:focus{left:0;}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:0 24px;
+    border:1.5px solid transparent;border-radius:var(--radius-sm);
+    font-family:'Poppins',sans-serif;font-weight:600;font-size:1rem;line-height:1.2;
+    letter-spacing:.005em;cursor:pointer;text-align:center;white-space:nowrap;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex-shrink:0;}
+  .btn-primary{background:var(--cyan);color:var(--ink);box-shadow:var(--shadow-sm);}
+  .btn-primary:hover{background:var(--cyan-hover);}
+  .btn-ghost{background:var(--paper);color:var(--ink);border-color:var(--line-strong);}
+  .btn-ghost:hover{background:var(--cyan-pale);border-color:var(--cyan-hover);}
+  .btn-dark{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm);}
+  .btn-dark:hover{background:var(--ink-2);}
+  .btn-outline-light{background:transparent;color:#F1F5F9;border-color:rgba(241,245,249,.5);}
+  .btn-outline-light:hover{background:rgba(241,245,249,.12);border-color:#F1F5F9;}
+  .btn-lg{min-height:58px;padding:0 30px;font-size:1.0625rem;}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.97);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:var(--header-h);}
+  .brand{display:flex;align-items:center;gap:12px;min-height:48px;}
+  .brand-mark{width:44px;height:44px;flex-shrink:0;}
+  .brand-text{display:block;font-weight:700;font-size:1.0625rem;line-height:1.1;color:var(--ink);letter-spacing:-.015em;white-space:nowrap;}
+  .brand-sub{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan-text);margin-top:2px;font-weight:700;}
+
+  .site-nav ul{display:flex;align-items:center;gap:var(--s4);}
+  .site-nav a{
+    display:inline-flex;align-items:center;min-height:48px;
+    font-size:.9375rem;font-weight:600;color:var(--muted);
+    border-bottom:2px solid transparent;transition:color .18s ease,border-color .18s ease;
+  }
+  .site-nav a:hover{color:var(--ink);border-bottom-color:var(--cyan);}
+  .header-actions{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+  .header-call{min-height:48px;padding:0 20px;font-size:.9688rem;}
+  .header-call .call-short{display:none;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding-block:clamp(32px,4.5vw,64px) clamp(40px,5vw,72px);
+    background:
+      radial-gradient(56rem 28rem at 88% -12%, rgba(11,180,239,.16), transparent 62%),
+      var(--paper);
+    position:relative;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,4.5vw,64px);align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.78rem;font-weight:700;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--cyan-text);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--cyan);flex-shrink:0;}
+  .hero h1{margin-bottom:var(--s3);}
+  .hero-tagline{
+    font-weight:600;font-size:clamp(1.1875rem,1.9vw,1.4375rem);line-height:1.3;
+    letter-spacing:-.01em;color:var(--ink-2);margin-bottom:var(--s3);max-width:30ch;
+  }
+  .hero .lede{color:var(--muted);font-size:1.0625rem;max-width:46ch;margin-bottom:var(--s5);}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:var(--s4);}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font-size:.9375rem;font-weight:500;color:var(--muted);}
+  .hero-meta li{display:flex;align-items:center;gap:8px;}
+  .hero-meta svg{color:var(--cyan-text);flex-shrink:0;}
+  .hero-meta .star{color:#F5A623;}
+
+  .hero-side{display:grid;gap:var(--s3);}
+  .hero-photo{
+    position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-md);background:var(--paper-2);
+  }
+  .hero-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 32%;}
+  .hero-stamp{
+    position:absolute;left:var(--s3);bottom:var(--s3);
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(17,24,39,.9);color:#F1F5F9;
+    font-weight:600;font-size:.8125rem;letter-spacing:.01em;
+    padding:10px 14px;border-radius:100px;backdrop-filter:blur(4px);
+  }
+  .hero-stamp svg{color:var(--cyan);flex-shrink:0;}
+
+  .status-card{
+    background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--green);
+    border-radius:var(--radius-sm);padding:var(--s3) var(--s4);box-shadow:var(--shadow-sm);
+  }
+  .status-card.is-closed{border-left-color:#B07A1E;}
+  .status-kicker{
+    font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  }
+  .status-title{
+    display:flex;align-items:center;gap:8px;margin-top:2px;
+    font-weight:700;font-size:1.125rem;color:var(--green);line-height:1.25;
+  }
+  .status-card.is-closed .status-title{color:var(--closed);}
+  .status-dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex-shrink:0;}
+  .status-card.is-closed .status-dot{background:#B07A1E;}
+  .status-detail{font-size:.9375rem;color:var(--muted);max-width:none;margin-top:2px;}
+
+  /* ---------- facts ribbon ---------- */
+  .facts{background:var(--ink);color:#E5EDF5;padding-block:var(--s5);border-top:4px solid var(--cyan);}
+  .facts .shell{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4);}
+  .fact{display:flex;align-items:center;gap:12px;min-width:0;}
+  .fact svg{color:var(--cyan);flex-shrink:0;}
+  .fact span{font-weight:600;font-size:1rem;line-height:1.3;color:#F1F5F9;}
+  .fact + .fact{border-left:1px solid rgba(229,237,245,.16);padding-left:var(--s4);}
+
+  /* ---------- section heads ---------- */
+  .sec-head{max-width:44rem;margin-bottom:clamp(28px,3.5vw,48px);}
+  .sec-head h2{margin-bottom:var(--s3);}
+  .sec-head p{color:var(--muted);font-size:1.0625rem;}
+  .sec-head .eyebrow{margin-bottom:var(--s2);}
+
+  /* ---------- what we do ---------- */
+  .services{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .services-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(32px,4.5vw,64px);align-items:start;}
+  .services-photos{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);}
+  .svc-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);background:#fff;}
+  .svc-photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;}
+  .svc-photo.color img{object-position:center 40%;}
+  .svc-photo.cut img{object-position:center 30%;}
+  .svc-list{display:grid;gap:var(--s1);}
+  .svc-item{
+    display:grid;grid-template-columns:52px minmax(0,1fr);gap:var(--s3);
+    padding-block:var(--s4);border-bottom:1px solid var(--line);
+  }
+  .svc-item:first-child{padding-top:0;}
+  .svc-icon{
+    width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+    background:var(--cyan-pale);color:var(--cyan-text);border:1px solid var(--cyan-line);
+  }
+  .svc-item h3{margin-bottom:4px;}
+  .svc-item p{color:var(--muted);font-size:1.0625rem;}
+  .svc-cta{margin-top:var(--s5);display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+  .svc-cta p{font-weight:600;color:var(--ink);font-size:1.0625rem;max-width:24ch;}
+
+  /* ---------- hours ---------- */
+  .hours{background:var(--paper);}
+  .hours-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .hours-side .sec-head{margin-bottom:var(--s4);}
+  .hours-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);margin-bottom:var(--s4);}
+  .hours-photo img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 35%;}
+  .hours-side .btn{width:100%;}
+  @media (min-width:561px){.hours-side .btn{width:auto;}}
+  .hours-card{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(24px,2.8vw,36px);box-shadow:var(--shadow-sm);
+  }
+  .hours-card-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;margin-bottom:var(--s3);}
+  .hours-card-head h3{display:flex;align-items:center;gap:10px;}
+  .hours-card-head svg{color:var(--cyan-text);flex-shrink:0;}
+  .hours-tz{
+    font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);background:var(--paper);border:1px solid var(--line);
+    padding:6px 12px;border-radius:100px;
+  }
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table th,.hours-table td{
+    padding:14px 12px;text-align:left;font-size:1.0625rem;border-top:1px solid var(--line);vertical-align:middle;
+  }
+  .hours-table thead th{
+    border-top:0;padding-top:0;padding-bottom:10px;
+    font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  }
+  .hours-table tbody th{font-weight:600;color:var(--ink-2);width:44%;}
+  .hours-table td{font-weight:600;color:var(--ink);}
+  .hours-table tr.is-closed td{color:#7A6650;font-weight:500;}
+  .hours-table tr.is-today{background:var(--cyan-pale);}
+  .hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--ink);font-weight:700;}
+  .hours-table tr.is-today th{border-radius:10px 0 0 10px;}
+  .hours-table tr.is-today td{border-radius:0 10px 10px 0;}
+  .today-tag{
+    display:none;margin-left:8px;vertical-align:middle;
+    background:var(--cyan);color:var(--ink);font-size:.6875rem;font-weight:700;
+    letter-spacing:.04em;padding:2px 8px;border-radius:100px;
+  }
+  .is-today .today-tag{display:inline-block;}
+  .hours-note{margin-top:var(--s4);font-size:.9375rem;color:var(--muted);max-width:none;}
+
+  /* ---------- visit ---------- */
+  .visit{background:var(--paper-2);border-top:1px solid var(--line);}
+  .visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .visit .sec-head{margin-bottom:var(--s5);}
+  .detail-list{display:grid;gap:var(--s4);}
+  .detail{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .detail svg{margin-top:5px;color:var(--cyan-text);flex-shrink:0;}
+  .detail dt{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1px;}
+  .detail dd{font-size:1.0625rem;color:var(--ink);font-weight:500;line-height:1.45;}
+  .detail dd a{
+    color:var(--ink);font-weight:600;
+    text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--cyan);
+    display:inline-block;padding-block:10px;margin-block:-10px;overflow-wrap:anywhere;
+  }
+  .detail dd a:hover{color:var(--cyan-text);}
+  .visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .social-row{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4);}
+  .social-btn{
+    display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;
+    background:var(--paper);border:1.5px solid var(--line-strong);border-radius:100px;
+    font-weight:600;font-size:.9375rem;color:var(--ink);
+    transition:background-color .18s ease,border-color .18s ease;
+  }
+  .social-btn:hover{background:var(--cyan-pale);border-color:var(--cyan-hover);}
+  .social-btn svg{color:var(--cyan-text);flex-shrink:0;}
+
+  .visit-side{display:grid;gap:var(--s3);}
+  .address-card{
+    background:var(--ink);color:#E5EDF5;border-radius:var(--radius);
+    padding:clamp(28px,3.2vw,40px);box-shadow:var(--shadow-md);position:relative;overflow:hidden;
+  }
+  .address-card::after{
+    content:"";position:absolute;right:-46px;top:-46px;width:184px;height:184px;border-radius:50%;
+    border:26px solid rgba(11,180,239,.16);pointer-events:none;
+  }
+  .address-kicker{
+    font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:var(--s3);
+  }
+  .address-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:var(--s1);}
+  .address-num{font-weight:800;font-size:clamp(3.25rem,6.4vw,4.5rem);line-height:.95;color:#fff;letter-spacing:-.03em;}
+  .address-street{font-weight:700;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.1;color:#fff;letter-spacing:-.02em;}
+  .address-city{font-size:1.0625rem;color:#CBD5E1;margin-bottom:var(--s5);position:relative;z-index:1;}
+  .address-card .btn-row{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1;}
+  .address-card .btn{flex:1 1 180px;}
+  .visit-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);background:#fff;}
+  .visit-photo img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 32%;}
+
+  /* ---------- call band ---------- */
+  .call-band{background:var(--cyan);color:var(--ink);padding-block:clamp(48px,6vw,80px);}
+  .call-band .shell{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;}
+  .call-band h2{color:var(--ink);margin-bottom:var(--s2);font-size:clamp(1.75rem,3.2vw,2.375rem);}
+  .call-band p{color:#0B2530;font-size:1.0625rem;font-weight:500;max-width:44ch;}
+  .call-band .btn-row{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0;}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:#0B1220;color:#CBD5E1;padding-block:var(--s7) var(--s5);}
+  .footer-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid #1F2937;}
+  .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:var(--s3);}
+  .footer-brand span{font-weight:700;font-size:1.125rem;color:#fff;letter-spacing:-.015em;}
+  .footer-blurb{font-size:.9375rem;color:#94A3B8;max-width:38ch;}
+  .footer-col h3{
+    font-family:'Poppins',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--cyan);margin-bottom:var(--s3);
+  }
+  .footer-col a{display:flex;align-items:center;min-height:44px;font-size:.9688rem;color:#CBD5E1;overflow-wrap:anywhere;}
+  .footer-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px;}
+  .footer-col p{font-size:.9688rem;color:#CBD5E1;padding-block:2px;}
+  .foot-note{
+    margin-top:var(--s5);padding:var(--s4);border:1px solid #1F2937;border-radius:var(--radius-sm);
+    background:rgba(255,255,255,.03);font-size:.875rem;line-height:1.6;color:#94A3B8;max-width:none;
+  }
+  .foot-note strong{color:#E2E8F0;font-weight:600;}
+  .foot-note a{color:#E2E8F0;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding-block:10px;margin-block:-10px;}
+  .foot-note a:hover{color:#fff;}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);padding-top:var(--s4);font-size:.85rem;color:#7C8BA1;}
+  .footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:#CBD5E1;}
+  .footer-bottom a:hover{color:#fff;text-decoration:underline;}
+
+  /* ---------- mobile call bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:110;gap:10px;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.98);border-top:1px solid var(--line);
+    backdrop-filter:blur(8px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 14px;font-size:.9375rem;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1040px){
+    .facts .shell{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--s5);}
+    .fact:nth-child(3){border-left:0;padding-left:0;}
+    .footer-top{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .footer-brand-col{grid-column:1 / -1;}
+  }
+  @media (max-width:940px){
+    .site-nav{display:none;}
+    .services-grid,.hours-grid,.visit-grid{grid-template-columns:1fr;}
+    .services-photos{max-width:560px;}
+    .hours-photo{max-width:620px;}
+    .visit-side{max-width:620px;}
+    .address-card{max-width:620px;}
+  }
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-side{max-width:560px;}
+  }
+  @media (max-width:720px){
+    :root{--header-h:68px;}
+    body{padding-bottom:96px;}
+    .mobile-bar{display:flex;}
+    .brand-mark{width:40px;height:40px;}
+    .scratch-scroll{overflow-x:auto;}
+    .call-band .shell{flex-direction:column;align-items:flex-start;}
+    .call-band .btn-row{width:100%;}
+    .call-band .btn{flex:1;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:620px){
+    .header-call .call-num{display:none;}
+    .header-call .call-short{display:inline;}
+    .header-call{padding:0 18px;}
+  }
+  @media (max-width:560px){
+    body{font-size:1.0625rem;}
+    .hero-actions .btn{width:100%;font-size:.9688rem;padding:0 18px;}
+    .hero-meta{gap:6px 14px;}
+    .facts .shell{grid-template-columns:1fr;gap:var(--s3);}
+    .fact + .fact{border-left:0;padding-left:0;border-top:1px solid rgba(229,237,245,.16);padding-top:var(--s3);}
+    .svc-item{grid-template-columns:48px minmax(0,1fr);gap:14px;}
+    .svc-icon{width:48px;height:48px;}
+    .svc-cta{flex-direction:column;align-items:stretch;}
+    .svc-cta p{max-width:none;}
+    .svc-cta .btn{width:100%;font-size:.9688rem;padding:0 16px;}
+    .address-card .btn{flex:1 1 100%;}
+    .hours-table th,.hours-table td{padding:13px 8px;font-size:1rem;}
+    .hours-table tbody th{width:38%;}
+    .visit-actions .btn{width:100%;}
+    .visit-actions .btn{font-size:.9688rem;padding:0 16px;}
+    .call-band .btn-row{flex-direction:column;}
+    .call-band .btn{width:100%;font-size:.9688rem;padding:0 16px;}
+    .footer-top{grid-template-columns:1fr;}
+    .footer-brand-col{grid-column:auto;}
+  }
+  @media (max-width:400px){
+    .brand-text{font-size:.9375rem;}
+    .hero-stamp{font-size:.75rem;padding:8px 12px;left:var(--s2);bottom:var(--s2);}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#top" aria-label="Theresa's Hair Revue, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="12" fill="#111827"/>
+        <g stroke="#0BB4EF" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="15" cy="30" r="4"/>
+          <circle cx="29" cy="30" r="4"/>
+          <path d="M18 27L30 10M26 27L14 10"/>
+        </g>
+      </svg>
+      <span>
+        <span class="brand-text">Theresa's Hair Revue</span>
+        <span class="brand-sub">Hawley, PA</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#services">What we do</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary header-call" href="tel:+15702263715" aria-label="Call Theresa's Hair Revue on (570) 226-3715">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span class="call-num">(570) 226-3715</span>
+        <span class="call-short">Call</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="shell hero-grid">
+      <div>
+        <p class="eyebrow">Hair salon on Keystone Street &middot; Hawley, PA</p>
+        <h1 id="hero-title">Theresa's Hair Revue</h1>
+        <p class="hero-tagline">Cuts, color, styling and blow-dry for men and women.</p>
+        <p class="lede">A hair salon at 509 Keystone St in Hawley. Call the salon to book a cut, color, styling or blow-dry.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15702263715" aria-label="Call to book Theresa's Hair Revue on (570) 226-3715">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call to book (570) 226-3715
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#services">See what we do</a>
+        </div>
+        <ul class="hero-meta" aria-label="At a glance">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            509 Keystone St, Hawley
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Open Tuesday to Saturday
+          </li>
+          <li>
+            <svg class="star" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+            4.6 stars on Google (44 reviews)
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-side">
+        <figure class="hero-photo">
+          <img src="assets/hero-salon.jpg" width="1100" height="1650" alt="A stylist stands beside a client seated in a salon chair. Demo photo from Pexels, not a photo of the salon." fetchpriority="high">
+          <figcaption class="hero-stamp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg>
+            Cuts, color, styling and blow-dry
+          </figcaption>
+        </figure>
+
+        <div class="status-card" id="statusCard">
+          <p class="status-kicker">Right now</p>
+          <p class="status-title"><span class="status-dot" aria-hidden="true"></span><span id="statusText">Open Tuesday to Saturday</span></p>
+          <p class="status-detail" id="statusDetail">Closed Sunday and Monday.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts on-dark" aria-label="The salon at a glance">
+    <div class="shell">
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1"/><path d="M17 4a4 4 0 0 1 0 8"/><path d="M22 21v-1a6 6 0 0 0-4-5.6"/></svg>
+        <span>Men and women welcome</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg>
+        <span>Cuts, color, styling and blow-dry</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        <span>4.6 stars on Google from 44 reviews</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Closed Sunday and Monday</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">What we do</p>
+        <h2 id="services-title">Cuts, color, styling and blow-dry.</h2>
+        <p>The salon serves men and women. Call the salon to ask about a service or to book a time.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="services-photos">
+          <figure class="svc-photo color">
+            <img src="assets/color.jpg" width="900" height="1350" alt="A stylist applies color to a section of a client's hair with a brush. Demo photo from Pexels, not a photo of the salon." loading="lazy">
+          </figure>
+          <figure class="svc-photo cut">
+            <img src="assets/mens-cut.jpg" width="900" height="1350" alt="A barber trims the hair of a seated man with scissors. Demo photo from Pexels, not a photo of the salon." loading="lazy">
+          </figure>
+        </div>
+
+        <div>
+          <ol class="svc-list">
+            <li class="svc-item">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg>
+              </span>
+              <div>
+                <h3>Cuts</h3>
+                <p>Haircuts for men and women. Call to book a cut.</p>
+              </div>
+            </li>
+            <li class="svc-item">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3z"/></svg>
+              </span>
+              <div>
+                <h3>Color</h3>
+                <p>Hair color for men and women. Call to ask about color.</p>
+              </div>
+            </li>
+            <li class="svc-item">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 14c1.5-5 5-8 9-8s7.5 3 9 8c0 2-1.5 3-3.5 3h-11C4.5 17 3 16 3 14z"/><path d="M6.5 20h11"/></svg>
+              </span>
+              <div>
+                <h3>Styling</h3>
+                <p>Styling for an everyday look or a special day.</p>
+              </div>
+            </li>
+            <li class="svc-item">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 8h11a3 3 0 0 1 0 6H8"/><path d="M4 8l3-3M4 8l3 3"/><path d="M20 16h-4"/></svg>
+              </span>
+              <div>
+                <h3>Blow-dry</h3>
+                <p>A blow-dry to finish your cut, color or styling.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="svc-cta">
+            <p>Have a style in mind? Call the salon to book.</p>
+            <a class="btn btn-primary" href="tel:+15702263715">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call to book (570) 226-3715
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hours" id="hours" aria-labelledby="hours-title">
+    <div class="shell hours-grid">
+      <div class="hours-side">
+        <div class="sec-head">
+          <p class="eyebrow">Hours</p>
+          <h2 id="hours-title">Open Tuesday to Saturday.</h2>
+          <p>The salon is open Tuesday through Saturday. It is closed Sunday and Monday. Call to book a time that fits your day.</p>
+        </div>
+        <figure class="hours-photo">
+          <img src="assets/styling.jpg" width="1200" height="800" alt="A stylist fastens a cutting cape on a client in a salon chair. Demo photo from Pexels, not a photo of the salon." loading="lazy">
+        </figure>
+        <a class="btn btn-primary" href="tel:+15702263715">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call to book (570) 226-3715
+        </a>
+      </div>
+
+      <div class="hours-card">
+        <div class="hours-card-head">
+          <h3>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Salon hours
+          </h3>
+          <span class="hours-tz">Hawley, PA time</span>
+        </div>
+        <table class="hours-table">
+          <caption class="sr-only">Theresa's Hair Revue hours</caption>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+          </thead>
+          <tbody>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>9:00 am &ndash; 7:00 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>9:00 am &ndash; 7:00 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>9:00 am &ndash; 7:00 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>9:00 am &ndash; 5:00 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>9:00 am &ndash; 3:00 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="0" class="is-closed"><th scope="row">Sunday</th><td>Closed</td></tr>
+            <tr data-day="1" class="is-closed"><th scope="row">Monday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <p class="hours-note">Hours can change on holidays. Call ahead to confirm.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit" aria-labelledby="visit-title">
+    <div class="shell visit-grid">
+      <div>
+        <div class="sec-head">
+          <p class="eyebrow">Visit</p>
+          <h2 id="visit-title">Find the salon on Keystone Street.</h2>
+          <p>The salon is on Keystone Street in Hawley. Call to book, or get directions and come in.</p>
+        </div>
+
+        <dl class="detail-list">
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <dt>Address</dt>
+              <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Theresa%27s%20Hair%20Revue%2C%20509%20Keystone%20St%2C%20Hawley%2C%20PA%2018428" target="_blank" rel="noopener">509 Keystone St, Hawley, PA 18428</a></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+15702263715">(570) 226-3715</a></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div>
+              <dt>Hours</dt>
+              <dd>Tuesday to Thursday 9 am to 7 pm, Friday 9 am to 5 pm, Saturday 9 am to 3 pm. Closed Sunday and Monday.</dd>
+            </div>
+          </div>
+        </dl>
+
+        <div class="visit-actions">
+          <a class="btn btn-primary" href="tel:+15702263715">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call to book (570) 226-3715
+          </a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Theresa%27s%20Hair%20Revue%2C%20509%20Keystone%20St%2C%20Hawley%2C%20PA%2018428" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+            Get directions
+          </a>
+        </div>
+
+        <div class="social-row">
+          <a class="social-btn" href="https://www.facebook.com/p/Theresas-Hair-Revue-100039732345636/" target="_blank" rel="noopener" aria-label="Theresa's Hair Revue on Facebook (opens in a new tab)">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.6 0-4.3 1.6-4.3 4.4v2.1H7.5v3.3h2.7V22h3.8v-10.2h2.9l.5-3.3H14z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-side">
+        <div class="address-card on-dark">
+          <p class="address-kicker">Address</p>
+          <p class="address-line"><span class="address-num">509</span><span class="address-street">Keystone St</span></p>
+          <p class="address-city">Hawley, PA 18428</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Theresa%27s%20Hair%20Revue%2C%20509%20Keystone%20St%2C%20Hawley%2C%20PA%2018428" target="_blank" rel="noopener" aria-label="Get directions to 509 Keystone St, Hawley, PA 18428 (opens in a new tab)">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+              Get directions
+            </a>
+            <a class="btn btn-outline-light" href="tel:+15702263715">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call (570) 226-3715
+            </a>
+          </div>
+        </div>
+        <figure class="visit-photo">
+          <img src="assets/wash.jpg" width="900" height="1350" alt="A client leans back at a salon basin for a shampoo. Demo photo from Pexels, not a photo of the salon." loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="call-band" aria-labelledby="call-title">
+    <div class="shell">
+      <div>
+        <h2 id="call-title">Call to book your next visit.</h2>
+        <p>Theresa's Hair Revue, 509 Keystone St, Hawley, PA. Cuts, color, styling and blow-dry for men and women.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-dark btn-lg" href="tel:+15702263715">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call to book (570) 226-3715
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="shell">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="12" fill="#0BB4EF"/>
+            <g stroke="#111827" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="15" cy="30" r="4"/>
+              <circle cx="29" cy="30" r="4"/>
+              <path d="M18 27L30 10M26 27L14 10"/>
+            </g>
+          </svg>
+          <span>Theresa's Hair Revue</span>
+        </div>
+        <p class="footer-blurb">Hair salon on Keystone Street in Hawley, PA. Cuts, color, styling and blow-dry for men and women.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="tel:+15702263715">(570) 226-3715</a>
+        <a href="https://www.facebook.com/p/Theresas-Hair-Revue-100039732345636/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Theresa%27s%20Hair%20Revue%2C%20509%20Keystone%20St%2C%20Hawley%2C%20PA%2018428" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="footer-col">
+        <h3>Address and hours</h3>
+        <p>509 Keystone St<br>Hawley, PA 18428</p>
+        <p>Tuesday to Thursday 9 am to 7 pm<br>Friday 9 am to 5 pm<br>Saturday 9 am to 3 pm<br>Closed Sunday and Monday</p>
+      </div>
+    </div>
+
+    <p class="foot-note">
+      <strong>About this demo.</strong> The phone number, address, hours and Google rating shown here come from the business&rsquo;s public listings and its Google Business Profile. Demo photos are stock images from Pexels and are not photos of this business. Demo site prepared by <a href="https://modularitynet.com/" target="_blank" rel="noopener">Modularity Networks</a>.
+    </p>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Theresa's Hair Revue. Demo site.</span>
+      <a href="https://modularitynet.com/" target="_blank" rel="noopener">modularitynet.com</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15702263715" aria-label="Call to book Theresa's Hair Revue on (570) 226-3715">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call to book
+  </a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Theresa%27s%20Hair%20Revue%2C%20509%20Keystone%20St%2C%20Hawley%2C%20PA%2018428" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+    Directions
+  </a>
+</nav>
+
+<script>
+  (function () {
+    var card = document.getElementById('statusCard');
+    var txt = document.getElementById('statusText');
+    var det = document.getElementById('statusDetail');
+    if (!card || !txt || !det) return;
+
+    var names = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    // Open and close hours in 24h clock for Tue(2) through Sat(6). Sunday and Monday are closed.
+    var schedule = { 2: [9, 19], 3: [9, 19], 4: [9, 19], 5: [9, 17], 6: [9, 15] };
+
+    function fmtTime(h) {
+      var suffix = h >= 12 ? 'pm' : 'am';
+      var t = h % 12;
+      if (t === 0) t = 12;
+      return t + ' ' + suffix;
+    }
+
+    function getNow() {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        weekday: 'short',
+        hour: 'numeric',
+        minute: 'numeric',
+        hourCycle: 'h23'
+      }).formatToParts(new Date());
+      var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+      var day = null, h = 0, m = 0;
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        if (p.type === 'weekday' && dayMap[p.value] !== undefined) day = dayMap[p.value];
+        if (p.type === 'hour') h = parseInt(p.value, 10);
+        if (p.type === 'minute') m = parseInt(p.value, 10);
+      }
+      if (day === null || isNaN(h) || isNaN(m)) return null;
+      return { day: day, min: h * 60 + m };
+    }
+
+    try {
+      var now = getNow();
+      if (!now) throw new Error('Time not available');
+
+      var rows = document.querySelectorAll('.hours-table tr[data-day]');
+      for (var r = 0; r < rows.length; r++) {
+        if (parseInt(rows[r].getAttribute('data-day'), 10) === now.day) {
+          rows[r].classList.add('is-today');
+        }
+      }
+
+      var today = schedule[now.day];
+      var isOpen = false;
+      var detail = '';
+
+      if (today && now.min >= today[0] * 60 && now.min < today[1] * 60) {
+        isOpen = true;
+        detail = 'Closes at ' + fmtTime(today[1]) + ' today.';
+      } else if (today && now.min < today[0] * 60) {
+        detail = 'Opens today at ' + fmtTime(today[0]) + '.';
+      } else {
+        var nextDay = null, nextOpen = null;
+        for (var add = 1; add <= 7; add++) {
+          var d = (now.day + add) % 7;
+          if (schedule[d]) {
+            nextDay = d;
+            nextOpen = schedule[d][0];
+            break;
+          }
+        }
+        if (nextDay === null) {
+          detail = 'Closed Sunday and Monday.';
+        } else {
+          detail = 'Opens ' + names[nextDay] + ' at ' + fmtTime(nextOpen) + '.';
+        }
+      }
+
+      card.classList.toggle('is-closed', !isOpen);
+      txt.textContent = isOpen ? 'Open now' : 'Closed now';
+      det.textContent = detail;
+    } catch (e) {
+      // Keep the static fallback text in the card.
+    }
+  })();
+</script>
+</body>
+</html>

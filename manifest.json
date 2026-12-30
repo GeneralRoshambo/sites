@@ -1625,5 +1625,13 @@
     "category": "Sandwich Shop & Deli",
     "region": "Wallenpaupack",
     "added": "2026-12-29"
+  },
+  {
+    "slug": "theresas-hair-revue",
+    "name": "Theresa's Hair Revue",
+    "location": "Hawley, PA",
+    "category": "Hair Salon",
+    "region": "Wallenpaupack",
+    "added": "2026-12-30"
   }
 ]
