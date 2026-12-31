@@ -1633,5 +1633,13 @@
     "category": "Hair Salon",
     "region": "Wallenpaupack",
     "added": "2026-12-30"
+  },
+  {
+    "slug": "backroads-cafe-dairy-bar-newfoundland",
+    "name": "Backroads Cafe & Dairy Bar",
+    "location": "Newfoundland, PA",
+    "category": "Breakfast & Lunch Diner and Dairy Bar",
+    "region": "Wallenpaupack",
+    "added": "2026-12-31"
   }
 ]
