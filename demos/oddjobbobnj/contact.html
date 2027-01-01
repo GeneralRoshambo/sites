@@ -131,6 +131,11 @@ footer.ft .brand b{color:var(--white)}
   footer.ft .cols{grid-template-columns:1fr 1fr}
 }
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr}}
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head>
 <body><header class="nav"><div class="wrap row">
 <a class="brand" href="index.html"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="17" width="28" height="7" rx="1.5" fill="currentColor"/><rect x="16" y="6" width="8" height="10" rx="1" fill="currentColor"/><circle cx="10" cy="20.5" r="1.6" fill="#20281F"/><circle cx="30" cy="20.5" r="1.6" fill="#20281F"/></svg><span><b>ODDJOBBOBNJ</b><small>Glen Rock, NJ</small></span></a>
@@ -155,12 +160,18 @@ footer.ft .brand b{color:var(--white)}
 <b>License</b><p>NJ HIC #13VH10889100, licensed &amp; insured</p>
 <b>Hours</b><p>Monday to Saturday, by appointment</p>
 </div>
-<form onsubmit="event.preventDefault();alert('This is a preview site. Please call or email to reach OddJobBobNJ directly.');">
-<label for="name">Name</label><input id="name" type="text" placeholder="Your name">
-<label for="job">What needs fixing</label><textarea id="job" rows="4" placeholder="Cabinet hinge, deck board, mounting a TV..."></textarea>
-<label for="phone">Phone or email</label><input id="phone" type="text" placeholder="Best way to reach you">
-<button class="btn p" type="submit">Send Request</button>
-</form>
+<div class="ccard info">
+<h2>Send a request</h2>
+<p class="lead">Call or email Bob with what needs fixing and he will get back with timing and a straight price.</p>
+<b>Phone</b>
+<p><a href="tel:+12017396696">(201) 739-6696</a></p>
+<b>Email</b>
+<p><a href="mailto:oddjobbobnj@gmail.com">oddjobbobnj@gmail.com</a></p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Glen+Rock%2C+NJ" target="_blank" rel="noopener">Glen Rock, Ridgewood and Bergen County, NJ</a></p>
+<b>Hours</b>
+<p>Monday to Saturday, by appointment</p>
+</div>
 </div></div></section>
 
 <footer class="ft"><div class="wrap">

@@ -471,8 +471,8 @@ footer.ft p{font-size:.95rem;max-width:38ch}
   <div class="wrap contact-grid">
     <div class="info">
       <p class="eyebrow">Contact</p>
-      <h2>Call, email or send a request</h2>
-      <p style="color:var(--muted)">The fastest way to get a free estimate is to call Frank. You can also email or send the form. We work all over Scranton and Lackawanna County.</p>
+      <h2>Call, email or stop by</h2>
+      <p style="color:var(--muted)">The fastest way to get a free estimate is to call Frank. You can also email or stop by. We work all over Scranton and Lackawanna County.</p>
       <div class="info-grid">
         <div><b>Phone</b><p><a href="tel:+15703518152">(570) 351-8152</a></p></div>
         <div><b>Email</b><p><a href="mailto:TheRoofMan15@aol.com">TheRoofMan15@aol.com</a></p></div>
@@ -482,51 +482,15 @@ footer.ft p{font-size:.95rem;max-width:38ch}
       <p class="info-note">Find us <a href="https://www.facebook.com/people/Trunzo-Roofing-and-Siding/100057269446865/" target="_blank" rel="noopener">on Facebook</a> or <a href="https://maps.google.com/?q=1648+Dickson+Ave,+Scranton,+PA+18509" target="_blank" rel="noopener">on Google Maps</a>.</p>
     </div>
 
-    <div class="formcard">
+    <div class="formcard info">
       <h3>Request a free estimate</h3>
-      <p>Tell us what you need. Fields marked <span class="req">*</span> are required.</p>
-      <form id="quote-form" novalidate>
-        <div class="form-row">
-          <div class="field">
-            <label for="f-name">Your name <span class="req">*</span></label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-            <p class="err" id="err-name">Please enter your name.</p>
-          </div>
-          <div class="field">
-            <label for="f-phone">Phone <span class="req">*</span></label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
-            <p class="err" id="err-phone">Please enter a phone number with at least 10 digits.</p>
-          </div>
-        </div>
-        <div class="field">
-          <label for="f-email">Email</label>
-          <input id="f-email" name="email" type="email" autocomplete="email">
-          <p class="err" id="err-email">Please enter a valid email address, or leave it blank.</p>
-        </div>
-        <div class="field">
-          <label for="f-address">House address or town <span class="req">*</span></label>
-          <input id="f-address" name="address" type="text" autocomplete="street-address" required>
-          <p class="err" id="err-address">Please enter the address or town where the work is.</p>
-        </div>
-        <div class="field">
-          <label for="f-service">What do you need? <span class="req">*</span></label>
-          <select id="f-service" name="service" required>
-            <option value="">Choose a service</option>
-            <option>Roof replacement or re-roof</option>
-            <option>Leak repair</option>
-            <option>Siding</option>
-            <option>Gutters, soffit or flashing</option>
-            <option>Something else</option>
-          </select>
-          <p class="err" id="err-service">Please choose a service.</p>
-        </div>
-        <div class="field">
-          <label for="f-msg">Tell us about the job</label>
-          <textarea id="f-msg" name="message" rows="4" placeholder="For example: a leak near the chimney, or a full roof about 1,800 square feet."></textarea>
-        </div>
-        <button class="btn p" type="submit">Send request</button>
-        <div class="form-ok" id="form-ok" role="status" aria-live="polite"></div>
-      </form>
+      <p>Call, email or stop by. Frank answers daily from 9 am to 5 pm.</p>
+      <div class="info-grid" style="grid-template-columns:1fr;margin-top:16px">
+        <div><b>Phone</b><p><a href="tel:+15703518152">(570) 351-8152</a></p></div>
+        <div><b>Email</b><p><a href="mailto:TheRoofMan15@aol.com">TheRoofMan15@aol.com</a></p></div>
+        <div><b>Address</b><p><a href="https://maps.google.com/?q=1648+Dickson+Ave,+Scranton,+PA+18509" target="_blank" rel="noopener">1648 Dickson Ave, Scranton, PA 18509</a></p></div>
+        <div><b>Hours</b><p>Open daily, 9 am to 5 pm</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -603,53 +567,6 @@ footer.ft p{font-size:.95rem;max-width:38ch}
   } catch (e) {}
 })();
 
-/* Quote form: client-side check only. This demo form does not send. */
-(function(){
-  var form = document.getElementById('quote-form');
-  if (!form) return;
-  var ok = document.getElementById('form-ok');
-  function setInvalid(id, bad) {
-    var el = document.getElementById(id);
-    if (!el) return;
-    el.closest('.field').classList.toggle('invalid', bad);
-  }
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var name = form.elements['name'].value.trim();
-    var phone = form.elements['phone'].value.trim();
-    var email = form.elements['email'].value.trim();
-    var address = form.elements['address'].value.trim();
-    var service = form.elements['service'].value;
-    var digits = phone.replace(/\D/g, '');
-    var badName = name.length < 2;
-    var badPhone = digits.length < 10;
-    var badEmail = email !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    var badAddress = address.length < 3;
-    var badService = service === '';
-    setInvalid('err-name', badName);
-    setInvalid('err-phone', badPhone);
-    setInvalid('err-email', badEmail);
-    setInvalid('err-address', badAddress);
-    setInvalid('err-service', badService);
-    if (badName || badPhone || badEmail || badAddress || badService) {
-      ok.classList.remove('show');
-      var first = form.querySelector('.field.invalid input, .field.invalid select');
-      if (first) first.focus();
-      return;
-    }
-    var first = name.split(' ')[0];
-    ok.innerHTML = '<b>Thanks, ' + first.replace(/[<>&]/g, '') + '.</b> ' +
-      'This preview form does not send yet. For your free estimate today, call ' +
-      '<a href="tel:+15703518152">(570) 351-8152</a> or email ' +
-      '<a href="mailto:TheRoofMan15@aol.com">TheRoofMan15@aol.com</a>.';
-    ok.classList.add('show');
-    form.reset();
-  });
-  form.addEventListener('input', function(e){
-    var f = e.target.closest('.field');
-    if (f) f.classList.remove('invalid');
-  });
-})();
 </script>
 </body>
 </html>

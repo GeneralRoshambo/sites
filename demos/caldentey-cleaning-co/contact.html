@@ -118,6 +118,11 @@ footer.ft .brand b{color:#fff}
 }
 @media(max-width:860px){.grid3,.grid2{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:32px}.contact-grid{grid-template-columns:1fr;gap:28px}footer.ft .cols{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr}}
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head><body><header class="nav"><div class="wrap">
 <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="11" fill="#4E8C6A"/><path d="M11 20l4 4 8-9" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 11l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="#E8A93C"/></svg><span><b>Caldentey Cleaning Co.</b><small>Jacksonville, FL</small></span></a>
 <nav class="navlinks" id="nav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a><a class="navcta" href="tel:+19046669318">Get a Quote</a></nav>
@@ -133,14 +138,14 @@ footer.ft .brand b{color:#fff}
 <b>Quotes</b><p>Simple and fair, based on your home and how often you want a visit.</p>
 <b>Best for</b><p>Busy households, professionals, and anyone moving in or out.</p>
 </div>
-<div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
-<label for="n">Your name</label><input id="n" required>
-<label for="p">Phone</label><input id="p" type="tel" required>
-<label for="h">Home size &amp; area</label><input id="h" placeholder="e.g. 3 bed / 2 bath, Mandarin">
-<label for="m">What do you need?</label><textarea id="m" rows="4" placeholder="Recurring, a one-time deep clean, or a move-out clean"></textarea>
-<button class="btn p" type="submit">Request a Quote</button>
-<p class="ok" style="display:none;margin-top:16px;color:var(--sage-d);font-weight:600">Thanks. This is a preview form. For now, please call (904) 666-9318 and we will get you a quote.</p>
-</form></div>
+<div class="ccard info">
+<h2>Request a quote</h2>
+<p class="lead">Call to talk about your home and how often you want a visit.</p>
+<b>Phone</b>
+<p><a href="tel:+19046669318">(904) 666-9318</a></p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jacksonville%2C+FL" target="_blank" rel="noopener">Jacksonville and the surrounding neighborhoods</a></p>
+</div>
 </div></div></section>
 
 <footer class="ft"><div class="wrap"><div class="cols">

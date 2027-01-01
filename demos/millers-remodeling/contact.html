@@ -140,6 +140,11 @@ footer.ft .brand b{color:var(--white)}
   footer.ft .cols{grid-template-columns:1fr 1fr}
 }
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr};.timeline{grid-template-columns:1fr}}
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head>
 <body><header class="nav"><div class="wrap row">
 <a class="brand" href="index.html"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 34V16l14-10 14 10v18" stroke="currentColor" stroke-width="2.4" fill="none"/><path d="M14 34V22h12v12" stroke="currentColor" stroke-width="2.4" fill="none"/></svg><span><b>Miller's Remodeling</b><small>Bethlehem, PA</small></span></a>
@@ -162,12 +167,16 @@ footer.ft .brand b{color:var(--white)}
 <b>Specialties</b><p>Kitchens, bathrooms, and basement finishing</p>
 <b>Hours</b><p>Evenings and weekends, by appointment</p>
 </div>
-<form onsubmit="event.preventDefault();alert('This is a preview site. Please reach out via LinkedIn or email to contact Miller\'s Remodeling directly.');">
-<label for="name">Name</label><input id="name" type="text" placeholder="Your name">
-<label for="project">Project</label><textarea id="project" rows="4" placeholder="Kitchen, bathroom, basement, or something else..."></textarea>
-<label for="contactinfo">Phone or email</label><input id="contactinfo" type="text" placeholder="Best way to reach you">
-<button class="btn p" type="submit">Request an Estimate</button>
-</form>
+<div class="ccard info">
+<h2>Request an estimate</h2>
+<p class="lead">Tell Parker about the project and he will follow up to schedule a walkthrough.</p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bethlehem%2C+PA" target="_blank" rel="noopener">Bethlehem and the Lehigh Valley, PA</a></p>
+<b>Hours</b>
+<p>Evenings and weekends, by appointment</p>
+<b>Owner</b>
+<p>Parker Miller</p>
+</div>
 </div></div></section>
 
 <footer class="ft"><div class="wrap">

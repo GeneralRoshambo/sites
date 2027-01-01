@@ -140,6 +140,11 @@ footer.ft .brand b{color:var(--ink)}
 }
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr}}
 
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head>
 <body>
 <header class="nav"><div class="wrap">
@@ -155,14 +160,14 @@ footer.ft .brand b{color:var(--ink)}
 <b>Hours</b><p>By appointment, weekdays and weekends.</p>
 <b>Best for</b><p>Window cleaning, solar panel washdowns, and screen or track cleanups.</p>
 <b>Reach us</b><p>Currently booking through direct message. Fill out the form and include the best way to reach you.</p></div>
-<div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
-<label for="n">Your name</label><input id="n" name="n" required>
-<label for="c">Phone or email</label><input id="c" name="c" required>
-<label for="a">Property address</label><input id="a" name="a" placeholder="e.g. Santa Ana, CA" required>
-<label for="m">What would you like cleaned?</label><textarea id="m" name="m" rows="4" placeholder="Windows, solar panels, screens, or not sure"></textarea>
-<button class="btn p" type="submit">Request a Quote</button>
-<p class="ok" style="display:none;margin-top:16px;color:var(--accent-dk);font-weight:700">Thanks. This is a preview form. For now, please reach out directly and we will get you scheduled.</p>
-</form></div></div></div></section>
+<div class="ccard info">
+<h2>Request a quote</h2>
+<p class="lead">Send your property details on LinkedIn and we will follow up with a straightforward price.</p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Santa+Ana%2C+CA" target="_blank" rel="noopener">Santa Ana and Orange County, California</a></p>
+<b>Hours</b>
+<p>By appointment, weekdays and weekends.</p>
+</div></div></div></section>
 
 <footer class="ft"><div class="wrap">
 <div class="cols">

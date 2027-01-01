@@ -256,7 +256,7 @@ footer.ft .brand b{color:#fff}
 </div></header>
 <main id="main">
 <section class="phero"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a> / Contact</div>
-<h1>Get a Painting Quote in Hawley, PA</h1><p>Tell us about the room, house, deck or siding. Call John, or use the form and we will get back to you.</p></div></section>
+<h1>Get a Painting Quote in Hawley, PA</h1><p>Tell us about the room, house, deck or siding. Call or email John and we will get back to you.</p></div></section>
 <section><div class="wrap"><div class="contact-grid">
 <div class="info">
 <b>Phone</b><p><a href="tel:+15703522047">(570) 352-2047</a></p>
@@ -267,16 +267,12 @@ footer.ft .brand b{color:#fff}
 <b>Work we do</b><p>Interior and exterior painting, staining, power washing, color design, and other home improvements.</p>
 <b>Facebook</b><p><a href="https://www.facebook.com/BigLakePainting" target="_blank" rel="noopener">Big Lake Painting Company on Facebook</a></p>
 </div>
-<div><div class="formcard"><h2>Request a quote</h2><p>Fields marked <span class="req">*</span> are required. This is a preview form: nothing is sent from this page yet.</p>
-<form id="quote-form" novalidate>
-<div class="field"><label for="f-name">Your name <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name" aria-live="polite"></p></div>
-<div class="field"><label for="f-contact">Phone or email <span class="req">*</span></label><input id="f-contact" name="contact" type="text" autocomplete="tel" required aria-describedby="e-contact" placeholder="e.g. (570) 555-0100"><p class="err" id="e-contact" aria-live="polite"></p></div>
-<div class="field"><label for="f-town">Town or project address <span class="req">*</span></label><input id="f-town" name="town" type="text" autocomplete="address-level2" required aria-describedby="e-town" placeholder="e.g. Hawley, PA"><p class="err" id="e-town" aria-live="polite"></p></div>
-<div class="field"><label for="f-service">What do you need?</label><select id="f-service" name="service"><option>Interior painting</option><option>Exterior painting</option><option>Staining (deck, stairs, trim)</option><option>Power washing</option><option>Color design</option><option>Other home improvement</option><option>Not sure yet</option></select></div>
-<div class="field"><label for="f-message">Tell us about the project <span class="req">*</span></label><textarea id="f-message" name="message" rows="4" required aria-describedby="e-message" placeholder="Rooms, siding, a deck, or the whole house"></textarea><p class="err" id="e-message" aria-live="polite"></p></div>
-<button class="btn p" type="submit">Send Request</button>
-<p class="form-ok" id="form-ok" role="status" aria-live="polite"><b>Thanks. This is a preview form.</b>Nothing was sent yet. To book now, call <a href="tel:+15703522047">(570) 352-2047</a> or email <a href="mailto:biglakepaint@gmail.com">biglakepaint@gmail.com</a>.</p>
-</form></div></div>
+<div><div class="formcard info"><h2>Request a quote</h2><p>Call, email or stop by. John answers during business hours.</p>
+<b>Phone</b><p><a href="tel:+15703522047">(570) 352-2047</a></p>
+<b>Email</b><p><a href="mailto:biglakepaint@gmail.com">biglakepaint@gmail.com</a></p>
+<b>Address</b><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Big%20Lake%20Painting%20Company%2C%20316%20Garfield%20Ave%2C%20Hawley%2C%20PA%2018428" target="_blank" rel="noopener">316 Garfield Ave, Hawley, PA 18428</a></p>
+<b>Hours</b><p>Monday to Friday, 9 am to 6 pm</p>
+</div></div>
 </div></div></section>
 <section class="cta"><div class="wrap"><h2>Prefer to call?</h2><p>Call during business hours, Monday to Friday, 9 am to 6 pm.</p>
 <div class="btnrow"><a class="btn g" href="contact.html">Get a Quote</a><a class="btn s" style="color:#fff;border-color:#fff" href="tel:+15703522047"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (570) 352-2047</a></div></div></section>
@@ -342,40 +338,6 @@ var CLOSE_H = 18;
   } catch (e) {}
 })();
 
-(function(){
-  var form = document.getElementById('quote-form');
-  if (!form) return;
-  var ok = document.getElementById('form-ok');
-  function setErr(id, msg){
-    var wrap = document.getElementById(id).closest('.field');
-    wrap.classList.toggle('invalid', !!msg);
-    var e = wrap.querySelector('.err');
-    if (e) e.textContent = msg || '';
-    return !msg;
-  }
-  form.addEventListener('submit', function(ev){
-    ev.preventDefault();
-    var name = form.elements.namedItem('name').value.trim();
-    var contact = form.elements.namedItem('contact').value.trim();
-    var town = form.elements.namedItem('town').value.trim();
-    var msg = form.elements.namedItem('message').value.trim();
-    var good = true;
-    good = setErr('f-name', name.length > 1 ? '' : 'Please tell us your name.') && good;
-    good = setErr('f-contact', contact.length > 4 ? '' : 'Add a phone number or email so we can reply.') && good;
-    good = setErr('f-town', town.length > 1 ? '' : 'Add your town or the project address.') && good;
-    good = setErr('f-message', msg.length > 5 ? '' : 'Tell us a little about the work.') && good;
-    if (!good) {
-      var firstBad = form.querySelector('.field.invalid input, .field.invalid textarea, .field.invalid select');
-      if (firstBad) firstBad.focus();
-      ok.classList.remove('show');
-      return;
-    }
-    ok.classList.add('show');
-    ok.setAttribute('tabindex', '-1');
-    ok.focus();
-    form.reset();
-  });
-})();
 
 </script>
 </body>

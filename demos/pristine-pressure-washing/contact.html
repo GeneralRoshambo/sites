@@ -117,6 +117,11 @@ footer.ft .brand b{color:#fff}
 }
 @media(max-width:860px){.g3,.g2{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:32px}.contact-grid{grid-template-columns:1fr;gap:28px}footer.ft .cols{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr}}
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head><body><header class="nav"><div class="wrap">
 <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#123B6D"/><path d="M20 8c4 5 7 8.5 7 12.5A7 7 0 0113 20.5C13 16.5 16 13 20 8z" fill="#2AA6D6"/><path d="M20 12c2.4 3 4 5 4 7.2a4 4 0 01-8 0c0-2.2 1.6-4.2 4-7.2z" fill="#fff"/></svg><span><b>Pristine Pressure Washing</b><small>Charlotte, NC</small></span></a>
 <nav class="navlinks" id="nav">
@@ -134,14 +139,16 @@ footer.ft .brand b{color:#fff}
 <b>Estimates</b><p>Always free and with no obligation.</p>
 <b>Best for</b><p>Homeowners, HOAs, and small businesses wanting a cleaner, brighter exterior.</p>
 </div>
-<div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
-<label for="n">Your name</label><input id="n" required>
-<label for="p">Phone</label><input id="p" type="tel" required>
-<label for="a">Property address or area</label><input id="a" placeholder="e.g. Ballantyne, Charlotte">
-<label for="m">What needs cleaning?</label><textarea id="m" rows="4" placeholder="House, driveway, windows, or all three"></textarea>
-<button class="btn p" type="submit">Request Estimate</button>
-<p class="ok" style="display:none;margin-top:16px;color:var(--cyan-d);font-weight:600">Thanks. This is a preview form. For now, please call (704) 680-2077 and we will schedule your free estimate.</p>
-</form></div>
+<div class="ccard info">
+<h2>Request an estimate</h2>
+<p class="lead">Call to schedule a free, no-obligation estimate for your property.</p>
+<b>Phone</b>
+<p><a href="tel:+17046802077">(704) 680-2077</a></p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Charlotte%2C+NC" target="_blank" rel="noopener">Charlotte and the surrounding communities in North Carolina</a></p>
+<b>Estimates</b>
+<p>Always free and with no obligation.</p>
+</div>
 </div></div></section>
 
 <footer class="ft"><div class="wrap"><div class="cols">

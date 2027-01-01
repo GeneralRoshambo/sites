@@ -134,6 +134,11 @@ footer.ft .brand b{color:var(--paper)}
 }
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr}}
 
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head>
 <body>
 <header class="nav"><div class="wrap">
@@ -149,14 +154,16 @@ footer.ft .brand b{color:var(--paper)}
 <b>Service area</b><p>Auburn and Opelika, Alabama, plus nearby towns on request.</p>
 <b>Hours</b><p>By appointment, weekdays and weekends.</p>
 <b>Best for</b><p>Weekly mowing routes, sprinkler installs, and gutter or exterior cleanup.</p></div>
-<div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
-<label for="n">Your name</label><input id="n" name="n" required>
-<label for="p">Phone or email</label><input id="p" name="p" required>
-<label for="a">Address in Auburn</label><input id="a" name="a" required>
-<label for="m">What does the job need?</label><textarea id="m" name="m" rows="4" placeholder="Mowing, sprinklers, gutters, or not sure"></textarea>
-<button class="btn p" type="submit">Request a Quote</button>
-<p class="ok" style="display:none;margin-top:16px;color:var(--accent-dk);font-weight:700">Thanks. This is a preview form. For now, please call (205) 568-9367 and we will get you scheduled.</p>
-</form></div></div></div></section>
+<div class="ccard info">
+<h2>Request a quote</h2>
+<p class="lead">Call to schedule. We will follow up with a straightforward price.</p>
+<b>Phone</b>
+<p><a href="tel:+12055689367">(205) 568-9367</a></p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Auburn%2C+AL" target="_blank" rel="noopener">Auburn and Opelika, Alabama, plus nearby towns</a></p>
+<b>Hours</b>
+<p>By appointment, weekdays and weekends.</p>
+</div></div></div></section>
 
 <footer class="ft"><div class="wrap">
 <div class="cols">

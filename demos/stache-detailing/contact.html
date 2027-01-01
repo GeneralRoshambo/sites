@@ -132,6 +132,11 @@ footer.ft .brand b{color:var(--paper)}
   footer.ft .cols{grid-template-columns:1fr 1fr}
 }
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr}}
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head>
 <body><header class="nav"><div class="wrap">
 <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 80 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M40 30c-6-14-16-16-24-12-6 3-8 9-4 10 3 .8 6-1 8-4-1 4 1 8 6 9 6 1.4 11-1 14-5 3 4 8 6.4 14 5 5-1 7-5 6-9 2 3 5 5 8 4 4-1 2-7-4-10-8-4-18-2-24 12z" fill="currentColor"/></svg><span><b>STACHE&nbsp;DETAILING</b><small>Brainerd Lakes, MN</small></span></a>
@@ -157,14 +162,16 @@ footer.ft .brand b{color:var(--paper)}
 <b>Hours</b><p>By appointment, seven days a week.</p>
 <b>Best for</b><p>Daily drivers, trucks, lake vehicles, and anyone who would rather not wait at a wash.</p>
 </div>
-<div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
-<label for="n">Your name</label><input id="n" name="n" required>
-<label for="e">Email</label><input id="e" name="e" type="email" required>
-<label for="v">Vehicle &amp; location</label><input id="v" name="v" placeholder="e.g. 2019 F-150, Deerwood" required>
-<label for="m">What does it need?</label><textarea id="m" name="m" rows="4" placeholder="Interior, exterior, both, or not sure"></textarea>
-<button class="btn p" type="submit">Request a Booking</button>
-<p class="ok" style="display:none;margin-top:16px;color:var(--teal);font-weight:600">Thanks. This is a preview form. For now, please email stachedetailing@gmail.com and we will get you scheduled.</p>
-</form></div>
+<div class="ccard info">
+<h2>Request a booking</h2>
+<p class="lead">Email with your vehicle and location. We will confirm a time and bring the detail to you.</p>
+<b>Email</b>
+<p><a href="mailto:stachedetailing@gmail.com">stachedetailing@gmail.com</a></p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Deerwood%2C+MN" target="_blank" rel="noopener">Deerwood and the Brainerd Lakes area, Minnesota</a></p>
+<b>Hours</b>
+<p>By appointment, seven days a week.</p>
+</div>
 </div></div></section>
 
 <footer class="ft"><div class="wrap">

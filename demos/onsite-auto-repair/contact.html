@@ -117,6 +117,11 @@ footer.ft .brand b{color:#fff}
 }
 @media(max-width:860px){.grid3,.grid2{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:32px}.contact-grid{grid-template-columns:1fr;gap:28px}footer.ft .cols{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){footer.ft .cols{grid-template-columns:1fr}}
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,30px)}
+.ccard h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
+.ccard p.lead{color:var(--muted);font-size:.97rem;margin-bottom:20px}
+.ccard a:not(.btn){color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
 </style></head><body><header class="nav"><div class="wrap">
 <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 56 40" fill="none"><rect width="56" height="40" rx="4" fill="#F2C21A"/><path d="M12 26l3-9h14l4 5h9v4H12z" fill="#23272B"/><circle cx="18" cy="28" r="4" fill="#23272B" stroke="#F2C21A" stroke-width="2"/><circle cx="38" cy="28" r="4" fill="#23272B" stroke="#F2C21A" stroke-width="2"/><path d="M40 12l3 3-3 3-3-3z" fill="#23272B"/></svg><span><b>Onsite Auto Repair</b><small>Rexburg, ID</small></span></a>
 <nav class="navlinks" id="nav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a><a class="navcta" href="contact.html">Book Now</a></nav>
@@ -132,14 +137,16 @@ footer.ft .brand b{color:#fff}
 <b>Best for</b><p>Diagnostics, brakes, batteries, and everyday repairs that do not need a lift.</p>
 <b>Pricing</b><p>Clear quote before any work begins.</p>
 </div>
-<div><form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
-<label for="n">Your name</label><input id="n" required>
-<label for="c">Phone or email</label><input id="c" required>
-<label for="v">Vehicle &amp; location</label><input id="v" placeholder="e.g. 2014 Silverado, Rexburg">
-<label for="m">What is it doing?</label><textarea id="m" rows="4" placeholder="Symptoms, warning lights, or the service you need"></textarea>
-<button class="btn y" type="submit">Request a Visit</button>
-<p class="ok" style="display:none;margin-top:16px;color:var(--graphite);font-weight:700">Thanks. This is a preview form. Once the site is live, requests will go straight to Onsite Auto Repair.</p>
-</form></div>
+<div class="ccard info">
+<h2>Request a visit</h2>
+<p class="lead">Tell Taylor the vehicle, the problem, and where it is parked. He will confirm a time and bring the tools to you.</p>
+<b>Service area</b>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rexburg%2C+ID" target="_blank" rel="noopener">Rexburg and Madison County, Idaho</a></p>
+<b>Hours</b>
+<p>By appointment. Evenings and weekends when we can.</p>
+<b>Owner</b>
+<p>Taylor Gleim</p>
+</div>
 </div></div></section>
 
 <footer class="ft"><div class="wrap"><div class="cols">
