@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Scranton Karate School. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Children practicing kicks in a dojo with an instructor (hero): RDNE Stock project, photo 7045599.
+     Instructor and a young student in ready stance: RDNE Stock project, photo 7045561.
+     Boy in a martial arts uniform stretching: RDNE Stock project, photo 7045642.
+     Instructor and girl in stance with a blue belt: RDNE Stock project, photo 7045555.
+     Four teenagers in uniforms with red belts: Kawê Rodrigues, photo 15937369.
+     Instructor helping a child tie a white belt: cottonbro, photo 7991197.
+     Boys in uniforms kneeling in meditation: Гусен Рамазанов, photo 10404785.
+     Group of young students in uniforms in a dojo: RDNE Stock project, photo 7045734. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16212B">
+<title>Scranton Karate School | Traditional Tang Soo Do in Scranton, PA</title>
+<meta name="description" content="Scranton Karate School at 1702 Pittston Ave, Scranton, PA. Traditional Tang Soo Do since 1961. Kids, kindergarten karate, teen and adult classes. 5.0 on Google. Call (570) 344-0551.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%2316212B'/%3E%3Crect x='10' y='22' width='24' height='7' rx='2' fill='%23B3261E'/%3E%3Cpath d='M14 22l6-8 4 5 6-4' fill='none' stroke='%23FAF6EF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Inter:wght@400;600;700&display=swap">
+<style>
+  :root{
+    --ink:#16212B;
+    --ink-deep:#0E1720;
+    --ink-soft:#243543;
+    --paper:#FAF6EF;
+    --paper-2:#F1E9DC;
+    --white:#FFFFFF;
+    --text:#1B242C;
+    --muted:#58636D;
+    --line:#E3DACB;
+    --line-dark:rgba(250,246,239,.18);
+    --cream:#F6F0E6;
+    --cream-soft:#C9D2D9;
+    --cream-faint:#9BA8B2;
+    --red:#B3261E;
+    --red-hover:#8F1D17;
+    --red-bright:#C63A31;
+    --red-wash:#F8E3DF;
+    --gold:#9A6B1A;
+    --gold-bright:#E9C27A;
+    --focus:#8F1D17;
+    --focus-dark:#FFD9A8;
+
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:12px;
+    --radius-lg:20px;
+    --header-h:76px;
+
+    --font-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Bitter',Georgia,'Times New Roman',serif;
+
+    --fs-hero:clamp(2.4rem,5vw,4rem);
+    --fs-h2:clamp(1.9rem,3.5vw,2.7rem);
+    --fs-h3:1.25rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.35vw,1.1875rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.75rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust:100%;
+  }
+  body{
+    background:var(--paper);
+    color:var(--text);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+  p{max-width:66ch;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:700;
+    line-height:1.12;
+    letter-spacing:-.01em;
+    color:var(--ink);
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:1.05;}
+  h2{font-size:var(--fs-h2);}
+  h3{font-size:var(--fs-h3);line-height:1.3;font-weight:600;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--focus);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-foot a:focus-visible,.mobile-bar a:focus-visible,
+  .on-ink a:focus-visible,.on-ink button:focus-visible,
+  .hero a:focus-visible,.hero button:focus-visible{outline-color:var(--focus-dark);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--gold-bright);color:var(--ink-deep);font-weight:700;
+    padding:14px 20px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin-inline:auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+  .section{padding-block:clamp(48px,7vw,96px);}
+
+  .on-paper{background:var(--paper);color:var(--text);}
+  .on-white{background:var(--white);color:var(--text);}
+  .on-cream{background:var(--paper-2);color:var(--text);}
+  .on-dark{background:var(--ink);color:var(--cream);}
+  .on-ink{background:var(--ink-deep);color:var(--cream);}
+  .on-dark h2,.on-dark h3,.on-ink h2,.on-ink h3{color:var(--white);}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    font-size:var(--fs-eyebrow);font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--red);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{content:"";width:24px;height:3px;background:currentColor;flex:none;border-radius:2px;}
+  .on-dark .eyebrow,.on-ink .eyebrow,.hero .eyebrow{color:var(--gold-bright);}
+
+  .section-head{max-width:720px;margin-bottom:clamp(32px,4vw,48px);}
+  .section-head p{color:var(--muted);margin-top:var(--s3);font-size:var(--fs-lead);line-height:1.6;}
+  .on-dark .section-head p,.on-ink .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+    min-height:52px;padding:0 var(--s4);
+    border:1.5px solid transparent;border-radius:999px;
+    font-family:var(--font-body);font-weight:700;font-size:1rem;
+    letter-spacing:.01em;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-lg{min-height:56px;padding:0 var(--s5);font-size:1.0625rem;}
+  .btn-primary{background:var(--red);color:var(--white);border-color:var(--red);}
+  .btn-primary:hover{background:var(--red-hover);border-color:var(--red-hover);}
+  .btn-gold{background:var(--gold-bright);color:var(--ink-deep);border-color:var(--gold-bright);}
+  .btn-gold:hover{background:#F3D392;border-color:#F3D392;}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--white);}
+  .btn-line{background:transparent;color:var(--ink);border-color:rgba(22,33,43,.4);}
+  .btn-line:hover{background:var(--paper-2);border-color:var(--ink);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:var(--ink-deep);
+    border-bottom:1px solid var(--line-dark);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s3);min-height:var(--header-h);
+  }
+  .brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--white);}
+  .brand-mark{width:42px;height:42px;flex:none;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.05;}
+  .brand-name{
+    font-family:var(--font-head);font-weight:700;font-size:1.2rem;
+    color:var(--white);letter-spacing:-.01em;
+  }
+  .brand-sub{
+    margin-top:3px;font-size:.64rem;font-weight:700;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--gold-bright);
+  }
+  .nav-links ul{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 12px;border-radius:8px;
+    font-weight:600;font-size:.95rem;color:#D5DDE3;text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--white);background:rgba(255,255,255,.1);}
+  .head-call{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:48px;padding:0 18px;border-radius:999px;
+    background:var(--gold-bright);color:var(--ink-deep);
+    font-weight:700;font-size:1rem;text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .head-call:hover{background:#F3D392;}
+  .nav-toggle{
+    display:none;align-items:center;justify-content:center;
+    width:48px;height:48px;background:transparent;
+    border:1.5px solid rgba(255,255,255,.4);border-radius:var(--radius);
+    cursor:pointer;
+  }
+  .nav-toggle-bars{display:block;width:20px;height:14px;position:relative;}
+  .nav-toggle-bars span{position:absolute;left:0;width:20px;height:2.5px;background:var(--white);border-radius:2px;transition:transform .2s ease,opacity .2s ease;}
+  .nav-toggle-bars span:nth-child(1){top:0;}
+  .nav-toggle-bars span:nth-child(2){top:6px;}
+  .nav-toggle-bars span:nth-child(3){top:12px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:var(--ink);
+    color:var(--cream);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+    background-image:repeating-linear-gradient(135deg,rgba(233,194,122,.07) 0 2px,transparent 2px 22px);
+  }
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+    padding-block:clamp(48px,6vw,88px);
+  }
+  .hero h1{color:var(--white);margin-bottom:var(--s4);max-width:14ch;}
+  .hero-lead{font-size:var(--fs-lead);color:#DCE3E8;max-width:50ch;line-height:1.6;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .hero-points{
+    display:flex;flex-wrap:wrap;gap:8px 24px;
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line-dark);
+    font-size:.94rem;color:#E8E2D6;
+  }
+  .hero-points li{display:inline-flex;align-items:center;gap:8px;}
+  .hero-points svg{color:var(--gold-bright);flex:none;}
+
+  .hero-media{position:relative;}
+  .hero-photo{
+    border-radius:var(--radius-lg);overflow:hidden;
+    border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.7);
+    aspect-ratio:4/3;
+    background:var(--ink-deep);
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center;}
+  .hero-badge{
+    position:absolute;left:clamp(-12px,-1vw,0px);bottom:-24px;
+    display:flex;align-items:center;gap:12px;
+    background:var(--paper);color:var(--ink);
+    border-left:4px solid var(--red);
+    padding:14px 18px;border-radius:0 var(--radius) var(--radius) 0;
+    box-shadow:0 16px 36px -18px rgba(0,0,0,.55);
+    max-width:calc(100% - 16px);
+  }
+  .hero-badge svg{color:var(--red);flex:none;}
+  .hero-badge strong{display:block;font-size:.95rem;line-height:1.25;color:var(--ink);}
+  .hero-badge span{display:block;font-size:.8rem;color:var(--muted);}
+
+  /* ---------- trust strip ---------- */
+  .facts{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .facts-row{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:var(--s4);padding-block:var(--s5);
+  }
+  .fact{display:flex;flex-direction:column;gap:2px;border-left:3px solid var(--red);padding-left:var(--s3);}
+  .fact strong{font-family:var(--font-head);font-weight:700;font-size:1.1rem;color:var(--ink);line-height:1.3;}
+  .fact span{font-size:.93rem;color:var(--muted);line-height:1.45;}
+
+  /* ---------- classes ---------- */
+  .class-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s4);
+  }
+  .class-card{
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius-lg);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .class-card:hover{border-color:#CDBFA9;transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(22,33,43,.42);}
+  .class-media{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);}
+  .class-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+  .class-card:hover .class-media img{transform:scale(1.03);}
+  .class-body{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2);flex:1;}
+  .class-body p{color:var(--muted);font-size:1rem;}
+  .class-tag{
+    align-self:flex-start;margin-top:auto;padding-top:var(--s2);
+    font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--red);
+  }
+  .classes-note{margin-top:var(--s5);color:var(--muted);font-size:.96rem;}
+  .classes-note a{display:inline-flex;align-items:center;min-height:44px;color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;}
+  .classes-note a:hover{color:var(--ink);}
+  .photo-note{margin-top:var(--s2);font-size:.875rem;color:var(--muted);}
+
+  /* ---------- call band ---------- */
+  .call-band{
+    background:var(--gold-bright);color:var(--ink-deep);
+    padding-block:clamp(32px,4vw,48px);
+  }
+  .call-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;}
+  .call-band h2{color:var(--ink-deep);font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:6px;}
+  .call-band p{font-size:1rem;max-width:52ch;color:#3B2E17;}
+  .call-band-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .call-band .btn-dark{background:var(--ink-deep);color:var(--white);border-color:var(--ink-deep);}
+  .call-band .btn-dark:hover{background:var(--ink);border-color:var(--ink);}
+  .call-band .btn-line{border-color:rgba(22,33,43,.55);color:var(--ink-deep);}
+  .call-band .btn-line:hover{background:rgba(22,33,43,.1);}
+
+  /* ---------- about ---------- */
+  .about-grid{
+    display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .about-photo{
+    border-radius:var(--radius-lg);overflow:hidden;
+    border:1px solid var(--line);background:var(--paper-2);
+    box-shadow:0 24px 50px -34px rgba(22,33,43,.5);
+    aspect-ratio:4/4.2;
+  }
+  .about-photo img{width:100%;height:100%;object-fit:cover;object-position:40% center;}
+  .about-copy h2{margin-bottom:var(--s3);}
+  .about-copy p{color:var(--muted);margin-bottom:var(--s3);}
+  .quote{
+    margin-top:var(--s4);padding:20px 22px;background:var(--paper);
+    border-left:4px solid var(--red);border-radius:0 var(--radius) var(--radius) 0;
+    font-family:var(--font-head);font-size:1.12rem;line-height:1.5;color:var(--ink);
+    font-weight:600;
+  }
+  .quote footer{margin-top:8px;font-family:var(--font-body);font-size:.88rem;color:var(--muted);font-weight:600;}
+  .lineage{
+    display:grid;gap:var(--s2);margin-top:var(--s4);
+    padding:var(--s4);background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  }
+  .lineage div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:var(--s3);font-size:.96rem;}
+  .lineage dt{font-weight:700;color:var(--ink);}
+  .lineage dd{color:var(--muted);}
+
+  /* ---------- reviews ---------- */
+  .review-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s4);
+  }
+  .review{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:var(--s4);display:flex;flex-direction:column;gap:var(--s3);
+  }
+  .stars{display:flex;gap:3px;color:var(--red);}
+  .stars svg{width:16px;height:16px;}
+  .review blockquote{font-size:1.02rem;color:var(--text);line-height:1.55;flex:1;}
+  .review cite{font-style:normal;font-size:.86rem;font-weight:600;color:var(--muted);}
+  .rating-row{
+    display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;
+    margin-top:var(--s5);padding:var(--s4);
+    background:var(--ink);color:var(--cream);border-radius:var(--radius-lg);
+  }
+  .rating-row strong{font-family:var(--font-head);font-size:1.6rem;color:var(--gold-bright);line-height:1;}
+  .rating-row span{font-size:.98rem;color:#DCE3E8;}
+
+  /* ---------- contact ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .contact-grid h2{margin-bottom:var(--s3);}
+  .contact-grid .contact-lead{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .contact-info{display:grid;gap:var(--s4);}
+  .contact-row{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .contact-row svg{color:var(--gold-bright);margin-top:3px;}
+  .contact-row dt{
+    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cream-faint);margin-bottom:2px;
+  }
+  .contact-row dd{font-size:1.0625rem;color:var(--white);font-weight:600;}
+  .contact-row dd a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--gold-bright);font-weight:700;text-decoration:underline;
+    text-decoration-thickness:1.5px;text-underline-offset:3px;
+    overflow-wrap:anywhere;
+  }
+  .contact-row dd a:hover{color:#F7DDA9;}
+  .contact-row dd small{display:block;font-size:.9rem;color:var(--cream-faint);font-weight:400;margin-top:2px;}
+
+  /* ---------- visit ---------- */
+  .loc-grid{
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,64px);align-items:start;
+  }
+  .loc-grid h2{margin-bottom:var(--s3);}
+  .loc-grid p{color:var(--muted);margin-bottom:var(--s4);}
+  .loc-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .loc-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:clamp(24px,3vw,32px);
+  }
+  .loc-card h3{margin-bottom:var(--s3);}
+  .loc-card address{font-style:normal;font-size:1.125rem;line-height:1.55;color:var(--text);font-weight:600;margin-bottom:var(--s4);}
+  .loc-card address a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:3px;
+  }
+  .loc-card address a:hover{color:var(--ink);}
+  .hours-table{width:100%;border-collapse:collapse;border-top:1px solid var(--line);}
+  .hours-table th,.hours-table td{
+    text-align:left;padding:9px 0;font-size:.97rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hours-table th{color:var(--muted);font-weight:600;width:46%;}
+  .hours-table td{color:var(--text);font-weight:700;}
+  .hours-table tr:last-child th,.hours-table tr:last-child td{border-bottom:none;}
+  .loc-list{margin-top:var(--s3);display:grid;gap:var(--s2);}
+  .loc-list div{display:flex;justify-content:space-between;gap:var(--s3);font-size:.97rem;flex-wrap:wrap;}
+  .loc-list dt{color:var(--muted);font-weight:600;}
+  .loc-list dd{color:var(--text);font-weight:700;}
+  .loc-list dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--red);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+  .loc-list dd a:hover{color:var(--ink);}
+
+  /* ---------- closing ---------- */
+  .closing{
+    background:var(--ink-deep);color:var(--cream);
+    border-top:4px solid var(--red);
+    padding-block:clamp(56px,7vw,96px);
+    text-align:center;
+  }
+  .closing .wrap{display:flex;flex-direction:column;align-items:center;}
+  .closing h2{color:var(--white);max-width:18ch;margin-bottom:var(--s3);}
+  .closing p{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .closing-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+
+  /* ---------- footer ---------- */
+  .site-foot{background:#0A1118;color:#C4CED5;padding-block:var(--s7) var(--s5);}
+  .foot-grid{
+    display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);
+    gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:var(--s3);}
+  .foot-brand span{font-family:var(--font-head);font-weight:700;font-size:1.1rem;color:#F6F0E6;}
+  .foot-blurb{font-size:.9375rem;color:#9BA8B2;max-width:38ch;}
+  .foot-col h3{
+    font-family:var(--font-body);font-weight:700;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--gold-bright);
+    margin-bottom:var(--s3);
+  }
+  .foot-col li{color:#C4CED5;font-size:.95rem;}
+  .foot-col a{display:flex;align-items:center;min-height:44px;font-size:.95rem;color:#C4CED5;text-decoration:none;overflow-wrap:anywhere;}
+  .foot-col a:hover{color:var(--white);text-decoration:underline;text-underline-offset:3px;}
+  .foot-col p{padding-block:2px;font-size:.95rem;color:#C4CED5;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);
+    padding-top:var(--s4);font-size:.85rem;color:#8493A0;
+  }
+
+  /* ---------- mobile bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
+    gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(10,17,24,.97);border-top:1px solid var(--line-dark);
+    backdrop-filter:blur(6px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 10px;font-size:.93rem;white-space:nowrap;}
+  .mobile-bar .btn-ghost{flex:0 0 auto;padding:0 18px;font-size:.96rem;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1000px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-media{max-width:620px;}
+    .hero-badge{bottom:-20px;}
+    .facts-row{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .class-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .review-grid{grid-template-columns:1fr;}
+    .about-grid,.contact-grid,.loc-grid{grid-template-columns:1fr;}
+    .about-photo{max-width:560px;aspect-ratio:4/3.2;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .foot-grid > div:first-child{grid-column:1 / -1;}
+  }
+  @media (max-width:880px){
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--ink-deep);border-bottom:1px solid var(--line-dark);
+      box-shadow:0 24px 40px -20px rgba(0,0,0,.6);
+    }
+    .nav-links.open{display:block;}
+    .nav-links ul{flex-direction:column;align-items:stretch;gap:0;padding:var(--s2) clamp(20px,4vw,40px) var(--s3);}
+    .nav-links li + li{border-top:1px solid rgba(255,255,255,.1);}
+    .nav-links a{min-height:52px;font-size:1rem;}
+    .nav-toggle{display:inline-flex;}
+    .head-call{display:none;}
+  }
+  @media (max-width:700px){
+    :root{--header-h:66px;}
+    .section{padding-block:clamp(44px,8vw,56px);}
+    .mobile-bar{display:flex;}
+    body{padding-bottom:88px;}
+    .brand-name{font-size:1.06rem;}
+    .call-band .wrap{flex-direction:column;align-items:flex-start;}
+    .call-band-actions{width:100%;}
+    .call-band-actions .btn{flex:1;min-width:150px;}
+    .foot-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:520px){
+    .facts-row{gap:var(--s3);padding-block:var(--s4);}
+    .class-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+    .contact-actions .btn{width:100%;}
+    .loc-actions .btn{width:100%;}
+    .closing-actions{width:100%;}
+    .closing-actions .btn{width:100%;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{position:static;margin-top:var(--s3);border-radius:var(--radius);max-width:none;box-shadow:none;}
+  }
+  @media (max-width:400px){
+    .brand-sub{display:none;}
+    .facts-row{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+</style>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Scranton Karate School, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="10" fill="#243543"/>
+        <rect x="10" y="23" width="24" height="7" rx="2" fill="#E9C27A"/>
+        <path d="M14 23l6-9 4 5 6-4" fill="none" stroke="#FAF6EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Scranton Karate School</span>
+        <span class="brand-sub">Tang Soo Do &middot; Est. 1961</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="siteNav" aria-label="Main">
+      <ul>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#about">Our history</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="head-call" href="tel:+15703440551" aria-label="Call Scranton Karate School at (570) 344-0551">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      (570) 344-0551
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Traditional Tang Soo Do &middot; Scranton, PA</p>
+        <h1 id="hero-title">Scranton Karate School</h1>
+        <p class="hero-lead">Traditional Tang Soo Do on Pittston Avenue since 1961. Kids, teens and adults train here under Master Samantha Kenney. Call the school to try a class.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15703440551">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 344-0551
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#classes">See classes</a>
+        </div>
+        <ul class="hero-points">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            5.0 on Google, 14 reviews
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            1702 Pittston Ave, Scranton
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            Mon to Thu 5 to 8 PM, Sat 10:30 to 2
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-photo">
+          <img src="assets/hero-class.jpg" width="1600" height="1067" alt="Children in white uniforms practice karate kicks in a brick dojo while an instructor in black demonstrates." fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.3l5-.7z"></path></svg>
+          <p><strong>Est. 1961</strong><span>65 years of traditional Tang Soo Do in Scranton</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="facts" aria-label="Why choose Scranton Karate School">
+    <div class="wrap">
+      <div class="facts-row">
+        <div class="fact">
+          <strong>Founded in 1961</strong>
+          <span>One of the earliest Tang Soo Do schools in North America</span>
+        </div>
+        <div class="fact">
+          <strong>5.0 out of 5 on Google</strong>
+          <span>From 14 Google reviews. 100% recommend on Facebook</span>
+        </div>
+        <div class="fact">
+          <strong>Master Samantha Kenney</strong>
+          <span>Owner and head instructor, sixth-degree black belt</span>
+        </div>
+        <div class="fact">
+          <strong>Students of every age</strong>
+          <span>Kindergarten Karate from age 3, plus kids, teens and adults</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLASSES ============ -->
+  <section class="section on-paper" id="classes" aria-labelledby="classes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Classes</p>
+        <h2 id="classes-title">Traditional Tang Soo Do, taught the same way since 1961.</h2>
+        <p>The school teaches traditional Tang Soo Do for children, teens and adults. Class sizes are small and every student gets attention. Call the school for current tuition and to book a trial class.</p>
+      </div>
+
+      <div class="class-grid">
+        <article class="class-card">
+          <figure class="class-media">
+            <img src="assets/class-kindergarten.jpg" width="1000" height="667" alt="A young boy in a white karate uniform stretches in a low stance on a dojo floor." loading="lazy" decoding="async">
+          </figure>
+          <div class="class-body">
+            <h3>Kindergarten Karate</h3>
+            <p>For children ages 3 to 6. Grandmaster Trojanowicz started this class for his granddaughter, and it still teaches the youngest students their first blocks, kicks and stances.</p>
+            <span class="class-tag">Ages 3 to 6</span>
+          </div>
+        </article>
+
+        <article class="class-card">
+          <figure class="class-media">
+            <img src="assets/class-kids.jpg" width="1000" height="667" alt="A child in a red uniform and an instructor in a black uniform hold a karate stance in a brick dojo." loading="lazy" decoding="async">
+          </figure>
+          <div class="class-body">
+            <h3>Kids karate</h3>
+            <p>Young students learn kicks, forms, one-step sparring and self-defense. Parents tell us the classes build concentration, focus and self-control.</p>
+            <span class="class-tag">School-age children</span>
+          </div>
+        </article>
+
+        <article class="class-card">
+          <figure class="class-media">
+            <img src="assets/class-teens-adults.jpg" width="1000" height="667" alt="Four teenagers in white uniforms with red belts stand in a row." loading="lazy" decoding="async">
+          </figure>
+          <div class="class-body">
+            <h3>Teens and adults</h3>
+            <p>Older students train in the same traditional Tang Soo Do program. Beginners start beside experienced students, including black belts who now help teach.</p>
+            <span class="class-tag">Beginner to black belt</span>
+          </div>
+        </article>
+
+        <article class="class-card">
+          <figure class="class-media">
+            <img src="assets/class-belt.jpg" width="1000" height="667" alt="An instructor helps a young student tie a white karate belt." loading="lazy" decoding="async">
+          </figure>
+          <div class="class-body">
+            <h3>Belt tests and rank</h3>
+            <p>Students test for each new belt in front of the instructors. Master Kenney was promoted to sixth-degree black belt in 2025 by Grand Master Dominick Giacobbe of the Intercontinental Tang Soo Do Organization.</p>
+            <span class="class-tag">Rank by testing</span>
+          </div>
+        </article>
+
+        <article class="class-card">
+          <figure class="class-media">
+            <img src="assets/class-focus.jpg" width="1000" height="667" alt="A row of boys in white karate uniforms sit with their eyes closed during a focus exercise." loading="lazy" decoding="async">
+          </figure>
+          <div class="class-body">
+            <h3>Focus and self-defense</h3>
+            <p>Every class works on discipline, respect and practical self-defense. Students learn to stay calm and make good decisions under pressure.</p>
+            <span class="class-tag">Life skills</span>
+          </div>
+        </article>
+
+        <article class="class-card">
+          <figure class="class-media">
+            <img src="assets/class-family.jpg" width="1000" height="667" alt="A group of young karate students in uniforms stand together in a dojo." loading="lazy" decoding="async">
+          </figure>
+          <div class="class-body">
+            <h3>Family and community</h3>
+            <p>Parents and children train at the same school. Students here meet training partners who turn into lifelong friends, and families cheer each other on at tests.</p>
+            <span class="class-tag">All ages</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="classes-note">Tuition and class placement are set by the school. <a href="tel:+15703440551" aria-label="Call Scranton Karate School at (570) 344-0551">Call (570) 344-0551</a> for current rates and a trial class.</p>
+      <p class="photo-note">Demo photos are free stock images from Pexels. They are not photos of this business.</p>
+    </div>
+  </section>
+
+  <!-- ============ CALL BAND ============ -->
+  <section class="call-band" aria-label="Try a class">
+    <div class="wrap">
+      <div>
+        <h2>Want to try a class?</h2>
+        <p>Call the school to ask about a trial class. Visitors can watch a class before they sign up.</p>
+      </div>
+      <div class="call-band-actions">
+        <a class="btn btn-dark" href="tel:+15703440551">Call (570) 344-0551</a>
+        <a class="btn btn-line" href="#visit">See hours and address</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section on-white" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure class="about-photo">
+        <img src="assets/about-instructor.jpg" width="1200" height="800" alt="A karate instructor in a black uniform and a young student in a red uniform hold a ready stance in a brick dojo." loading="lazy" decoding="async">
+      </figure>
+      <div class="about-copy">
+        <p class="eyebrow">Our history</p>
+        <h2 id="about-title">A Scranton school with 65 years of tradition behind it.</h2>
+        <p>Grandmaster Frank Trojanowicz learned Tang Soo Do while he served in the Army. He came home to Scranton and opened the Scranton Karate School in 1961. It is one of the earliest Tang Soo Do schools in North America.</p>
+        <p>He first taught at the Y, then on Linden Street downtown. The school moved to Pittston Avenue after a fire and has been at this location since the early 1980s. When Grandmaster Trojanowicz died in 2016, his granddaughter Samantha Kenney took over as owner and head instructor.</p>
+        <p>Master Kenney started training here at age 4 in 1993. She has a sixth-degree black belt and teaches the same traditional program her grandfather built. She still leads classes most weeknights and on Saturdays.</p>
+
+        <dl class="lineage">
+          <div><dt>Founded</dt><dd>1961, by Grandmaster Frank Trojanowicz</dd></div>
+          <div><dt>Style</dt><dd>Traditional Tang Soo Do</dd></div>
+          <div><dt>Owner</dt><dd>Samantha Kenney, sixth-degree black belt (since 2016)</dd></div>
+          <div><dt>Address</dt><dd>1702 Pittston Ave, Scranton, on Pittston Avenue since the early 1980s</dd></div>
+        </dl>
+
+        <blockquote class="quote">
+          &ldquo;Every child needs a person to look up to when faced with a tough decision, and I hope to be that positive influence for my students.&rdquo;
+          <footer>Samantha Kenney, owner (Scranton Times-Tribune, January 2021)</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section on-cream" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What parents say</p>
+        <h2 id="reviews-title">Rated 5.0 out of 5 by Scranton families.</h2>
+        <p>Here are a few words from Google reviews of Scranton Karate School.</p>
+      </div>
+
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;My son is a student here. We couldn't have found a better fit for him! Master Sam is super attentive to the students (regardless of age), and her staff and helpers build a welcoming community for new students.&rdquo;</blockquote>
+          <cite>Parent of a student &middot; Google review, Aug 2020</cite>
+        </article>
+
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;My son is 5, we tried karate last year when he was 4 and it didn't go over so well. But, now my son attends class twice a week and actually WANTS to go. Master Frank has taught my son concentration and how to focus.&rdquo;</blockquote>
+          <cite>Parent of a student &middot; Google review, Apr 2013</cite>
+        </article>
+
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;These people really care about your kids! They want your kids to succeed!&rdquo;</blockquote>
+          <cite>Parent of a student &middot; Google review, Sep 2021</cite>
+        </article>
+      </div>
+
+      <div class="rating-row">
+        <strong>5.0 / 5</strong>
+        <span>Average from 14 Google reviews for Scranton Karate School, 1702 Pittston Ave, Scranton. Facebook recommends the page at 100%.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section on-dark" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Start here</p>
+        <h2 id="contact-title">Call the school to book a trial class.</h2>
+        <p class="contact-lead">The phone is the fastest way to reach Master Kenney. Tell us the age of the student and the class you want, and we will find a night. You can also send a message on Facebook.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15703440551">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 344-0551
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://www.facebook.com/sks.est.1961" target="_blank" rel="noopener">
+            Message on Facebook
+          </a>
+        </div>
+      </div>
+
+      <dl class="contact-info">
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+15703440551">(570) 344-0551</a><small>The fastest way to reach the school.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"></path></svg>
+          <div>
+            <dt>Facebook</dt>
+            <dd><a href="https://www.facebook.com/sks.est.1961" target="_blank" rel="noopener">Scranton Karate School</a><small>Send the page a message.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+          <div>
+            <dt>Hours</dt>
+            <dd>Mon to Thu, 5 PM to 8 PM<br>Sat, 10:30 AM to 2 PM<small>Closed Friday and Sunday.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <div>
+            <dt>Address</dt>
+            <dd><a href="https://maps.google.com/?q=1702+Pittston+Ave,+Scranton,+PA+18505" target="_blank" rel="noopener">1702 Pittston Ave, Scranton, PA 18505</a></dd>
+          </div>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="section on-white" id="visit" aria-labelledby="visit-title">
+    <div class="wrap loc-grid">
+      <div>
+        <p class="eyebrow">Where we are</p>
+        <h2 id="visit-title">On Pittston Avenue in Scranton.</h2>
+        <p>Scranton Karate School is at 1702 Pittston Ave, Scranton, PA 18505. Classes run Monday to Thursday evenings and Saturday mornings. Call first so an instructor knows to expect you.</p>
+        <div class="loc-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=1702+Pittston+Ave,+Scranton,+PA+18505" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 3 10l7 3 3 7z"></path></svg>
+            Get directions
+          </a>
+          <a class="btn btn-line" href="tel:+15703440551">Call (570) 344-0551</a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <h3>Visit the school</h3>
+        <address>
+          1702 Pittston Ave<br>
+          Scranton, PA 18505<br>
+          <a href="https://maps.google.com/?q=1702+Pittston+Ave,+Scranton,+PA+18505" target="_blank" rel="noopener">Open in Maps</a>
+        </address>
+        <table class="hours-table">
+          <caption style="position:absolute;left:-9999px;">Class hours</caption>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>5 PM to 8 PM</td></tr>
+            <tr><th scope="row">Tuesday</th><td>5 PM to 8 PM</td></tr>
+            <tr><th scope="row">Wednesday</th><td>5 PM to 8 PM</td></tr>
+            <tr><th scope="row">Thursday</th><td>5 PM to 8 PM</td></tr>
+            <tr><th scope="row">Friday</th><td>Closed</td></tr>
+            <tr><th scope="row">Saturday</th><td>10:30 AM to 2 PM</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <dl class="loc-list">
+          <div><dt>Phone</dt><dd><a href="tel:+15703440551">(570) 344-0551</a></dd></div>
+          <div><dt>Owner</dt><dd>Samantha Kenney</dd></div>
+          <div><dt>Style</dt><dd>Traditional Tang Soo Do</dd></div>
+          <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/sks.est.1961" target="_blank" rel="noopener">Scranton Karate School</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CALL TO ACTION ============ -->
+  <section class="closing on-ink" aria-labelledby="closing-title">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h2 id="closing-title">Ready to step on the mat?</h2>
+      <p>Call Scranton Karate School to ask about a trial class for your child, or for yourself.</p>
+      <div class="closing-actions">
+        <a class="btn btn-primary btn-lg" href="tel:+15703440551">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call (570) 344-0551
+        </a>
+        <a class="btn btn-ghost btn-lg" href="https://www.facebook.com/sks.est.1961" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="38" height="38" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="10" fill="#243543"/>
+            <rect x="10" y="23" width="24" height="7" rx="2" fill="#E9C27A"/>
+            <path d="M14 23l6-9 4 5 6-4" fill="none" stroke="#FAF6EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Scranton Karate School</span>
+        </div>
+        <p class="foot-blurb">Traditional Tang Soo Do in Scranton, PA since 1961. Classes for children from age 3, plus teens and adults. Owner and head instructor: Master Samantha Kenney.</p>
+      </div>
+
+      <div class="foot-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15703440551">(570) 344-0551</a></li>
+          <li><a href="https://maps.google.com/?q=1702+Pittston+Ave,+Scranton,+PA+18505" target="_blank" rel="noopener">1702 Pittston Ave, Scranton, PA 18505</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h3>Visit</h3>
+        <ul>
+          <li>Mon to Thu: 5 PM to 8 PM</li>
+          <li>Saturday: 10:30 AM to 2 PM</li>
+          <li>Friday and Sunday: Closed</li>
+          <li><a href="https://www.facebook.com/sks.est.1961" target="_blank" rel="noopener">Facebook page</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>Demo site prepared for Scranton Karate School by <a href="https://modularitynet.com" target="_blank" rel="noopener" style="color:inherit;">Modularity Networks</a>.</p>
+      <p>Demo photos are stock images from Pexels.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="region" aria-label="Quick contact">
+  <a class="btn btn-primary" href="tel:+15703440551">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    Call
+  </a>
+  <a class="btn btn-ghost" href="https://www.facebook.com/sks.est.1961" target="_blank" rel="noopener">Facebook</a>
+</div>
+
+<script>
+  (function () {
+    var toggle = document.getElementById('navToggle');
+    var nav = document.getElementById('siteNav');
+    if (!toggle || !nav) return;
+    function setOpen(open) {
+      nav.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    toggle.addEventListener('click', function () {
+      setOpen(!nav.classList.contains('open'));
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>

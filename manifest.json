@@ -1707,5 +1707,14 @@
     "category": "Roofing, Siding & Gutters",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "scranton-karate-school",
+    "name": "Scranton Karate School",
+    "title": "Scranton Karate School",
+    "location": "Scranton, PA",
+    "category": "Martial Arts School",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]
