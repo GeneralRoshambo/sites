@@ -1658,5 +1658,14 @@
     "category": "Tire Shop",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "jsr-cleaning-solutions-scranton",
+    "name": "JSR Cleaning Solutions, LLC",
+    "title": "JSR Cleaning Solutions, LLC",
+    "location": "Scranton, PA",
+    "category": "Office & Home Cleaning / Clean-Outs",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]
