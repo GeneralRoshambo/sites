@@ -1652,6 +1652,31 @@
     "added": "2027-01-01"
   },
   {
+    "slug": "greenridge-tire-scranton",
+    "name": "Greenridge Tire",
+    "location": "Scranton, PA",
+    "category": "Tire Shop",
+    "region": "Scranton",
+    "added": "2027-01-01"
+  },
+  {
+    "slug": "jsr-cleaning-solutions-scranton",
+    "name": "JSR Cleaning Solutions, LLC",
+    "title": "JSR Cleaning Solutions, LLC",
+    "location": "Scranton, PA",
+    "category": "Office & Home Cleaning / Clean-Outs",
+    "region": "Scranton",
+    "added": "2027-01-01"
+  },
+  {
+    "slug": "ks-plumbing-heating-excavating-scranton",
+    "name": "K.S. Plumbing Heating & Excavating",
+    "location": "Scranton, PA",
+    "category": "Plumbing, Heating & Excavation",
+    "region": "Scranton",
+    "added": "2027-01-01"
+  },
+  {
     "slug": "mannys-barbershop-studio-scranton",
     "name": "Manny's Barbershop Studio",
     "location": "Downtown Scranton, PA",
