@@ -1699,5 +1699,13 @@
     "category": "Pet Groomer",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "trunzo-roofing-siding-scranton",
+    "name": "Trunzo Roofing and Siding",
+    "location": "Scranton, PA",
+    "category": "Roofing, Siding & Gutters",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]
