@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Cuppa Cake Café. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Cupcake case (hero): photo 6617833. Strawberry cupcakes: photo 17216003. Panini plate: photo 36268508.
+     Bowl of soup with bread: photo 19503780. Pastry counter: photo 1674064. Scone: photo 60564. Cafe room: photo 2079448. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuppa Cake Café | Cupcakes, Soups and Lunch in Scranton, PA</title>
+<meta name="description" content="Cuppa Cake Café is a cupcakery and café at 701 E Market St in Scranton, PA. Weekly cupcake flavors, scratch soups, paninis and lunch made to order since 2013. Open Tuesday to Saturday, 8:00 AM to 2:00 PM. Call (570) 871-4352.">
+<meta name="theme-color" content="#2A1A22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='12' fill='%232A1A22'/%3E%3Cg stroke='%23F2B6C9' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 24h18v4a5 5 0 0 1-5 5h-8a5 5 0 0 1-5-5z'/%3E%3Cpath d='M13 24c0-5 4-8 9-8s9 3 9 8'/%3E%3Cpath d='M22 16c0-2 1-3 2.5-3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/hero-cupcakes.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Cuppa Cake palette: berry rose for actions, deep teal for emphasis, warm blush surfaces */
+    --berry:#A82A5C;
+    --berry-hover:#8C214B;
+    --berry-text:#8F2250;
+    --berry-pale:#FCEBF1;
+    --berry-line:#F3C6D6;
+    --teal:#1C6A63;
+    --teal-pale:#E4F2F0;
+    --teal-line:#B7DCD7;
+    --ink:#2A1A22;
+    --ink-2:#3E2B35;
+    --muted:#66535C;
+    --paper:#FFFFFF;
+    --paper-2:#FDF0EC;
+    --cream:#FFF8F4;
+    --line:#EFDFDA;
+    --line-strong:#DCC6C0;
+    --green:#157F3C;
+    --closed:#8A5300;
+    --gold:#E8B04A;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --radius:18px;
+    --radius-sm:12px;
+    --shadow-sm:0 1px 2px rgba(42,26,34,.06), 0 3px 10px -6px rgba(42,26,34,.18);
+    --shadow-md:0 2px 4px rgba(42,26,34,.05), 0 22px 44px -24px rgba(42,26,34,.34);
+    --maxw:1180px;
+    --header-h:78px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Nunito Sans',system-ui,-apple-system,sans-serif;
+    font-size:1.0625rem;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  ul,ol{list-style:none;}
+
+  h1,h2,h3{
+    font-family:'DM Serif Display','Georgia',serif;
+    font-weight:400;
+    color:var(--ink);
+    line-height:1.12;
+    letter-spacing:-.005em;
+  }
+  h1{font-size:clamp(2.75rem,5.2vw,4rem);line-height:1.04;letter-spacing:-.015em;}
+  h2{font-size:clamp(1.875rem,3.3vw,2.5rem);}
+  h3{font-size:1.375rem;line-height:1.2;}
+  p{max-width:64ch;}
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+
+  /* focus ring: never removed */
+  a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px;}
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-footer a:focus-visible{outline-color:var(--gold);}
+  .call-band a:focus-visible{outline-color:#fff;}
+
+  .shell{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:clamp(20px,4vw,40px);}
+  .section{padding-block:clamp(48px,6.5vw,96px);}
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--ink);color:#fff;
+    padding:12px 20px;border-radius:0 0 10px 0;font-weight:600;
+  }
+  .skip:focus{left:0;}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:0 24px;
+    border:1.5px solid transparent;border-radius:var(--radius-sm);
+    font-family:'Nunito Sans',sans-serif;font-weight:700;font-size:1rem;line-height:1.2;
+    letter-spacing:.005em;cursor:pointer;text-align:center;white-space:nowrap;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex-shrink:0;}
+  .btn-primary{background:var(--berry);color:#fff;box-shadow:var(--shadow-sm);}
+  .btn-primary:hover{background:var(--berry-hover);}
+  .btn-ghost{background:var(--paper);color:var(--ink);border-color:var(--line-strong);}
+  .btn-ghost:hover{background:var(--berry-pale);border-color:var(--berry-hover);}
+  .btn-light{background:#fff;color:var(--ink);box-shadow:var(--shadow-sm);}
+  .btn-light:hover{background:var(--cream);}
+  .btn-outline-light{background:transparent;color:#FFF4F0;border-color:rgba(255,244,240,.55);}
+  .btn-outline-light:hover{background:rgba(255,244,240,.14);border-color:#FFF4F0;}
+  .btn-lg{min-height:58px;padding:0 30px;font-size:1.0625rem;}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,248,244,.97);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:var(--header-h);}
+  .brand{display:flex;align-items:center;gap:12px;min-height:48px;}
+  .brand-mark{width:44px;height:44px;flex-shrink:0;}
+  .brand-text{display:block;font-family:'DM Serif Display',Georgia,serif;font-size:1.25rem;line-height:1.1;color:var(--ink);letter-spacing:-.005em;white-space:nowrap;}
+  .brand-sub{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-top:2px;font-weight:800;}
+
+  .site-nav ul{display:flex;align-items:center;gap:var(--s4);}
+  .site-nav a{
+    display:inline-flex;align-items:center;min-height:48px;
+    font-size:.9375rem;font-weight:700;color:var(--muted);
+    border-bottom:2px solid transparent;transition:color .18s ease,border-color .18s ease;
+  }
+  .site-nav a:hover{color:var(--ink);border-bottom-color:var(--berry);}
+  .header-actions{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+  .header-call{min-height:48px;padding:0 20px;font-size:.9375rem;}
+  .header-call .call-short{display:none;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding-block:clamp(32px,4.5vw,64px) clamp(40px,5vw,72px);
+    background:
+      radial-gradient(56rem 28rem at 90% -14%, rgba(232,176,74,.20), transparent 60%),
+      radial-gradient(40rem 24rem at 0% 110%, rgba(168,42,92,.08), transparent 60%),
+      var(--cream);
+    position:relative;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,4.5vw,64px);align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.76rem;font-weight:800;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--teal);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--berry);flex-shrink:0;}
+  .hero h1{margin-bottom:var(--s3);}
+  .hero-tagline{
+    font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.3;
+    color:var(--berry-text);margin-bottom:var(--s3);max-width:32ch;
+  }
+  .hero .lede{color:var(--muted);font-size:1.0625rem;max-width:48ch;margin-bottom:var(--s5);}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:var(--s4);}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font-size:.9375rem;font-weight:600;color:var(--muted);}
+  .hero-meta li{display:flex;align-items:center;gap:8px;}
+  .hero-meta svg{color:var(--teal);flex-shrink:0;}
+  .hero-meta .star{color:#D98A00;}
+
+  .hero-side{display:grid;gap:var(--s3);}
+  .hero-photo{
+    position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-md);background:var(--paper-2);
+  }
+  .hero-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 45%;}
+  .hero-stamp{
+    position:absolute;left:var(--s3);bottom:var(--s3);
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(42,26,34,.9);color:#FFF4F0;
+    font-weight:700;font-size:.8125rem;letter-spacing:.01em;
+    padding:10px 14px;border-radius:100px;backdrop-filter:blur(4px);
+  }
+  .hero-stamp svg{color:var(--gold);flex-shrink:0;}
+
+  .status-card{
+    background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--green);
+    border-radius:var(--radius-sm);padding:var(--s3) var(--s4);box-shadow:var(--shadow-sm);
+  }
+  .status-card.is-closed{border-left-color:#B07A1E;}
+  .status-kicker{
+    font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  }
+  .status-title{
+    display:flex;align-items:center;gap:8px;margin-top:2px;
+    font-weight:800;font-size:1.125rem;color:var(--green);line-height:1.25;
+  }
+  .status-card.is-closed .status-title{color:var(--closed);}
+  .status-dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex-shrink:0;}
+  .status-card.is-closed .status-dot{background:#B07A1E;}
+  .status-detail{font-size:.9375rem;color:var(--muted);max-width:none;margin-top:2px;}
+
+  /* ---------- facts ribbon ---------- */
+  .facts{background:var(--ink);color:#F3E7E4;padding-block:var(--s5);border-top:4px solid var(--gold);}
+  .facts .shell{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4);}
+  .fact{display:flex;align-items:center;gap:12px;min-width:0;}
+  .fact svg{color:var(--gold);flex-shrink:0;}
+  .fact span{font-weight:700;font-size:1rem;line-height:1.3;color:#FFF4F0;}
+  .fact + .fact{border-left:1px solid rgba(243,231,228,.18);padding-left:var(--s4);}
+
+  /* ---------- section heads ---------- */
+  .sec-head{max-width:44rem;margin-bottom:clamp(28px,3.5vw,48px);}
+  .sec-head h2{margin-bottom:var(--s3);}
+  .sec-head p{color:var(--muted);font-size:1.0625rem;}
+  .sec-head .eyebrow{margin-bottom:var(--s2);}
+
+  /* ---------- what we serve ---------- */
+  .menu{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);align-items:stretch;}
+  .menu-card{
+    display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);
+  }
+  .menu-photo{background:var(--paper-2);}
+  .menu-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;}
+  .menu-photo.cake img{object-position:center 55%;}
+  .menu-photo.panini img{object-position:center 50%;}
+  .menu-photo.soup img{object-position:center 40%;}
+  .menu-body{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2);flex:1;}
+  .menu-kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--berry-text);
+  }
+  .menu-kicker svg{flex-shrink:0;}
+  .menu-body h3{margin-top:-2px;}
+  .menu-body p{color:var(--muted);font-size:1rem;}
+  .menu-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:var(--s3);}
+  .menu-tags li{
+    display:inline-flex;align-items:center;min-height:34px;padding:4px 12px;
+    background:var(--teal-pale);border:1px solid var(--teal-line);border-radius:100px;
+    font-size:.875rem;font-weight:700;color:var(--teal);line-height:1.25;
+  }
+  .menu-cta{
+    display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;
+    margin-top:var(--s5);padding:var(--s4) clamp(20px,3vw,32px);
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);
+  }
+  .menu-cta p{font-weight:700;color:var(--ink);font-size:1.0625rem;max-width:44ch;}
+
+  /* ---------- story ---------- */
+  .story{background:var(--cream);}
+  .story-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .story .sec-head{margin-bottom:var(--s4);}
+  .story p + p{margin-top:var(--s3);}
+  .story-copy p{color:var(--muted);font-size:1.0625rem;}
+  .story-quote{
+    background:var(--ink);color:#FFF4F0;border-radius:var(--radius);
+    padding:clamp(28px,3.2vw,40px);box-shadow:var(--shadow-md);position:relative;overflow:hidden;
+  }
+  .story-quote::after{
+    content:"";position:absolute;right:-46px;top:-46px;width:184px;height:184px;border-radius:50%;
+    border:26px solid rgba(232,176,74,.16);pointer-events:none;
+  }
+  .quote-mark{font-family:'DM Serif Display',Georgia,serif;font-size:3.5rem;line-height:.8;color:var(--gold);margin-bottom:var(--s3);}
+  .story-quote blockquote p{
+    font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.3rem,2.1vw,1.6rem);line-height:1.32;
+    color:#FFF4F0;max-width:none;position:relative;z-index:1;
+  }
+  .story-quote cite{
+    display:block;margin-top:var(--s4);font-style:normal;font-weight:700;font-size:.9375rem;color:#F3D9C9;
+    position:relative;z-index:1;
+  }
+  .story-list{display:grid;gap:var(--s3);margin-top:var(--s4);}
+  .story-list li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;font-size:1.0625rem;color:var(--ink-2);font-weight:600;}
+  .story-list svg{margin-top:4px;color:var(--berry-text);flex-shrink:0;}
+
+  /* ---------- hours ---------- */
+  .hours{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .hours-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .hours-side .sec-head{margin-bottom:var(--s4);}
+  .hours-photo-row{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-bottom:var(--s4);}
+  .hours-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);background:var(--paper);}
+  .hours-photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;}
+  .hours-photo.case img{object-position:center 45%;}
+  .hours-photo.scone img{object-position:center 55%;}
+  .hours-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(24px,2.8vw,36px);box-shadow:var(--shadow-sm);
+  }
+  .hours-card-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;margin-bottom:var(--s3);}
+  .hours-card-head h3{display:flex;align-items:center;gap:10px;font-size:1.35rem;}
+  .hours-card-head svg{color:var(--teal);flex-shrink:0;}
+  .hours-tz{
+    font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);background:var(--paper-2);border:1px solid var(--line);
+    padding:6px 12px;border-radius:100px;
+  }
+  .hours-note-line{
+    display:flex;align-items:center;gap:10px;margin-bottom:var(--s4);
+    padding:var(--s3) var(--s4);background:var(--gold);color:var(--ink);
+    border-radius:var(--radius-sm);font-weight:800;font-size:1.0625rem;line-height:1.3;max-width:none;
+  }
+  .hours-note-line svg{flex-shrink:0;}
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table th,.hours-table td{
+    padding:14px 12px;text-align:left;font-size:1.0625rem;border-top:1px solid var(--line);vertical-align:middle;
+  }
+  .hours-table thead th{
+    border-top:0;padding-top:0;padding-bottom:10px;
+    font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  }
+  .hours-table tbody th{font-weight:700;color:var(--ink-2);width:44%;}
+  .hours-table td{font-weight:700;color:var(--ink);}
+  .hours-table td.is-closed-day{color:var(--muted);font-weight:600;}
+  .hours-table tr.is-today{background:var(--berry-pale);}
+  .hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--ink);font-weight:800;}
+  .hours-table tr.is-today th{border-radius:10px 0 0 10px;}
+  .hours-table tr.is-today td{border-radius:0 10px 10px 0;}
+  .today-tag{
+    display:none;margin-left:8px;vertical-align:middle;
+    background:var(--berry);color:#fff;font-size:.6875rem;font-weight:800;
+    letter-spacing:.04em;padding:2px 8px;border-radius:100px;
+  }
+  .is-today .today-tag{display:inline-block;}
+  .hours-note{margin-top:var(--s4);font-size:.9375rem;color:var(--muted);max-width:none;}
+
+  /* ---------- visit ---------- */
+  .visit{background:var(--cream);}
+  .visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .visit .sec-head{margin-bottom:var(--s5);}
+  .detail-list{display:grid;gap:var(--s4);}
+  .detail{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .detail svg{margin-top:5px;color:var(--teal);flex-shrink:0;}
+  .detail dt{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1px;}
+  .detail dd{font-size:1.0625rem;color:var(--ink);font-weight:500;line-height:1.45;}
+  .detail dd a{
+    color:var(--ink);font-weight:700;
+    text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--berry);
+    display:inline-block;padding-block:10px;margin-block:-10px;overflow-wrap:anywhere;
+  }
+  .detail dd a:hover{color:var(--berry-text);}
+  .detail dd ul{display:grid;gap:2px;margin-top:2px;}
+  .detail dd li{font-size:1rem;color:var(--ink-2);}
+  .visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .social-row{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4);}
+  .social-btn{
+    display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;
+    background:var(--paper);border:1.5px solid var(--line-strong);border-radius:100px;
+    font-weight:700;font-size:.9375rem;color:var(--ink);
+    transition:background-color .18s ease,border-color .18s ease;
+  }
+  .social-btn:hover{background:var(--berry-pale);border-color:var(--berry-hover);}
+  .social-btn svg{color:var(--berry-text);flex-shrink:0;}
+
+  .visit-side{display:grid;gap:var(--s3);}
+  .address-card{
+    background:var(--ink);color:#F3E7E4;border-radius:var(--radius);
+    padding:clamp(28px,3.2vw,40px);box-shadow:var(--shadow-md);position:relative;overflow:hidden;
+  }
+  .address-card::after{
+    content:"";position:absolute;right:-46px;top:-46px;width:184px;height:184px;border-radius:50%;
+    border:26px solid rgba(232,176,74,.16);pointer-events:none;
+  }
+  .address-kicker{
+    font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:var(--s3);
+  }
+  .address-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:var(--s1);}
+  .address-num{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(3.25rem,6.4vw,4.5rem);line-height:.95;color:#fff;letter-spacing:-.01em;}
+  .address-street{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.1;color:#fff;}
+  .address-city{font-size:1.0625rem;color:#E3D0CC;margin-bottom:var(--s5);position:relative;z-index:1;}
+  .address-card .btn-row{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1;}
+  .address-card .btn{flex:1 1 180px;}
+  .visit-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);background:#fff;}
+  .visit-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 62%;}
+
+  /* ---------- call band ---------- */
+  .call-band{background:var(--berry);color:#fff;padding-block:clamp(48px,6vw,80px);}
+  .call-band .shell{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;}
+  .call-band h2{color:#fff;margin-bottom:var(--s2);font-size:clamp(1.75rem,3.2vw,2.375rem);}
+  .call-band p{color:#FFE8EF;font-size:1.0625rem;font-weight:600;max-width:46ch;}
+  .call-band .btn-row{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0;}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:#1D1118;color:#DDCCD1;padding-block:var(--s7) var(--s5);}
+  .footer-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid #38232D;}
+  .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:var(--s3);}
+  .footer-brand span{font-family:'DM Serif Display',Georgia,serif;font-size:1.25rem;color:#fff;}
+  .footer-blurb{font-size:.9375rem;color:#C0A9B1;max-width:38ch;}
+  .footer-col h3{
+    font-family:'Nunito Sans',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:var(--s3);
+  }
+  .footer-col a{display:flex;align-items:center;min-height:44px;font-size:.9375rem;color:#DDCCD1;overflow-wrap:anywhere;}
+  .footer-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px;}
+  .footer-col p{font-size:.9375rem;color:#DDCCD1;padding-block:2px;}
+  .foot-note{
+    margin-top:var(--s5);padding:var(--s4);border:1px solid #38232D;border-radius:var(--radius-sm);
+    background:rgba(255,255,255,.03);font-size:.875rem;line-height:1.6;color:#C0A9B1;max-width:none;
+  }
+  .foot-note strong{color:#F3E7E4;font-weight:700;}
+  .foot-note a{color:#F3E7E4;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding-block:12px;margin-block:-12px;}
+  .foot-note a:hover{color:#fff;}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);padding-top:var(--s4);font-size:.85rem;color:#A9929B;}
+  .footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:#DDCCD1;}
+  .footer-bottom a:hover{color:#fff;text-decoration:underline;}
+
+  /* ---------- mobile call bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:110;gap:10px;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(255,248,244,.98);border-top:1px solid var(--line);
+    backdrop-filter:blur(8px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 14px;font-size:.9375rem;}
+  .mobile-bar .btn-call{flex:1.35;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1040px){
+    .facts .shell{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--s5);}
+    .fact:nth-child(3){border-left:0;padding-left:0;}
+    .footer-top{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .footer-brand-col{grid-column:1 / -1;}
+    .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .menu-card.soup-card{grid-column:1 / -1;flex-direction:row;}
+    .menu-card.soup-card .menu-photo{flex:0 0 44%;}
+    .menu-card.soup-card .menu-photo img{height:100%;aspect-ratio:auto;min-height:280px;}
+  }
+  @media (max-width:940px){
+    .site-nav{display:none;}
+    .hours-grid,.visit-grid,.story-grid{grid-template-columns:1fr;}
+    .hours-photo-row{max-width:560px;}
+    .hours-card,.visit-side,.address-card,.story-quote{max-width:640px;}
+  }
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-side{max-width:600px;}
+  }
+  @media (max-width:720px){
+    :root{--header-h:68px;}
+    body{padding-bottom:96px;}
+    .mobile-bar{display:flex;}
+    .brand-mark{width:40px;height:40px;}
+    .call-band .shell{flex-direction:column;align-items:flex-start;}
+    .call-band .btn-row{width:100%;}
+    .call-band .btn{flex:1;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+    .menu-card.soup-card{flex-direction:column;}
+    .menu-card.soup-card .menu-photo{flex:auto;}
+    .menu-card.soup-card .menu-photo img{aspect-ratio:16/10;min-height:0;}
+  }
+  @media (max-width:620px){
+    .header-inner{gap:10px;}
+    .brand{gap:10px;min-width:0;}
+    .brand-text{white-space:normal;font-size:1.0625rem;line-height:1.08;}
+    .header-call .call-num{display:none;}
+    .header-call .call-short{display:inline;}
+    .header-call{padding:0 16px;}
+    .menu-grid{grid-template-columns:1fr;}
+    .menu-cta{flex-direction:column;align-items:stretch;}
+    .menu-cta .btn{width:100%;}
+  }
+  @media (max-width:560px){
+    body{font-size:1rem;}
+    .hero-actions .btn{width:100%;font-size:.9688rem;padding:0 18px;}
+    .hero-meta{gap:6px 14px;}
+    .facts .shell{grid-template-columns:1fr;gap:var(--s3);}
+    .fact + .fact{border-left:0;padding-left:0;border-top:1px solid rgba(243,231,228,.18);padding-top:var(--s3);}
+    .address-card .btn{flex:1 1 100%;}
+    .hours-table th,.hours-table td{padding:13px 8px;font-size:1rem;}
+    .hours-table tbody th{width:40%;}
+    .hours-photo-row{gap:12px;}
+    .visit-actions .btn{width:100%;font-size:.9688rem;padding:0 16px;}
+    .call-band .btn-row{flex-direction:column;}
+    .call-band .btn{width:100%;font-size:.9688rem;padding:0 16px;}
+    .footer-top{grid-template-columns:1fr;}
+    .footer-brand-col{grid-column:auto;}
+  }
+  @media (max-width:400px){
+    .brand-text{font-size:1.0625rem;}
+    .hero-stamp{font-size:.75rem;padding:8px 12px;left:var(--s2);bottom:var(--s2);}
+    .mobile-bar{gap:8px;padding-inline:12px;}
+    .mobile-bar .btn{padding:0 8px;font-size:.8125rem;gap:6px;}
+    .mobile-bar .btn svg{width:15px;height:15px;}
+    .mobile-bar .btn-call{flex:1.2;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#top" aria-label="Cuppa Cake Café, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="12" fill="#2A1A22"/>
+        <g stroke="#F2B6C9" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 24h18v4a5 5 0 0 1-5 5h-8a5 5 0 0 1-5-5z"/>
+          <path d="M13 24c0-5 4-8 9-8s9 3 9 8"/>
+          <path d="M22 16c0-2 1-3 2.5-3"/>
+        </g>
+      </svg>
+      <span>
+        <span class="brand-text">Cuppa Cake Café</span>
+        <span class="brand-sub">Scranton, PA</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#menu">What we serve</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary header-call" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span class="call-num">Call (570) 871-4352</span>
+        <span class="call-short">Call</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="shell hero-grid">
+      <div>
+        <p class="eyebrow">Cupcakery and café in Green Ridge</p>
+        <h1 id="hero-title">Cuppa Cake Café</h1>
+        <p class="hero-tagline">Cupcakes, scratch soups and made-to-order lunch in Scranton.</p>
+        <p class="lede">A cupcakery café at 701 E Market St in Scranton, PA. Cupcakes baked in house, soups made daily and sandwiches made fresh to order since 2013.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (570) 871-4352
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#menu">See what we serve</a>
+        </div>
+        <ul class="hero-meta" aria-label="At a glance">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            701 E Market St, Scranton
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Tue to Sat, 8 AM to 2 PM
+          </li>
+          <li>
+            <svg class="star" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+            4.8 stars on Google (149 reviews)
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-side">
+        <figure class="hero-photo">
+          <img src="assets/hero-cupcakes.jpg" width="1600" height="1067" alt="A tray of cupcakes with white frosting, blueberries and chocolate drizzle on a bakery counter. Demo photo from Pexels, not a photo of the café." fetchpriority="high">
+          <figcaption class="hero-stamp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Tue to Sat, 8:00 AM to 2:00 PM
+          </figcaption>
+        </figure>
+
+        <div class="status-card" id="statusCard">
+          <p class="status-kicker">Right now</p>
+          <p class="status-title"><span class="status-dot" aria-hidden="true"></span><span id="statusText">Open Tuesday to Saturday, 8 AM to 2 PM</span></p>
+          <p class="status-detail" id="statusDetail">701 E Market St, Scranton, PA.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts on-dark" aria-label="The café at a glance">
+    <div class="shell">
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3c3.5 2.5 5.5 5 5.5 8a5.5 5.5 0 0 1-11 0c0-3 2-5.5 5.5-8z"/><path d="M8.5 19h7"/><path d="M10 22h4"/></svg>
+        <span>Cupcakery and café since 2013</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16a8 8 0 0 1-16 0z"/><path d="M9 8c0-1.5 1-2 1-3.5M14 8c0-1.5 1-2 1-3.5"/></svg>
+        <span>Homemade soups every day</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 14c1.5-5 5-8 9-8s7.5 3 9 8c0 2-1.5 3-3.5 3h-11C4.5 17 3 16 3 14z"/><path d="M6.5 20h11"/></svg>
+        <span>Boar&rsquo;s Head meats, made to order</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        <span>4.8 stars from 149 Google reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section menu" id="menu" aria-labelledby="menu-title">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">What we serve</p>
+        <h2 id="menu-title">Cupcakes, soups and lunch made fresh.</h2>
+        <p>Nothing is premade. Everything is made to order, with a new cupcake list and lunch specials each week.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <figure class="menu-photo cake">
+            <img src="assets/cupcakes.jpg" width="900" height="1350" alt="Strawberry cupcakes with pink frosting and fresh berries on a white cake stand. Demo photo from Pexels, not a photo of the café." loading="lazy">
+          </figure>
+          <div class="menu-body">
+            <p class="menu-kicker">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3c3.5 2.5 5.5 5 5.5 8a5.5 5.5 0 0 1-11 0c0-3 2-5.5 5.5-8z"/><path d="M8.5 19h7"/><path d="M10 22h4"/></svg>
+              Cupcakes and sweets
+            </p>
+            <h3>A new cupcake list every week.</h3>
+            <p>The bakery case is full of cupcakes, brownies, biscotti, scones and cookies. Cupcake flavors change every week, and popular ones sell out early.</p>
+            <ul class="menu-tags" aria-label="Cupcakes and sweets">
+              <li>Cupcakes of the week</li>
+              <li>Brownies</li>
+              <li>Biscotti</li>
+              <li>Scones</li>
+              <li>Cookies</li>
+              <li>Yogurt parfaits</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <figure class="menu-photo panini">
+            <img src="assets/panini.jpg" width="900" height="1349" alt="A toasted panini cut in half on a white plate, with parsley on top. Demo photo from Pexels, not a photo of the café." loading="lazy">
+          </figure>
+          <div class="menu-body">
+            <p class="menu-kicker">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 14c1.5-5 5-8 9-8s7.5 3 9 8c0 2-1.5 3-3.5 3h-11C4.5 17 3 16 3 14z"/><path d="M6.5 20h11"/></svg>
+              Sandwiches and paninis
+            </p>
+            <h3>Made to order with Boar&rsquo;s Head meats.</h3>
+            <p>The Reuben is the number one sandwich. Paninis, wraps and salads are made fresh to order, and the Thanksgiving Day Panini comes back as a special.</p>
+            <ul class="menu-tags" aria-label="Sandwiches and paninis">
+              <li>Reuben</li>
+              <li>Paninis</li>
+              <li>Wraps</li>
+              <li>Salads</li>
+              <li>Thanksgiving Day Panini</li>
+              <li>Bagels</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="menu-card soup-card">
+          <figure class="menu-photo soup">
+            <img src="assets/soup.jpg" width="900" height="1349" alt="A bowl of homemade soup with fresh herbs, served with a slice of bread on a wooden board. Demo photo from Pexels, not a photo of the café." loading="lazy">
+          </figure>
+          <div class="menu-body">
+            <p class="menu-kicker">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16a8 8 0 0 1-16 0z"/><path d="M9 8c0-1.5 1-2 1-3.5M14 8c0-1.5 1-2 1-3.5"/></svg>
+              Soups and lunch
+            </p>
+            <h3>Homemade soups every day.</h3>
+            <p>Soups are made in house daily. Regulars come back for the chicken pastina and the tomato orzo with grilled cheese croutons. Lunch specials change each week.</p>
+            <ul class="menu-tags" aria-label="Soups and lunch">
+              <li>Chicken pastina</li>
+              <li>Tomato orzo with grilled cheese croutons</li>
+              <li>Homemade chili</li>
+              <li>Lunch specials</li>
+              <li>Coffee and tea</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-cta">
+        <p>Want to know this week&rsquo;s cupcakes and soups? Call the café.</p>
+        <a class="btn btn-primary btn-lg" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (570) 871-4352
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story" id="story" aria-labelledby="story-title">
+    <div class="shell story-grid">
+      <div class="story-copy">
+        <div class="sec-head">
+          <p class="eyebrow">Our story</p>
+          <h2 id="story-title">A family café on the corner since 2013.</h2>
+        </div>
+        <p>Cuppa Cake Café opened in October 2013 in Scranton&rsquo;s Green Ridge Corners. Owners Denise Cosgrove and Jackie Kromko built the café with family and filled the menu with family recipes.</p>
+        <p>The plan started with cupcakes and baked goods. Lunch came next, made from scratch every day. Everything is made to order, so a busy lunch can take a few extra minutes.</p>
+        <ul class="story-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+            Open in Green Ridge Corners since October 2013
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+            Family recipes, made from scratch daily
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+            Dine in, takeout and curbside pickup
+          </li>
+        </ul>
+      </div>
+
+      <div class="story-quote on-dark">
+        <p class="quote-mark" aria-hidden="true">&ldquo;</p>
+        <blockquote>
+          <p>What a wonderfully welcoming place. Cozy and bright with the most delicious food. Do not miss their homemade tomato soup with grilled cheese croutons.</p>
+        </blockquote>
+        <cite>D. Bell, 5-star Google review</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hours" id="hours" aria-labelledby="hours-title">
+    <div class="shell hours-grid">
+      <div class="hours-side">
+        <div class="sec-head">
+          <p class="eyebrow">Hours</p>
+          <h2 id="hours-title">Open Tuesday to Saturday, 8 AM to 2 PM.</h2>
+          <p>Cuppa Cake Café is open five days a week. Stop in for breakfast or lunch, and come early for cupcakes.</p>
+        </div>
+        <div class="hours-photo-row">
+          <figure class="hours-photo case">
+            <img src="assets/pastry-case.jpg" width="900" height="1200" alt="A full bakery counter with trays of pastries, scones and cookies with small chalk labels. Demo photo from Pexels, not a photo of the café." loading="lazy">
+          </figure>
+          <figure class="hours-photo scone">
+            <img src="assets/scone.jpg" width="900" height="600" alt="A homemade scone with raisins on a white plate beside a small jar of jam. Demo photo from Pexels, not a photo of the café." loading="lazy">
+          </figure>
+        </div>
+        <a class="btn btn-primary" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (570) 871-4352
+        </a>
+      </div>
+
+      <div class="hours-card">
+        <div class="hours-card-head">
+          <h3>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Café hours
+          </h3>
+          <span class="hours-tz">Scranton, PA time</span>
+        </div>
+        <p class="hours-note-line">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Open Tuesday to Saturday, 8:00 AM to 2:00 PM. Closed Sunday and Monday.
+        </p>
+        <table class="hours-table">
+          <caption class="sr-only">Cuppa Cake Café hours</caption>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+          </thead>
+          <tbody>
+            <tr data-day="0"><th scope="row">Sunday</th><td class="is-closed-day">Closed <span class="today-tag">Today</span></td></tr>
+            <tr data-day="1"><th scope="row">Monday</th><td class="is-closed-day">Closed <span class="today-tag">Today</span></td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>8 am to 2 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>8 am to 2 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>8 am to 2 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>8 am to 2 pm <span class="today-tag">Today</span></td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>8 am to 2 pm <span class="today-tag">Today</span></td></tr>
+          </tbody>
+        </table>
+        <p class="hours-note">Hours can change on holidays. Call ahead to confirm.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit" aria-labelledby="visit-title">
+    <div class="shell visit-grid">
+      <div>
+        <div class="sec-head">
+          <p class="eyebrow">Visit</p>
+          <h2 id="visit-title">Find the café in Green Ridge.</h2>
+          <p>Cuppa Cake Café is at 701 E Market St in Scranton, PA 18509. Call ahead, or get directions and come in.</p>
+        </div>
+
+        <dl class="detail-list">
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <dt>Address</dt>
+              <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Cuppa%20Cake%20Cafe%2C%20701%20E%20Market%20St%2C%20Scranton%2C%20PA%2018509" target="_blank" rel="noopener">701 E Market St, Scranton, PA 18509</a></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+15708714352">(570) 871-4352</a></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:cuppacakecafe@gmail.com">cuppacakecafe@gmail.com</a></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div>
+              <dt>Hours</dt>
+              <dd>Tuesday to Saturday, 8:00 AM to 2:00 PM.<br>Closed Sunday and Monday.</dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4.5" r="2"/><path d="M5 9h14"/><path d="M12 9v5"/><path d="M12 14l4 7"/><path d="M12 14l-3 4"/><circle cx="17.5" cy="19.5" r="1.6"/></svg>
+            <div>
+              <dt>Accessibility</dt>
+              <dd>
+                <ul>
+                  <li>Wheelchair accessible entrance</li>
+                  <li>Wheelchair accessible parking</li>
+                  <li>Wheelchair accessible restroom</li>
+                  <li>Wheelchair accessible seating</li>
+                </ul>
+              </dd>
+            </div>
+          </div>
+        </dl>
+
+        <div class="visit-actions">
+          <a class="btn btn-primary" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (570) 871-4352
+          </a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cuppa%20Cake%20Cafe%2C%20701%20E%20Market%20St%2C%20Scranton%2C%20PA%2018509" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+            Get directions
+          </a>
+        </div>
+
+        <div class="social-row">
+          <a class="social-btn" href="https://www.facebook.com/cuppacakecafe" target="_blank" rel="noopener" aria-label="Cuppa Cake Café on Facebook (opens in a new tab)">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.6 0-4.3 1.6-4.3 4.4v2.1H7.5v3.3h2.7V22h3.8v-10.2h2.9l.5-3.3H14z"/></svg>
+            Facebook
+          </a>
+          <a class="social-btn" href="https://www.instagram.com/cuppa_cakecafe25" target="_blank" rel="noopener" aria-label="Cuppa Cake Café on Instagram (opens in a new tab)">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-side">
+        <div class="address-card on-dark">
+          <p class="address-kicker">Address</p>
+          <p class="address-line"><span class="address-num">701</span><span class="address-street">E Market St</span></p>
+          <p class="address-city">Scranton, PA 18509</p>
+          <div class="btn-row">
+            <a class="btn btn-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cuppa%20Cake%20Cafe%2C%20701%20E%20Market%20St%2C%20Scranton%2C%20PA%2018509" target="_blank" rel="noopener" aria-label="Get directions to 701 E Market St, Scranton, PA 18509 (opens in a new tab)">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+              Get directions
+            </a>
+            <a class="btn btn-outline-light" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call (570) 871-4352
+            </a>
+          </div>
+        </div>
+        <figure class="visit-photo">
+          <img src="assets/cafe-room.jpg" width="1000" height="1500" alt="A cozy café room with wooden tables, shelves and a patterned tile floor. Demo photo from Pexels, not a photo of the café." loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="call-band" aria-labelledby="call-title">
+    <div class="shell">
+      <div>
+        <h2 id="call-title">Come in for cupcakes, soup or lunch.</h2>
+        <p>Cuppa Cake Café, 701 E Market St, Scranton, PA. Open Tuesday to Saturday, 8:00 AM to 2:00 PM.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-light btn-lg" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (570) 871-4352
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="shell">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="12" fill="#E8B04A"/>
+            <g stroke="#2A1A22" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 24h18v4a5 5 0 0 1-5 5h-8a5 5 0 0 1-5-5z"/>
+              <path d="M13 24c0-5 4-8 9-8s9 3 9 8"/>
+              <path d="M22 16c0-2 1-3 2.5-3"/>
+            </g>
+          </svg>
+          <span>Cuppa Cake Café</span>
+        </div>
+        <p class="footer-blurb">Cupcakery and café in Green Ridge Corners, Scranton, PA. Weekly cupcake flavors, scratch soups, paninis and lunch made to order since 2013.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="tel:+15708714352">(570) 871-4352</a>
+        <a href="mailto:cuppacakecafe@gmail.com">cuppacakecafe@gmail.com</a>
+        <a href="https://www.facebook.com/cuppacakecafe" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/cuppa_cakecafe25" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Cuppa%20Cake%20Cafe%2C%20701%20E%20Market%20St%2C%20Scranton%2C%20PA%2018509" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="footer-col">
+        <h3>Address and hours</h3>
+        <p>701 E Market St<br>Scranton, PA 18509</p>
+        <p>Tuesday to Saturday<br>8:00 AM to 2:00 PM</p>
+        <p>Closed Sunday and Monday</p>
+      </div>
+    </div>
+
+    <p class="foot-note">
+      <strong>About this demo.</strong> The phone number, address, hours and Google rating shown here come from the business&rsquo;s public listings and its Google Business Profile. Demo photos are stock images from Pexels and are not photos of this business. Demo site prepared by <a href="https://modularitynet.com/" target="_blank" rel="noopener">Modularity Networks</a>.
+    </p>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Cuppa Cake Café. Demo site.</span>
+      <a href="https://modularitynet.com/" target="_blank" rel="noopener">modularitynet.com</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary btn-call" href="tel:+15708714352" aria-label="Call Cuppa Cake Café on (570) 871-4352">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call (570) 871-4352
+  </a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cuppa%20Cake%20Cafe%2C%20701%20E%20Market%20St%2C%20Scranton%2C%20PA%2018509" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+    Directions
+  </a>
+</nav>
+
+<script>
+  (function () {
+    var card = document.getElementById('statusCard');
+    var txt = document.getElementById('statusText');
+    var det = document.getElementById('statusDetail');
+    if (!card || !txt || !det) return;
+
+    // Open Tuesday to Saturday, 8:00 AM to 2:00 PM Eastern. Closed Sunday and Monday.
+    var OPEN_MIN = 8 * 60;
+    var CLOSE_MIN = 14 * 60;
+    var OPEN_DAYS = { 2: true, 3: true, 4: true, 5: true, 6: true };
+    var DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+    function getNow() {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        weekday: 'short',
+        hour: 'numeric',
+        minute: 'numeric',
+        hourCycle: 'h23'
+      }).formatToParts(new Date());
+      var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+      var day = null, h = 0, m = 0;
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        if (p.type === 'weekday' && dayMap[p.value] !== undefined) day = dayMap[p.value];
+        if (p.type === 'hour') h = parseInt(p.value, 10);
+        if (p.type === 'minute') m = parseInt(p.value, 10);
+      }
+      if (day === null || isNaN(h) || isNaN(m)) return null;
+      return { day: day, min: h * 60 + m };
+    }
+
+    function nextOpenDay(fromDay) {
+      for (var i = 1; i <= 7; i++) {
+        var d = (fromDay + i) % 7;
+        if (OPEN_DAYS[d]) return d;
+      }
+      return 2;
+    }
+
+    try {
+      var now = getNow();
+      if (!now) throw new Error('Time not available');
+
+      var rows = document.querySelectorAll('.hours-table tr[data-day]');
+      for (var r = 0; r < rows.length; r++) {
+        if (parseInt(rows[r].getAttribute('data-day'), 10) === now.day) {
+          rows[r].classList.add('is-today');
+        }
+      }
+
+      var openToday = !!OPEN_DAYS[now.day];
+      var isOpen = openToday && now.min >= OPEN_MIN && now.min < CLOSE_MIN;
+      var detail;
+      if (isOpen) {
+        detail = 'Closes at 2 pm today. 701 E Market St, Scranton, PA.';
+      } else if (openToday && now.min < OPEN_MIN) {
+        detail = 'Opens today at 8 am. 701 E Market St, Scranton, PA.';
+      } else {
+        var nd = nextOpenDay(now.day);
+        var when = (nd === (now.day + 1) % 7) ? 'tomorrow' : 'on ' + DAY_NAMES[nd];
+        detail = 'Opens ' + when + ' at 8 am. 701 E Market St, Scranton, PA.';
+      }
+
+      card.classList.toggle('is-closed', !isOpen);
+      txt.textContent = isOpen ? 'Open now' : 'Closed now';
+      det.textContent = detail;
+    } catch (e) {
+      // Keep the static fallback text in the card.
+    }
+  })();
+</script>
+</body>
+</html>

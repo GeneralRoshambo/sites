@@ -1716,5 +1716,13 @@
     "category": "Martial Arts School",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "cuppa-cake-cafe-scranton",
+    "name": "Cuppa Cake Café",
+    "location": "Green Ridge, Scranton, PA",
+    "category": "Cupcakery & Café",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]
