@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<!-- © 2027 Modularity Networks (modularitynet.com). Demo site prepared for Alla's Tailoring. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Seamstress measuring a client at a dress form (hero): Pavel Danilyuk, photo 6461077.
+     Seamstress measuring a wedding dress on a mannequin: Anna Tarazevich, photo 6358796.
+     Tailor measuring a client in a vest (suits): Tima Miroshnichenko, photo 6764997.
+     Seamstress cutting black fabric at a work table: Pavel Danilyuk, photo 6461121.
+     Dressmaker sewing fabric on a sewing machine: Pavel Danilyuk, photo 6461159.
+     Tailor measuring a client's chest: Tima Miroshnichenko, photo 6766234.
+     Tailor sewing on a sewing machine: Anna Shvets, photo 5830692.
+     Hands holding a measuring tape by a sewing machine (about): Michael Burrows, photo 7147680. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1D2B2A">
+<title>Alla's Tailoring | Alterations and Tailoring in Scranton, PA</title>
+<meta name="description" content="Alla's Tailoring at 608 Spruce St, Scranton, PA. Clothing alterations for women, men and children. Bridal gowns, suits, uniforms and hems. Walk-ins Tuesday to Friday, 9 AM to 5 PM. Call (570) 342-7117.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%231D2B2A'/%3E%3Cpath d='M14 31 L28 12' stroke='%23EAD9B5' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='30' cy='10' r='2.4' fill='none' stroke='%23EAD9B5' stroke-width='2'/%3E%3Cpath d='M9 20 H12 M9 24 H11 M9 28 H12' stroke='%23B4522A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --ink:#1D2B2A;
+    --ink-deep:#12201F;
+    --ink-soft:#2E4341;
+    --paper:#FAF5EC;
+    --paper-2:#F1E7D7;
+    --white:#FFFFFF;
+    --text:#252E2C;
+    --muted:#5A6561;
+    --line:#E3D8C6;
+    --line-dark:rgba(234,217,181,.22);
+    --gold:#EAD9B5;
+    --gold-bright:#F8ECCF;
+    --gold-ink:#8F4520;
+    --cream-soft:#D6DFDA;
+    --cream-faint:#9FB0AA;
+    --cta:#B4522A;
+    --cta-hover:#97401F;
+    --focus:#8F4520;
+    --focus-dark:#F8ECCF;
+
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:12px;
+    --radius-lg:20px;
+    --header-h:76px;
+
+    --font-body:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Lora',Georgia,'Times New Roman',serif;
+
+    --fs-hero:clamp(2.5rem,5.2vw,4rem);
+    --fs-h2:clamp(1.9rem,3.4vw,2.7rem);
+    --fs-h3:1.28rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.35vw,1.1875rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.75rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust:100%;
+  }
+  body{
+    background:var(--paper);
+    color:var(--text);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+  p{max-width:66ch;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:700;
+    line-height:1.12;
+    letter-spacing:-.01em;
+    color:var(--ink);
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:1.06;}
+  h2{font-size:var(--fs-h2);}
+  h3{font-size:var(--fs-h3);line-height:1.28;font-weight:600;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--focus);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-foot a:focus-visible,.mobile-bar a:focus-visible,
+  .on-ink a:focus-visible,.on-ink button:focus-visible{outline-color:var(--focus-dark);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--gold);color:var(--ink-deep);font-weight:700;
+    padding:14px 20px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin-inline:auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+  .section{padding-block:clamp(48px,7vw,96px);}
+
+  .on-paper{background:var(--paper);color:var(--text);}
+  .on-white{background:var(--white);color:var(--text);}
+  .on-cream{background:var(--paper-2);color:var(--text);}
+  .on-dark{background:var(--ink);color:#EEF3F0;}
+  .on-ink{background:var(--ink-deep);color:#EEF3F0;}
+  .on-dark h2,.on-dark h3,.on-ink h2,.on-ink h3{color:var(--white);}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:var(--fs-eyebrow);font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold-ink);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{
+    content:"";width:26px;height:0;flex:none;
+    border-top:3px dashed currentColor;
+  }
+  .on-dark .eyebrow,.on-ink .eyebrow{color:var(--gold);}
+
+  .section-head{max-width:720px;margin-bottom:clamp(32px,4vw,48px);}
+  .section-head p{color:var(--muted);margin-top:var(--s3);font-size:var(--fs-lead);line-height:1.6;}
+  .on-dark .section-head p,.on-ink .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+    min-height:52px;padding:0 var(--s4);
+    border:1.5px solid transparent;border-radius:999px;
+    font-family:var(--font-body);font-weight:600;font-size:1rem;
+    letter-spacing:.01em;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-lg{min-height:56px;padding:0 var(--s5);font-size:1.0625rem;}
+  .btn-primary{background:var(--cta);color:var(--white);border-color:var(--cta);}
+  .btn-primary:hover{background:var(--cta-hover);border-color:var(--cta-hover);}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--white);}
+  .btn-line{background:transparent;color:var(--ink);border-color:rgba(29,43,42,.4);}
+  .btn-line:hover{background:var(--paper-2);border-color:var(--ink);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:var(--ink-deep);
+    border-bottom:1px solid var(--line-dark);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s3);min-height:var(--header-h);
+  }
+  .brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--white);}
+  .brand-mark{width:42px;height:42px;flex:none;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.05;}
+  .brand-name{
+    font-family:var(--font-head);font-weight:700;font-size:1.28rem;
+    color:var(--white);letter-spacing:-.01em;
+  }
+  .brand-sub{
+    margin-top:4px;font-size:.64rem;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
+  }
+  .nav-links ul{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 12px;border-radius:8px;
+    font-weight:500;font-size:.95rem;color:#CDDAD5;text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--white);background:rgba(255,255,255,.1);}
+  .head-call{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:48px;padding:0 18px;border-radius:999px;
+    background:var(--gold);color:var(--ink-deep);
+    font-weight:600;font-size:1rem;text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .head-call:hover{background:var(--gold-bright);}
+  .nav-toggle{
+    display:none;align-items:center;justify-content:center;
+    width:48px;height:48px;background:transparent;
+    border:1.5px solid rgba(255,255,255,.4);border-radius:var(--radius);
+    cursor:pointer;
+  }
+  .nav-toggle-bars{display:block;width:20px;height:14px;position:relative;}
+  .nav-toggle-bars span{position:absolute;left:0;width:20px;height:2.5px;background:var(--white);border-radius:2px;transition:transform .2s ease,opacity .2s ease;}
+  .nav-toggle-bars span:nth-child(1){top:0;}
+  .nav-toggle-bars span:nth-child(2){top:6px;}
+  .nav-toggle-bars span:nth-child(3){top:12px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:var(--ink);
+    color:#EEF3F0;
+  }
+  .hero::before{
+    content:"";position:absolute;left:0;right:0;top:0;height:5px;
+    background-image:repeating-linear-gradient(90deg,var(--cta) 0 18px,transparent 18px 30px);
+    opacity:.9;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:radial-gradient(circle at 22px 22px,rgba(234,217,181,.10) 2.5px,transparent 3px);
+    background-size:44px 44px;
+  }
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+    padding-block:clamp(56px,7vw,96px);
+  }
+  .hero h1{color:var(--white);margin-bottom:var(--s4);max-width:13ch;}
+  .hero-lead{font-size:var(--fs-lead);color:var(--cream-soft);max-width:48ch;line-height:1.6;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .hero-points{
+    display:flex;flex-wrap:wrap;gap:8px 24px;
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px dashed var(--line-dark);
+    font-size:.94rem;color:#E4ECE8;
+  }
+  .hero-points li{display:inline-flex;align-items:center;gap:8px;}
+  .hero-points svg{color:var(--gold);flex:none;}
+
+  .hero-media{position:relative;}
+  .hero-photo{
+    border-radius:var(--radius-lg);overflow:hidden;
+    border:1px solid rgba(234,217,181,.22);
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.75);
+    aspect-ratio:4/3.1;
+    background:var(--ink-deep);
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%;}
+  .hero-badge{
+    position:absolute;left:clamp(-12px,-1vw,0px);bottom:-24px;
+    display:flex;align-items:center;gap:12px;
+    background:var(--paper);color:var(--ink);
+    border-left:4px solid var(--cta);
+    padding:14px 18px;border-radius:0 var(--radius) var(--radius) 0;
+    box-shadow:0 16px 36px -18px rgba(0,0,0,.55);
+    max-width:calc(100% - 16px);
+  }
+  .hero-badge svg{color:var(--cta);flex:none;}
+  .hero-badge strong{display:block;font-size:.95rem;line-height:1.25;color:var(--ink);}
+  .hero-badge span{display:block;font-size:.8rem;color:var(--muted);}
+
+  /* ---------- trust strip ---------- */
+  .facts{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .facts-row{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:var(--s4);padding-block:var(--s5);
+  }
+  .fact{display:flex;flex-direction:column;gap:3px;border-left:3px solid var(--cta);padding-left:var(--s3);}
+  .fact strong{font-family:var(--font-head);font-weight:700;font-size:1.08rem;color:var(--ink);line-height:1.3;}
+  .fact span{font-size:.93rem;color:var(--muted);line-height:1.45;}
+
+  /* ---------- services ---------- */
+  .service-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s4);
+  }
+  .service{
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius-lg);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .service:hover{border-color:#C9B79E;transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(29,43,42,.45);}
+  .service-media{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);}
+  .service-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+  .service:hover .service-media img{transform:scale(1.03);}
+  .service-body{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2);flex:1;}
+  .service p{color:var(--muted);font-size:1rem;}
+  .service-tag{
+    align-self:flex-start;margin-top:auto;padding-top:var(--s2);
+    font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--gold-ink);
+  }
+  .services-note{margin-top:var(--s5);color:var(--muted);font-size:.96rem;}
+  .services-note a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;}
+  .services-note a:hover{color:var(--ink);}
+  .photo-note{margin-top:var(--s2);font-size:.875rem;color:var(--muted);}
+
+  /* ---------- call band ---------- */
+  .call-band{
+    background:var(--gold);color:var(--ink-deep);
+    padding-block:clamp(32px,4vw,48px);
+    position:relative;
+  }
+  .call-band::before{
+    content:"";position:absolute;left:0;right:0;top:0;height:0;
+    border-top:3px dashed rgba(29,43,42,.35);
+  }
+  .call-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;}
+  .call-band h2{color:var(--ink-deep);font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:6px;}
+  .call-band p{font-size:1rem;max-width:52ch;color:#3C4A46;}
+  .call-band-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .call-band .btn-dark{background:var(--ink-deep);color:var(--white);border-color:var(--ink-deep);}
+  .call-band .btn-dark:hover{background:var(--ink);border-color:var(--ink);}
+  .call-band .btn-line{border-color:rgba(18,32,31,.55);color:var(--ink-deep);}
+  .call-band .btn-line:hover{background:rgba(18,32,31,.1);}
+
+  /* ---------- about ---------- */
+  .about-grid{
+    display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .about-photo{
+    border-radius:var(--radius-lg);overflow:hidden;
+    border:1px solid var(--line);background:var(--paper-2);
+    box-shadow:0 24px 50px -34px rgba(29,43,42,.5);
+    aspect-ratio:4/4.4;
+  }
+  .about-photo img{width:100%;height:100%;object-fit:cover;}
+  .about-copy h2{margin-bottom:var(--s3);}
+  .about-copy p{color:var(--muted);margin-bottom:var(--s3);}
+  .quote{
+    margin-top:var(--s4);padding:20px 22px;background:var(--paper);
+    border-left:4px solid var(--cta);border-radius:0 var(--radius) var(--radius) 0;
+    font-family:var(--font-head);font-size:1.12rem;line-height:1.55;color:var(--ink);
+  }
+  .quote footer{margin-top:8px;font-family:var(--font-body);font-size:.88rem;color:var(--muted);font-weight:600;}
+  .about-list{display:grid;gap:10px;margin-top:var(--s4);}
+  .about-list li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:1rem;color:var(--text);}
+  .about-list svg{color:var(--cta);margin-top:4px;}
+
+  /* ---------- reviews ---------- */
+  .review-grid{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:var(--s4);
+  }
+  .review{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:var(--s4);display:flex;flex-direction:column;gap:var(--s3);
+  }
+  .stars{display:flex;gap:3px;color:var(--cta);}
+  .stars svg{width:16px;height:16px;}
+  .review blockquote{font-size:1.03rem;color:var(--text);line-height:1.6;flex:1;}
+  .review cite{font-style:normal;font-size:.86rem;font-weight:600;color:var(--muted);}
+  .rating-row{
+    display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;
+    margin-top:var(--s5);padding:var(--s4);
+    background:var(--ink);color:#E4ECE8;border-radius:var(--radius-lg);
+  }
+  .rating-row strong{font-family:var(--font-head);font-size:1.6rem;color:var(--gold);line-height:1;}
+  .rating-row span{font-size:.98rem;color:var(--cream-soft);}
+
+  /* ---------- contact ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .contact-grid h2{margin-bottom:var(--s3);}
+  .contact-grid .contact-lead{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .contact-info{display:grid;gap:var(--s4);}
+  .contact-row{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .contact-row svg{color:var(--gold);margin-top:3px;}
+  .contact-row dt{
+    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cream-faint);margin-bottom:2px;
+  }
+  .contact-row dd{font-size:1.0625rem;color:var(--white);font-weight:500;}
+  .contact-row dd a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--gold);font-weight:600;text-decoration:underline;
+    text-decoration-thickness:1.5px;text-underline-offset:3px;
+    overflow-wrap:anywhere;
+  }
+  .contact-row dd a:hover{color:var(--gold-bright);}
+  .contact-row dd small{display:block;font-size:.9rem;color:var(--cream-faint);font-weight:400;margin-top:2px;}
+
+  /* ---------- location ---------- */
+  .loc-grid{
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,64px);align-items:start;
+  }
+  .loc-grid h2{margin-bottom:var(--s3);}
+  .loc-grid p{color:var(--muted);margin-bottom:var(--s4);}
+  .loc-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .loc-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:clamp(24px,3vw,32px);
+  }
+  .loc-card h3{margin-bottom:var(--s3);}
+  .loc-card address{font-style:normal;font-size:1.125rem;line-height:1.55;color:var(--text);font-weight:600;margin-bottom:var(--s4);}
+  .loc-card address a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--gold-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;
+  }
+  .loc-card address a:hover{color:var(--ink);}
+  .hours-table{width:100%;border-collapse:collapse;border-top:1px solid var(--line);}
+  .hours-table th,.hours-table td{
+    text-align:left;padding:9px 0;font-size:.97rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hours-table th{color:var(--muted);font-weight:600;width:46%;}
+  .hours-table td{color:var(--text);font-weight:600;}
+  .hours-table tr:last-child th,.hours-table tr:last-child td{border-bottom:none;}
+  .loc-list{margin-top:var(--s3);display:grid;gap:var(--s2);}
+  .loc-list div{display:flex;justify-content:space-between;gap:var(--s3);font-size:.97rem;flex-wrap:wrap;}
+  .loc-list dt{color:var(--muted);font-weight:600;}
+  .loc-list dd{color:var(--text);font-weight:600;}
+  .loc-list dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+  .loc-list dd a:hover{color:var(--ink);}
+
+  /* ---------- closing ---------- */
+  .closing{
+    background:var(--ink-deep);color:#EEF3F0;
+    border-top:4px solid var(--cta);
+    padding-block:clamp(56px,7vw,96px);
+    text-align:center;
+  }
+  .closing .wrap{display:flex;flex-direction:column;align-items:center;}
+  .closing h2{color:var(--white);max-width:18ch;margin-bottom:var(--s3);}
+  .closing p{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .closing-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+
+  /* ---------- footer ---------- */
+  .site-foot{background:#0B1514;color:#BFCCC7;padding-block:var(--s7) var(--s5);}
+  .foot-grid{
+    display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);
+    gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:var(--s3);}
+  .foot-brand span{font-family:var(--font-head);font-weight:700;font-size:1.15rem;color:#F4F0E6;}
+  .foot-blurb{font-size:.9375rem;color:#A9BAB4;max-width:38ch;}
+  .foot-col h3{
+    font-family:var(--font-body);font-weight:700;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
+    margin-bottom:var(--s3);
+  }
+  .foot-col li{color:#BFCCC7;font-size:.95rem;}
+  .foot-col a{display:flex;align-items:center;min-height:44px;font-size:.95rem;color:#BFCCC7;text-decoration:none;overflow-wrap:anywhere;}
+  .foot-col a:hover{color:var(--white);text-decoration:underline;text-underline-offset:3px;}
+  .foot-col p{padding-block:2px;font-size:.95rem;color:#BFCCC7;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);
+    padding-top:var(--s4);font-size:.85rem;color:#8FA29C;
+  }
+
+  /* ---------- mobile bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
+    gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(11,21,20,.97);border-top:1px solid var(--line-dark);
+    backdrop-filter:blur(6px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 10px;font-size:.93rem;white-space:nowrap;}
+  .mobile-bar .btn-ghost{flex:0 0 auto;padding:0 20px;font-size:.98rem;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1000px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-media{max-width:620px;}
+    .hero-badge{bottom:-20px;}
+    .facts-row{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .review-grid{grid-template-columns:1fr;}
+    .about-grid,.contact-grid,.loc-grid{grid-template-columns:1fr;}
+    .about-photo{max-width:520px;aspect-ratio:4/3.6;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .foot-grid > div:first-child{grid-column:1 / -1;}
+  }
+  @media (max-width:880px){
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--ink-deep);border-bottom:1px solid var(--line-dark);
+      box-shadow:0 24px 40px -20px rgba(0,0,0,.6);
+    }
+    .nav-links.open{display:block;}
+    .nav-links ul{flex-direction:column;align-items:stretch;gap:0;padding:var(--s2) clamp(20px,4vw,40px) var(--s3);}
+    .nav-links li + li{border-top:1px solid rgba(255,255,255,.1);}
+    .nav-links a{min-height:52px;font-size:1rem;}
+    .nav-toggle{display:inline-flex;}
+    .head-call{display:none;}
+  }
+  @media (max-width:700px){
+    :root{--header-h:66px;}
+    .section{padding-block:clamp(44px,8vw,56px);}
+    .mobile-bar{display:flex;}
+    body{padding-bottom:88px;}
+    .brand-name{font-size:1.1rem;}
+    .call-band .wrap{flex-direction:column;align-items:flex-start;}
+    .call-band-actions{width:100%;}
+    .call-band-actions .btn{flex:1;min-width:150px;}
+    .foot-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:520px){
+    .facts-row{gap:var(--s3);padding-block:var(--s4);}
+    .service-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+    .contact-actions .btn{width:100%;}
+    .loc-actions .btn{width:100%;}
+    .closing-actions{width:100%;}
+    .closing-actions .btn{width:100%;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{position:static;margin-top:var(--s3);border-radius:var(--radius);max-width:none;box-shadow:none;}
+  }
+  @media (max-width:400px){
+    .brand-sub{display:none;}
+    .facts-row{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+</style>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Alla's Tailoring, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="10" fill="#2E4341"/>
+        <path d="M15 31 L27 13" stroke="#EAD9B5" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="29" cy="10" r="2.6" fill="none" stroke="#EAD9B5" stroke-width="2"/>
+        <path d="M9 20 H12 M9 24 H11 M9 28 H12" stroke="#EAD9B5" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Alla's Tailoring</span>
+        <span class="brand-sub">Scranton, PA</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="siteNav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Alterations</a></li>
+        <li><a href="#about">About Alla</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="head-call" href="tel:+15703427117" aria-label="Call Alla's Tailoring at (570) 342-7117">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      (570) 342-7117
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Tailor &middot; Downtown Scranton, PA</p>
+        <h1 id="hero-title">Alla's Tailoring</h1>
+        <p class="hero-lead">Clothing alterations for women, men and children on Spruce Street. Walk in Tuesday to Friday, 9 to 5.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15703427117">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 342-7117
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#services">See what Alla alters</a>
+        </div>
+        <ul class="hero-points">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            4.6 on Google, 30 reviews
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            608 Spruce St, Scranton
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            Tue to Fri, 9 AM to 5 PM
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-photo">
+          <img src="assets/hero.jpg" width="1600" height="1068" alt="A seamstress pins a dress on a client beside a dress form in a tailor's workroom." fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg>
+          <p><strong>Walk-ins welcome</strong><span>Bring the garment in during shop hours</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="facts" aria-label="Why choose Alla's Tailoring">
+    <div class="wrap">
+      <div class="facts-row">
+        <div class="fact">
+          <strong>4.6 out of 5 on Google</strong>
+          <span>From 30 Google reviews</span>
+        </div>
+        <div class="fact">
+          <strong>Women, men and children</strong>
+          <span>Alterations for the whole family</span>
+        </div>
+        <div class="fact">
+          <strong>Walk-ins welcome</strong>
+          <span>No appointment needed in shop hours</span>
+        </div>
+        <div class="fact">
+          <strong>On Spruce Street</strong>
+          <span>Downtown Scranton, between Adams Ave and Biden St</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section on-paper" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Alterations</p>
+        <h2 id="services-title">Bring the garment in. Alla makes it fit.</h2>
+        <p>Alla's Tailoring alters clothing for women, men and children, from wedding gowns to school uniforms. Prices depend on the garment and the work, so call the shop or ask when you come in.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-bridal.jpg" width="1200" height="800" alt="A seamstress measures the waist of a beaded wedding gown on a dress form." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Bridal and formal gowns</h3>
+            <p>Wedding dresses, bridesmaid dresses, prom and homecoming gowns. Alla fits the length, the bodice and the straps to you.</p>
+            <span class="service-tag">Weddings &middot; Prom &middot; Formal</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-suits.jpg" width="1200" height="800" alt="A tailor takes the chest measurement of a young man in a vest and white shirt." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Suits and menswear</h3>
+            <p>Suit jackets, trousers, vests and dress shirts. One reviewer said of a silk suit: she could not tell where the original stitching ended and Alla's began.</p>
+            <span class="service-tag">Fit &amp; finish</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-cut.jpg" width="1200" height="1798" alt="A seamstress cuts black fabric on a work table beside a sewing machine." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Hems and resizing</h3>
+            <p>Hemming for pants and skirts, taking in or letting out the waist, and shortening sleeves so a garment sits right.</p>
+            <span class="service-tag">Hems &middot; Waist &middot; Sleeves</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-sew.jpg" width="1200" height="1798" alt="A seamstress guides dark fabric through a white sewing machine." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Uniforms and everyday clothes</h3>
+            <p>School uniforms, work shirts, jackets and pants. Everyday pieces come back fitting the way they should.</p>
+            <span class="service-tag">For the whole family</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-measure.jpg" width="1200" height="800" alt="A tailor with glasses measures a client's chest with a tape measure." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Fittings and measurements</h3>
+            <p>Alla measures you and pins the garment while you wear it. Come in with the shoes and undergarments you plan to wear with it.</p>
+            <span class="service-tag">Pinned while you wear it</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-machine.jpg" width="1200" height="800" alt="A tailor sews dark cloth at an industrial sewing machine in a workroom." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Sewing and repairs</h3>
+            <p>Seams, tears and worn edges. Ask Alla about zippers, buttons and other small repairs when you drop the item off.</p>
+            <span class="service-tag">Ask at the counter</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="services-note">Not sure what the work costs? <a href="tel:+15703427117" aria-label="Call Alla's Tailoring at (570) 342-7117">Call (570) 342-7117</a> or bring the garment in for a quote.</p>
+      <p class="photo-note">Demo photos are free stock images from Pexels. They are not photos of this business.</p>
+    </div>
+  </section>
+
+  <!-- ============ CALL BAND ============ -->
+  <section class="call-band" aria-label="Call the shop">
+    <div class="wrap">
+      <div>
+        <h2>Have a dress or suit that needs work?</h2>
+        <p>Call the shop during business hours. Closed Monday, Saturday and Sunday.</p>
+      </div>
+      <div class="call-band-actions">
+        <a class="btn btn-dark" href="tel:+15703427117">Call (570) 342-7117</a>
+        <a class="btn btn-line" href="#visit">See hours and address</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section on-white" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure class="about-photo">
+        <img src="assets/about.jpg" width="1200" height="1800" alt="A tailor's hands hold a yellow measuring tape beside a sewing machine." loading="lazy" decoding="async">
+      </figure>
+      <div class="about-copy">
+        <p class="eyebrow">About the shop</p>
+        <h2 id="about-title">A small tailor shop on Spruce Street, run by Alla.</h2>
+        <p>Alla's Tailoring is a one-woman alterations shop in downtown Scranton. Alla does the measuring, the pinning and the sewing herself, for women, men and children.</p>
+        <p>Customers come back for the same reasons: careful work, a fast turnaround and fair prices. One reviewer brought Alla a wedding dress, then came back 17 years later with a gown for her 60th birthday party.</p>
+        <ul class="about-list">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg>
+            <span>Clothing alterations for women, men and children.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg>
+            <span>Walk-ins welcome Tuesday to Friday, 9 AM to 5 PM.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg>
+            <span>4.6 stars from 30 Google reviews, and 90% of Facebook reviewers recommend the shop.</span>
+          </li>
+        </ul>
+
+        <blockquote class="quote">
+          &ldquo;Alla did an amazing job tailoring my bridesmaid dress. She ensured the length and edits were what I wanted, and completed the work in a quick timeframe.&rdquo;
+          <footer>Google review, April 2026</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section on-cream" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What customers say</p>
+        <h2 id="reviews-title">Rated 4.6 out of 5 by Scranton customers.</h2>
+        <p>These words come from Google reviews of Alla's Tailoring.</p>
+      </div>
+
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;She simply the best whether it's altering my daughter's formal dresses, their school uniforms, my shirts, jackets, and pants she knows how to make it fit and look amazing.&rdquo;</blockquote>
+          <cite>Google review &middot; January 2026</cite>
+        </article>
+
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;A very fair price and good timeframe for simply perfect alterations. When the suit - a silk weave - came back, I literally could not tell where the original stitching ended and hers began, and it fit simply perfectly.&rdquo;</blockquote>
+          <cite>Google review &middot; June 2024</cite>
+        </article>
+
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;Alla did my gown for my 60th birthday party and she did a beautiful and excellent job. She also 17 years ago, she did alterations to my wedding dress. She works fast and does an excellent job.&rdquo;</blockquote>
+          <cite>Google review &middot; February 2023</cite>
+        </article>
+
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;She's excellent, fast, and prices are good. She's very nice.&rdquo;</blockquote>
+          <cite>Neighbor recommendation &middot; Nextdoor</cite>
+        </article>
+      </div>
+
+      <div class="rating-row">
+        <strong>4.6 / 5</strong>
+        <span>Average from 30 Google reviews for Alla's Tailoring, 608 Spruce St, Scranton. 90% recommend on Facebook (8 reviews).</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section on-dark" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-title">Call the shop or stop in with your garment.</h2>
+        <p class="contact-lead">The shop takes walk-ins Tuesday to Friday. Call first for large jobs like a wedding gown, or if you want to check on a price. You can also send a message on Facebook.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15703427117">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 342-7117
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://www.facebook.com/p/Allas-Tailoring-100057346274235" target="_blank" rel="noopener">
+            Message on Facebook
+          </a>
+        </div>
+      </div>
+
+      <dl class="contact-info">
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+15703427117">(570) 342-7117</a><small>The fastest way to reach Alla.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"></path></svg>
+          <div>
+            <dt>Facebook</dt>
+            <dd><a href="https://www.facebook.com/p/Allas-Tailoring-100057346274235" target="_blank" rel="noopener">Alla's Tailoring</a><small>Send the shop a message.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+          <div>
+            <dt>Hours</dt>
+            <dd>Tuesday to Friday, 9 AM to 5 PM<small>Closed Monday, Saturday and Sunday.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <div>
+            <dt>Address</dt>
+            <dd><a href="https://maps.google.com/?q=608+Spruce+St,+Scranton,+PA+18503" target="_blank" rel="noopener">608 Spruce St, Scranton, PA 18503</a></dd>
+          </div>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="section on-white" id="visit" aria-labelledby="visit-title">
+    <div class="wrap loc-grid">
+      <div>
+        <p class="eyebrow">Where we are</p>
+        <h2 id="visit-title">On Spruce Street in downtown Scranton.</h2>
+        <p>Alla's Tailoring is at 608 Spruce St, Scranton, PA 18503, between Adams Avenue and Biden Street. Some listings show the cross street as Biden St; it is the same shop. Bring the garment in during shop hours or call ahead.</p>
+        <div class="loc-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=608+Spruce+St,+Scranton,+PA+18503" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 3 10l7 3 3 7z"></path></svg>
+            Get directions
+          </a>
+          <a class="btn btn-line" href="tel:+15703427117">Call (570) 342-7117</a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <h3>Visit the shop</h3>
+        <address>
+          608 Spruce St<br>
+          Scranton, PA 18503<br>
+          <a href="https://maps.google.com/?q=608+Spruce+St,+Scranton,+PA+18503" target="_blank" rel="noopener">Open in Maps</a>
+        </address>
+        <table class="hours-table">
+          <caption style="position:absolute;left:-9999px;">Shop hours</caption>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday</th><td>9 AM to 5 PM</td></tr>
+            <tr><th scope="row">Wednesday</th><td>9 AM to 5 PM</td></tr>
+            <tr><th scope="row">Thursday</th><td>9 AM to 5 PM</td></tr>
+            <tr><th scope="row">Friday</th><td>9 AM to 5 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>Closed</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <dl class="loc-list">
+          <div><dt>Phone</dt><dd><a href="tel:+15703427117">(570) 342-7117</a></dd></div>
+          <div><dt>Owner</dt><dd>Alla</dd></div>
+          <div><dt>Walk-ins</dt><dd>Welcome</dd></div>
+          <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/p/Allas-Tailoring-100057346274235" target="_blank" rel="noopener">Alla's Tailoring</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CALL TO ACTION ============ -->
+  <section class="closing on-ink" aria-labelledby="closing-title">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h2 id="closing-title">Ready to get that garment fitted?</h2>
+      <p>Call Alla's Tailoring, or bring it in Tuesday to Friday between 9 and 5.</p>
+      <div class="closing-actions">
+        <a class="btn btn-primary btn-lg" href="tel:+15703427117">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call (570) 342-7117
+        </a>
+        <a class="btn btn-ghost btn-lg" href="https://www.facebook.com/p/Allas-Tailoring-100057346274235" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="38" height="38" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="10" fill="#2E4341"/>
+            <path d="M15 31 L27 13" stroke="#EAD9B5" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="29" cy="10" r="2.6" fill="none" stroke="#EAD9B5" stroke-width="2"/>
+          </svg>
+          <span>Alla's Tailoring</span>
+        </div>
+        <p class="foot-blurb">Clothing alterations for women, men and children in downtown Scranton, PA. Bridal gowns, suits, uniforms, hems and repairs. Run by Alla.</p>
+      </div>
+
+      <div class="foot-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15703427117">(570) 342-7117</a></li>
+          <li><a href="https://maps.google.com/?q=608+Spruce+St,+Scranton,+PA+18503" target="_blank" rel="noopener">608 Spruce St, Scranton, PA 18503</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h3>Visit</h3>
+        <ul>
+          <li>Tuesday to Friday: 9 AM to 5 PM</li>
+          <li>Monday, Saturday, Sunday: Closed</li>
+          <li><a href="https://www.facebook.com/p/Allas-Tailoring-100057346274235" target="_blank" rel="noopener">Facebook page</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>Demo site prepared for Alla's Tailoring by <a href="https://modularitynet.com" target="_blank" rel="noopener" style="color:inherit;">Modularity Networks</a>.</p>
+      <p>Demo photos are stock images from Pexels.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="group" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15703427117" aria-label="Call Alla's Tailoring at (570) 342-7117">Call the shop</a>
+  <a class="btn btn-ghost" href="#contact" aria-label="Jump to contact details">Contact</a>
+</div>
+
+<script>
+  (function(){
+    var toggle = document.getElementById('navToggle');
+    var nav = document.getElementById('siteNav');
+    if(toggle && nav){
+      toggle.addEventListener('click', function(){
+        var open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      nav.addEventListener('click', function(e){
+        if(e.target.closest('a')){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.setAttribute('aria-label','Open menu');
+        }
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>

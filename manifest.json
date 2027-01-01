@@ -1724,5 +1724,13 @@
     "category": "Cupcakery & Café",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "allas-tailoring-scranton",
+    "name": "Alla's Tailoring",
+    "location": "Downtown Scranton, PA",
+    "category": "Tailor & Alterations",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]
