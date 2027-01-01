@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for K.S. Plumbing Heating & Excavating LLC. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Plumber installing a radiator pipe (hero): sejio402, photo 29226620. Hands adjusting a boiler: Heiko Ruth, photo 7859953.
+     Plumber bending a copper pipe: Yudi Ding, photo 39885416. Technician checking an HVAC system: José Andrés Pacheco Cortes, photo 6471911.
+     Hand turning a radiator valve: BOOM Photography, photo 12644994. Technician inside a heating room: МОБО, photo 34938442.
+     Pipe wrench on waste pipes: AR Abnoy, photo 16509869. Excavator leveling ground: hermaion, photo 12164798.
+     Pressure gauge on steel pipes: Pavel Danilyuk, photo 7937300. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Plumbing, Heating & Excavation in Scranton, PA | K.S. Plumbing Heating & Excavating</title>
+<meta name="description" content="K.S. Plumbing Heating & Excavating LLC is a licensed and insured plumbing, heating, HVAC and excavation company in Scranton, PA. Boiler repairs, water heaters, water service repairs and leaking waste pipes. Call (570) 309-7113.">
+<meta name="theme-color" content="#0E1B2A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%230E1B2A'/%3E%3Cpath d='M11 26h8v-8h6v8h8' fill='none' stroke='%23D9772B' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='30' cy='16' r='3' fill='%236FB6DC'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/hero-plumber.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* K.S. palette: copper for actions, deep water blue for emphasis, warm white and slate */
+    --copper:#B85C1E;
+    --copper-hover:#9C4C17;
+    --copper-text:#8F4512;
+    --copper-pale:#FCEFE4;
+    --copper-line:#F0D2B8;
+    --blue:#0B3B5A;
+    --blue-2:#0E1B2A;
+    --ink:#10212F;
+    --text:#243441;
+    --muted:#52616E;
+    --paper:#FFFFFF;
+    --sand:#F7F4EE;
+    --mist:#F3F6F8;
+    --line:#E1E6EA;
+    --line-strong:#C4CFD8;
+    --sky:#6FB6DC;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --display:'Barlow Condensed',ui-sans-serif,system-ui,sans-serif;
+    --sans:'Inter',ui-sans-serif,system-ui,-apple-system,sans-serif;
+
+    --radius:16px;
+    --radius-sm:10px;
+    --shadow-sm:0 1px 2px rgba(14,27,42,.05), 0 4px 12px -6px rgba(14,27,42,.14);
+    --shadow-md:0 2px 4px rgba(14,27,42,.04), 0 22px 44px -24px rgba(14,27,42,.32);
+    --maxw:1180px;
+    --header-h:78px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{background:var(--paper);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;text-decoration:none;}
+  ul,ol{list-style:none;}
+  p{max-width:64ch;}
+
+  h1,h2,h3{font-family:var(--display);font-weight:800;text-transform:uppercase;color:var(--ink);line-height:1.02;letter-spacing:.012em;text-wrap:balance;}
+  h1{font-size:clamp(2.55rem,5.2vw,4.1rem);line-height:.98;}
+  h2{font-size:clamp(1.9rem,3.4vw,2.7rem);}
+  h3{font-size:1.42rem;line-height:1.08;letter-spacing:.02em;}
+
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+  a:focus-visible,button:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:8px;}
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-footer a:focus-visible{outline-color:var(--sky);}
+  .call-band a:focus-visible{outline-color:var(--sky);}
+
+  .shell{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:clamp(20px,4vw,40px);}
+  .section{padding-block:clamp(48px,6.5vw,96px);}
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+
+  .skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:#fff;padding:12px 20px;border-radius:0 0 10px 0;font-weight:600;}
+  .skip:focus{left:0;}
+
+  .pill{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:4px 14px;background:var(--copper-pale);border:1px solid var(--copper-line);border-radius:100px;font-size:.78rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--copper-text);line-height:1.2;}
+  .pill svg{flex-shrink:0;}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:1.5px solid transparent;border-radius:var(--radius-sm);font-family:var(--sans);font-weight:600;font-size:1rem;line-height:1.2;cursor:pointer;text-align:center;white-space:nowrap;transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;}
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex-shrink:0;}
+  .btn-primary{background:var(--copper);color:#fff;box-shadow:0 10px 24px -14px rgba(184,92,30,.95);}
+  .btn-primary:hover{background:var(--copper-hover);}
+  .btn-ghost{background:var(--paper);color:var(--ink);border-color:var(--line-strong);}
+  .btn-ghost:hover{background:var(--copper-pale);border-color:var(--copper);}
+  .btn-light{background:#fff;color:var(--ink);box-shadow:var(--shadow-sm);}
+  .btn-light:hover{background:var(--sand);}
+  .btn-outline-light{background:transparent;color:#F4F7FA;border-color:rgba(244,247,250,.55);}
+  .btn-outline-light:hover{background:rgba(244,247,250,.14);border-color:#F4F7FA;}
+  .btn-lg{min-height:58px;padding:0 30px;font-size:1.0625rem;}
+
+  /* ---------- header ---------- */
+  .site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(8px);}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:var(--header-h);}
+  .brand{display:flex;align-items:center;gap:12px;min-height:48px;}
+  .brand-mark{width:44px;height:44px;flex-shrink:0;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.1;}
+  .brand-name{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.12rem;color:var(--ink);letter-spacing:.03em;}
+  .brand-sub{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:2px;}
+  .site-nav ul{display:flex;align-items:center;gap:4px;}
+  .site-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-weight:500;font-size:.95rem;color:var(--text);border-radius:8px;transition:background-color .18s ease,color .18s ease;}
+  .site-nav a:hover{background:var(--sand);color:var(--ink);}
+  .header-actions{display:flex;align-items:center;gap:10px;}
+  .header-call{padding:0 20px;min-height:48px;font-size:.95rem;}
+  .header-call .call-short{display:none;}
+
+  /* ---------- hero ---------- */
+  .hero{background:linear-gradient(180deg,var(--sand) 0%,var(--sand) 62%,rgba(247,244,238,0) 62%),var(--paper);padding-block:clamp(40px,5.5vw,72px) clamp(40px,5vw,64px);border-bottom:1px solid var(--line);}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(32px,5vw,64px);align-items:center;}
+  .hero-copy .pill{margin-bottom:var(--s4);}
+  .hero-tagline{font-size:clamp(1.18rem,2vw,1.45rem);font-weight:600;color:var(--blue);margin-top:var(--s3);line-height:1.35;max-width:24ch;}
+  .hero .lede{margin-top:var(--s3);font-size:1.0625rem;color:var(--muted);max-width:52ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:var(--s5);font-size:.92rem;color:var(--muted);}
+  .hero-meta li{display:inline-flex;align-items:center;gap:8px;min-height:28px;}
+  .hero-meta svg{color:var(--copper-text);flex-shrink:0;}
+  .hero-meta .star{color:var(--copper);}
+
+  .hero-side{display:grid;gap:var(--s3);}
+  .hero-photo{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md);border:1px solid var(--line);background:var(--mist);}
+  .hero-photo img{width:100%;height:auto;aspect-ratio:4/3.1;object-fit:cover;object-position:center 48%;}
+  .hero-stamp{position:absolute;left:var(--s3);bottom:var(--s3);display:inline-flex;align-items:center;gap:8px;background:rgba(14,27,42,.9);color:#fff;font-size:.8rem;font-weight:600;letter-spacing:.03em;padding:9px 14px;border-radius:100px;backdrop-filter:blur(4px);}
+  .hero-stamp svg{color:var(--sky);flex-shrink:0;}
+
+  .status-card{background:var(--ink);color:#E7EDF2;border-radius:var(--radius);padding:var(--s4) var(--s5);display:flex;align-items:center;gap:var(--s3);box-shadow:var(--shadow-sm);}
+  .status-dot{width:12px;height:12px;border-radius:50%;background:#49C27B;box-shadow:0 0 0 4px rgba(73,194,123,.2);flex-shrink:0;}
+  .status-kicker{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:2px;}
+  .status-title{font-weight:700;font-size:1.02rem;color:#fff;line-height:1.25;}
+  .status-detail{font-size:.88rem;color:#A9B9C6;margin-top:2px;line-height:1.45;}
+
+  /* ---------- facts band ---------- */
+  .facts{background:var(--blue);color:#EAF0F5;padding-block:var(--s5);}
+  .facts .shell{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s3);}
+  .fact{display:flex;align-items:flex-start;gap:12px;font-size:.95rem;font-weight:600;line-height:1.35;}
+  .fact svg{color:var(--sky);flex-shrink:0;margin-top:1px;}
+  .fact + .fact{border-left:1px solid rgba(234,240,245,.18);padding-left:var(--s4);}
+
+  /* ---------- section heading ---------- */
+  .sec-head{max-width:62ch;margin-bottom:clamp(28px,3.6vw,48px);}
+  .sec-head .pill{margin-bottom:var(--s3);}
+  .sec-head h2{margin-bottom:var(--s3);}
+  .sec-head p{color:var(--muted);font-size:1.0625rem;}
+
+  /* ---------- services ---------- */
+  .services{background:var(--paper);}
+  .services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);}
+  .service{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;}
+  .service:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--line-strong);}
+  .service-photo img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;}
+  .service-body{padding:var(--s4);display:flex;flex-direction:column;gap:8px;flex:1;}
+  .service h3{color:var(--ink);}
+  .service p{font-size:.98rem;color:var(--muted);line-height:1.55;}
+  .service ul{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  .service li{font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--blue);background:var(--mist);border:1px solid var(--line);border-radius:100px;padding:4px 10px;line-height:1.3;}
+  .service-cta{margin-top:auto;padding-top:var(--s3);font-size:.86rem;font-weight:600;color:var(--copper-text);display:inline-flex;align-items:center;gap:6px;min-height:44px;}
+  .service-cta:hover{text-decoration:underline;text-underline-offset:3px;}
+
+  .cta-row{margin-top:clamp(32px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;background:var(--sand);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,36px) clamp(24px,3.4vw,44px);}
+  .cta-row p{font-size:1.08rem;font-weight:600;color:var(--ink);max-width:38ch;}
+  .cta-row .btn-row{display:flex;flex-wrap:wrap;gap:12px;}
+
+  /* ---------- why ---------- */
+  .why{background:var(--mist);border-block:1px solid var(--line);}
+  .why-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(32px,5vw,72px);align-items:center;}
+  .why-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-md);background:#fff;}
+  .why-photo img{width:100%;height:auto;aspect-ratio:4/3.4;object-fit:cover;object-position:center;}
+  .why-copy h2{margin-bottom:var(--s3);}
+  .why-copy > p{color:var(--muted);margin-bottom:var(--s3);}
+  .checklist{margin-top:var(--s4);display:grid;gap:12px;}
+  .checklist li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;font-size:1rem;color:var(--text);line-height:1.5;}
+  .checklist svg{color:var(--copper);margin-top:3px;flex-shrink:0;}
+  .checklist strong{color:var(--ink);font-weight:600;}
+  .why-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+
+  /* ---------- work ---------- */
+  .work{background:var(--paper);}
+  .work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);}
+  .work-card{background:var(--sand);border:1px solid var(--line);border-radius:var(--radius);padding:var(--s5) var(--s4) var(--s4);display:flex;flex-direction:column;gap:10px;}
+  .work-tag{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--copper-text);}
+  .work-tag svg{flex-shrink:0;}
+  .work-card h3{font-size:1.3rem;}
+  .work-card p{font-size:.97rem;color:var(--muted);line-height:1.55;}
+  .quote-card{background:var(--ink);color:#E7EDF2;border-radius:var(--radius);padding:clamp(28px,3.4vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4);box-shadow:var(--shadow-md);}
+  .stars{display:flex;gap:4px;color:var(--copper);}
+  .stars svg{fill:currentColor;}
+  .quote-card blockquote{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(1.55rem,2.4vw,2rem);line-height:1.06;color:#fff;letter-spacing:.01em;}
+  .quote-source{font-size:.9rem;color:#A9B9C6;}
+  .quote-source strong{display:block;color:#fff;font-weight:600;font-size:.95rem;margin-bottom:2px;}
+  .quote-source a{color:var(--sky);text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:32px;}
+
+  /* ---------- hours ---------- */
+  .hours{background:var(--sand);border-block:1px solid var(--line);}
+  .hours-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .hours-side .sec-head{margin-bottom:var(--s4);}
+  .hours-side .btn{margin-top:var(--s3);}
+  .hours-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,36px);box-shadow:var(--shadow-sm);}
+  .hours-card-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s3);}
+  .hours-card-head h3{display:flex;align-items:center;gap:10px;font-size:1.3rem;}
+  .hours-card-head h3 svg{color:var(--copper-text);flex-shrink:0;}
+  .hours-tz{font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .hours-note-line{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--blue);background:var(--copper-pale);border:1px solid var(--copper-line);border-radius:var(--radius-sm);padding:12px 16px;margin-bottom:var(--s3);font-size:.98rem;}
+  .hours-note-line svg{color:var(--copper-text);flex-shrink:0;}
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table th,.hours-table td{padding:13px 12px;text-align:left;font-size:1.03rem;border-top:1px solid var(--line);vertical-align:middle;}
+  .hours-table thead th{border-top:0;padding-top:0;padding-bottom:10px;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+  .hours-table tbody th{font-weight:600;color:var(--ink);width:44%;}
+  .hours-table td{font-weight:600;color:var(--ink);}
+  .hours-table tr.is-today{background:var(--copper-pale);}
+  .hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--ink);font-weight:700;}
+  .hours-table tr.is-today th{border-radius:10px 0 0 10px;}
+  .hours-table tr.is-today td{border-radius:0 10px 10px 0;}
+  .today-tag{display:none;margin-left:8px;vertical-align:middle;background:var(--ink);color:#fff;font-size:.6875rem;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:100px;}
+  .is-today .today-tag{display:inline-block;}
+  .hours-note{margin-top:var(--s4);font-size:.93rem;color:var(--muted);max-width:none;}
+
+  /* ---------- visit ---------- */
+  .visit{background:var(--paper);}
+  .visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start;}
+  .visit .sec-head{margin-bottom:var(--s5);}
+  .detail-list{display:grid;gap:var(--s4);}
+  .detail{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .detail > svg{margin-top:5px;color:var(--copper-text);flex-shrink:0;}
+  .detail dt{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1px;}
+  .detail dd{font-size:1.05rem;color:var(--ink);font-weight:500;line-height:1.45;}
+  .detail dd small{display:block;font-size:.88rem;color:var(--muted);font-weight:400;margin-top:2px;}
+  .detail dd a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--copper);display:inline-block;padding-block:10px;margin-block:-10px;overflow-wrap:anywhere;}
+  .detail dd a:hover{color:var(--copper-text);}
+  .visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .social-row{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4);}
+  .social-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;background:var(--paper);border:1.5px solid var(--line-strong);border-radius:100px;font-weight:600;font-size:.9375rem;color:var(--ink);transition:background-color .18s ease,border-color .18s ease;}
+  .social-btn:hover{background:var(--copper-pale);border-color:var(--copper);}
+  .social-btn svg{color:var(--copper-text);flex-shrink:0;}
+
+  .visit-side{display:grid;gap:var(--s3);}
+  .area-card{background:var(--blue);color:#E8EEF4;border-radius:var(--radius);padding:clamp(28px,3.2vw,40px);box-shadow:var(--shadow-md);position:relative;overflow:hidden;}
+  .area-card::after{content:"";position:absolute;right:-46px;top:-46px;width:184px;height:184px;border-radius:50%;border:26px solid rgba(111,182,220,.16);pointer-events:none;}
+  .area-kicker{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:var(--s3);}
+  .area-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:var(--s1);}
+  .area-num{font-family:var(--display);font-weight:800;font-size:clamp(3.25rem,6.4vw,4.5rem);line-height:.95;color:#fff;letter-spacing:-.01em;}
+  .area-street{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.1;color:#fff;letter-spacing:.02em;}
+  .area-city{font-size:1.0625rem;color:#C6D3DE;margin-bottom:var(--s5);position:relative;z-index:1;}
+  .area-card .btn-row{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1;}
+  .area-card .btn{flex:1 1 180px;}
+  .visit-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);background:#fff;}
+  .visit-photo img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 55%;}
+
+  /* ---------- call band ---------- */
+  .call-band{background:var(--ink);color:#fff;padding-block:clamp(48px,6vw,80px);}
+  .call-band .shell{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;}
+  .call-band h2{color:#fff;margin-bottom:var(--s2);font-size:clamp(1.75rem,3.2vw,2.375rem);}
+  .call-band p{color:#C6D3DE;font-size:1.0625rem;font-weight:500;max-width:48ch;}
+  .call-band .btn-row{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0;}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:#0A141E;color:#C6D3DE;padding-block:var(--s7) var(--s5);}
+  .footer-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid #1D2B3A;}
+  .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:var(--s3);}
+  .footer-brand span{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.1rem;color:#fff;letter-spacing:.03em;}
+  .footer-blurb{font-size:.9375rem;color:#94A6B6;max-width:38ch;}
+  .footer-col h3{font-family:var(--sans);font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:var(--s3);}
+  .footer-col a{display:flex;align-items:center;min-height:44px;font-size:.9375rem;color:#C6D3DE;overflow-wrap:anywhere;}
+  .footer-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px;}
+  .footer-col p{font-size:.9375rem;color:#C6D3DE;padding-block:2px;}
+  .foot-note{margin-top:var(--s5);padding:var(--s4);border:1px solid #1D2B3A;border-radius:var(--radius-sm);background:rgba(255,255,255,.03);font-size:.875rem;line-height:1.6;color:#94A6B6;max-width:none;}
+  .foot-note strong{color:#E7EDF2;font-weight:600;}
+  .foot-note a{color:#E7EDF2;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding-block:12px;margin-block:-12px;}
+  .foot-note a:hover{color:#fff;}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);padding-top:var(--s4);font-size:.85rem;color:#8195A6;}
+  .footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:#C6D3DE;font-weight:600;}
+  .footer-bottom a:hover{color:#fff;text-decoration:underline;}
+
+  /* ---------- mobile call bar ---------- */
+  .mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:110;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);backdrop-filter:blur(8px);}
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 14px;font-size:.9375rem;}
+  .mobile-bar .btn-call{flex:1.35;}
+  .mobile-bar .call-short{display:none;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1040px){
+    .facts .shell{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--s5);}
+    .fact:nth-child(3){border-left:0;padding-left:0;}
+    .footer-top{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .footer-brand-col{grid-column:1 / -1;}
+    .services-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .quote-card{grid-column:1 / -1;}
+  }
+  @media (max-width:940px){
+    .site-nav{display:none;}
+    .hours-grid,.visit-grid,.why-grid{grid-template-columns:1fr;}
+    .hours-side,.visit-side,.area-card,.why-photo{max-width:640px;}
+  }
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-side{max-width:620px;}
+  }
+  @media (max-width:720px){
+    :root{--header-h:68px;}
+    body{padding-bottom:96px;}
+    .mobile-bar{display:flex;}
+    .call-band .shell{flex-direction:column;align-items:flex-start;}
+    .call-band .btn-row{width:100%;}
+    .call-band .btn{flex:1;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:620px){
+    .header-inner{gap:10px;}
+    .brand{gap:10px;}
+    .brand-name{font-size:.98rem;}
+    .brand-sub{font-size:.64rem;}
+    .header-call .call-num{display:none;}
+    .header-call .call-short{display:inline;}
+    .header-call{padding:0 16px;}
+    .services-grid,.work-grid{grid-template-columns:1fr;}
+    .cta-row{flex-direction:column;align-items:stretch;}
+    .cta-row .btn{width:100%;}
+  }
+  @media (max-width:560px){
+    body{font-size:1rem;}
+    .hero-actions .btn{width:100%;font-size:.9688rem;padding:0 18px;}
+    .hero-meta{gap:6px 14px;}
+    .facts .shell{grid-template-columns:1fr;gap:var(--s3);}
+    .fact + .fact{border-left:0;padding-left:0;border-top:1px solid rgba(234,240,245,.18);padding-top:var(--s3);}
+    .area-card .btn{flex:1 1 100%;}
+    .hours-table th,.hours-table td{padding:13px 8px;font-size:1rem;}
+    .hours-table tbody th{width:40%;}
+    .visit-actions .btn{width:100%;font-size:.9688rem;padding:0 16px;}
+    .why-actions .btn{width:100%;font-size:.9688rem;padding:0 16px;}
+    .call-band .btn-row{flex-direction:column;}
+    .call-band .btn{width:100%;font-size:.9688rem;padding:0 16px;}
+    .footer-top{grid-template-columns:1fr;}
+    .footer-brand-col{grid-column:auto;}
+  }
+  @media (max-width:400px){
+    .brand-name{font-size:.9rem;}
+    .hero-stamp{font-size:.75rem;padding:8px 12px;left:var(--s2);bottom:var(--s2);}
+    .mobile-bar .btn{padding:0 10px;font-size:.875rem;}
+    .mobile-bar .call-num{display:none;}
+    .mobile-bar .call-short{display:inline;}
+  }
+  @media (max-width:360px){
+    h1{font-size:2.15rem;}
+    .hero-tagline{font-size:1.05rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#top" aria-label="K.S. Plumbing Heating &amp; Excavating, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="10" fill="#0E1B2A"/>
+        <path d="M11 27h8v-8h6v8h8" fill="none" stroke="#D9772B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="30" cy="16" r="3" fill="#6FB6DC"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">K.S. Plumbing</span>
+        <span class="brand-sub">Heating &amp; Excavating &middot; Scranton, PA</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why K.S.</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary header-call" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span class="call-num">Call (570) 309-7113</span>
+        <span class="call-short">Call</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="pill">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Licensed &amp; insured &middot; Scranton, PA
+        </p>
+        <h1 id="hero-title">K.S. Plumbing Heating &amp; Excavating</h1>
+        <p class="hero-tagline">Plumbing, heating and excavation for northeast PA.</p>
+        <p class="lede">A licensed and insured plumbing, heating, HVAC and excavation company based in Scranton. Boiler repairs, water heaters, water service repairs and leaking waste pipes. Call Kyle for service calls and emergency repairs.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (570) 309-7113
+          </a>
+          <a class="btn btn-ghost btn-lg" href="mailto:saldoniskyle@yahoo.com?subject=Service%20request%20for%20K.S.%20Plumbing%20Heating%20%26%20Excavating" aria-label="Email K.S. Plumbing Heating and Excavating">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            Email a request
+          </a>
+        </div>
+        <ul class="hero-meta" aria-label="At a glance">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Scranton, PA 18504
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Always open &middot; emergency repairs
+          </li>
+          <li>
+            <svg class="star" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+            100% recommend on Facebook (5 reviews)
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-side">
+        <figure class="hero-photo">
+          <img src="assets/hero-plumber.jpg" width="1400" height="933" alt="Gloved hands fitting a pipe to a white radiator with blue tools on a work bench. Demo photo from Pexels, not a photo of this business." fetchpriority="high">
+          <figcaption class="hero-stamp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Service calls and emergency repairs
+          </figcaption>
+        </figure>
+
+        <div class="status-card">
+          <span class="status-dot" aria-hidden="true"></span>
+          <div>
+            <p class="status-kicker">Right now</p>
+            <p class="status-title">Always open &middot; call or email Kyle</p>
+            <p class="status-detail">Scranton, PA 18504. Serving Scranton and the northeast region of Pennsylvania.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts on-dark" aria-label="K.S. Plumbing Heating and Excavating at a glance">
+    <div class="shell">
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 5-3.2 8.2-7 10-3.8-1.8-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>Licensed and insured</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Always open for service calls</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v2.5h2.5l2-2a4 4 0 0 0 5.4-5.4l-2.2 2.2-2.1-2.1 2.2-2.2z"/></svg>
+        <span>Plumbing, heating, HVAC and excavation</span>
+      </div>
+      <div class="fact">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+        <span>100% recommend on Facebook from 5 reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="pill">What we do</p>
+        <h2 id="services-title">Plumbing, heat and ground work in one call.</h2>
+        <p>K.S. Plumbing Heating &amp; Excavating LLC handles repairs and installs for homes and businesses across northeast Pennsylvania. One company for the pipes, the boiler and the ground outside.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service">
+          <figure class="service-photo">
+            <img src="assets/waste-pipes.jpg" width="1400" height="927" alt="Gloved hands tightening a fitting on metal waste pipes under a stainless steel sink. Demo photo from Pexels, not a photo of this business." loading="lazy">
+          </figure>
+          <div class="service-body">
+            <h3>Plumbing repairs</h3>
+            <p>Leaking waste pipes, drains, fixtures and general plumbing repairs. If water is going where it should not, call and we will find it.</p>
+            <ul aria-label="Plumbing work"><li>Leaks</li><li>Drains</li><li>Fixtures</li><li>Waste pipes</li></ul>
+            <a class="service-cta" href="tel:+15703097113">Call for plumbing <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-photo">
+            <img src="assets/boiler-service.jpg" width="1400" height="933" alt="Gloved hands adjusting the controls of a home boiler with a red digital display. Demo photo from Pexels, not a photo of this business." loading="lazy">
+          </figure>
+          <div class="service-body">
+            <h3>Boilers &amp; heating</h3>
+            <p>Boiler repairs, service and controls. We work on the systems that keep a Pennsylvania home warm through the cold months.</p>
+            <ul aria-label="Heating work"><li>Boiler repair</li><li>Controls</li><li>Service</li><li>Heating repairs</li></ul>
+            <a class="service-cta" href="tel:+15703097113">Call for heating <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-photo">
+            <img src="assets/copper-pipe.jpg" width="1400" height="2099" alt="A worker bending a copper pipe in a bench vise with a pipe bender. Demo photo from Pexels, not a photo of this business." loading="lazy">
+          </figure>
+          <div class="service-body">
+            <h3>Water service &amp; repiping</h3>
+            <p>Water service repairs and copper pipe work. We repair lines, fit new sections and keep the water moving where it should.</p>
+            <ul aria-label="Water service work"><li>Water service</li><li>Copper pipe</li><li>Repairs</li></ul>
+            <a class="service-cta" href="tel:+15703097113">Call for water service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-photo">
+            <img src="assets/hvac-service.jpg" width="1400" height="2100" alt="A technician in a mask and glasses checking gauges on an outdoor heating and cooling unit. Demo photo from Pexels, not a photo of this business." loading="lazy">
+          </figure>
+          <div class="service-body">
+            <h3>Heating &amp; cooling service</h3>
+            <p>Heating, ventilating and air conditioning service calls. We test, diagnose and repair, and we tell you what needs to be done.</p>
+            <ul aria-label="HVAC work"><li>HVAC</li><li>Service calls</li><li>Repairs</li></ul>
+            <a class="service-cta" href="tel:+15703097113">Call for HVAC <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-photo">
+            <img src="assets/heating-room.jpg" width="1400" height="1050" alt="A technician with a screwdriver working on a wall-mounted heating unit beside a large white tank. Demo photo from Pexels, not a photo of this business." loading="lazy">
+          </figure>
+          <div class="service-body">
+            <h3>Heaters &amp; installs</h3>
+            <p>New heaters fitted and connected, including natural gas ventless heaters and tankless units for additions and small spaces.</p>
+            <ul aria-label="Heater work"><li>Gas heaters</li><li>Ventless heaters</li><li>Tankless</li><li>Installs</li></ul>
+            <a class="service-cta" href="tel:+15703097113">Call about a new heater <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-photo">
+            <img src="assets/excavation.jpg" width="1400" height="934" alt="An excavator arm leveling dirt at an outdoor work site. Demo photo from Pexels, not a photo of this business." loading="lazy">
+          </figure>
+          <div class="service-body">
+            <h3>Excavation &amp; demolition</h3>
+            <p>Demolition and excavation work for repairs and improvements. Ground work for water, waste and site projects around Scranton.</p>
+            <ul aria-label="Excavation work"><li>Excavation</li><li>Demolition</li><li>Ground work</li></ul>
+            <a class="service-cta" href="tel:+15703097113">Call for excavation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-row">
+        <p>Not sure what the problem is? Describe it and we will tell you what it needs.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (570) 309-7113
+          </a>
+          <a class="btn btn-ghost" href="mailto:saldoniskyle@yahoo.com?subject=Service%20request%20for%20K.S.%20Plumbing%20Heating%20%26%20Excavating">Email us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section why" id="why" aria-labelledby="why-title">
+    <div class="shell why-grid">
+      <figure class="why-photo">
+        <img src="assets/radiator-heat.jpg" width="1400" height="930" alt="A hand turning the valve on a white radiator to set the heat. Demo photo from Pexels, not a photo of this business." loading="lazy">
+      </figure>
+
+      <div class="why-copy">
+        <div class="sec-head">
+          <p class="pill">Why K.S.</p>
+          <h2 id="why-title">Licensed, insured and local to Scranton.</h2>
+          <p>K.S. Plumbing Heating &amp; Excavating LLC is owned and run by Kyle Saldonis. The company is licensed and insured and serves the northeast region of Pennsylvania.</p>
+        </div>
+        <ul class="checklist">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+            <span><strong>Licensed and insured.</strong> Papers in order for residential and commercial work.</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+            <span><strong>Owner on the job.</strong> You call Kyle and Kyle handles your service call or emergency repair.</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+            <span><strong>One trade to the next.</strong> Plumbing, heating, HVAC, demolition and excavation under one license.</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg>
+            <span><strong>Service across NEPA.</strong> Based in Scranton, PA 18504 and working across northeast Pennsylvania.</span>
+          </li>
+        </ul>
+        <div class="why-actions">
+          <a class="btn btn-primary" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call Kyle
+          </a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61550873404921" target="_blank" rel="noopener" aria-label="K.S. Plumbing Heating and Excavating on Facebook (opens in a new tab)">See our Facebook page</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section work" id="work" aria-labelledby="work-title">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="pill">Recent work</p>
+        <h2 id="work-title">What we have been fixing lately.</h2>
+        <p>Posts from the K.S. Plumbing Heating &amp; Excavating Facebook page in December 2026.</p>
+      </div>
+
+      <div class="work-grid">
+        <article class="work-card">
+          <p class="work-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-4 3-6 5-9z"/></svg>
+            Heater install &middot; Dec 18, 2026
+          </p>
+          <h3>A gas heater for a small addition</h3>
+          <p>We replaced an old wood stove with a natural gas Rinnai ventless heater to warm a smaller addition on a customer&rsquo;s home.</p>
+        </article>
+
+        <article class="work-card">
+          <p class="work-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v2.5h2.5l2-2a4 4 0 0 0 5.4-5.4l-2.2 2.2-2.1-2.1 2.2-2.2z"/></svg>
+            Service calls &middot; Dec 15, 2026
+          </p>
+          <h3>Boilers, water service and waste pipes</h3>
+          <p>A busy stretch of service calls and emergency repairs, from boiler repairs to water service repairs and leaking waste pipes.</p>
+        </article>
+
+        <article class="work-card">
+          <p class="work-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Always open
+          </p>
+          <h3>Emergency repairs, day or night</h3>
+          <p>No heat, no water or a leaking pipe? The Facebook page lists the company as always open. Call and leave a message if we are on a job.</p>
+        </article>
+
+        <div class="quote-card">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars on Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg>
+            </div>
+            <blockquote>100% recommend on Facebook from 5 reviews.</blockquote>
+          </div>
+          <p class="quote-source">
+            <strong>K.S. Plumbing Heating &amp; Excavating</strong>
+            <a href="https://www.facebook.com/profile.php?id=61550873404921" target="_blank" rel="noopener">Read reviews on Facebook</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hours" id="hours" aria-labelledby="hours-title">
+    <div class="shell hours-grid">
+      <div class="hours-side">
+        <div class="sec-head">
+          <p class="pill">Hours</p>
+          <h2 id="hours-title">Always open for service calls.</h2>
+          <p>Plumbing and heating problems do not wait for business hours. Our Facebook page lists K.S. Plumbing Heating &amp; Excavating as always open. Call for service calls and emergency repairs.</p>
+        </div>
+        <a class="btn btn-primary" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (570) 309-7113
+        </a>
+      </div>
+
+      <div class="hours-card">
+        <div class="hours-card-head">
+          <h3>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Service hours
+          </h3>
+          <span class="hours-tz">Scranton, PA time</span>
+        </div>
+        <p class="hours-note-line">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Always open. Service calls and emergency repairs.
+        </p>
+        <table class="hours-table">
+          <caption class="sr-only">K.S. Plumbing Heating and Excavating hours</caption>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+          </thead>
+          <tbody>
+            <tr data-day="0"><th scope="row">Sunday</th><td>Always open <span class="today-tag">Today</span></td></tr>
+            <tr data-day="1"><th scope="row">Monday</th><td>Always open <span class="today-tag">Today</span></td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>Always open <span class="today-tag">Today</span></td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>Always open <span class="today-tag">Today</span></td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>Always open <span class="today-tag">Today</span></td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>Always open <span class="today-tag">Today</span></td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>Always open <span class="today-tag">Today</span></td></tr>
+          </tbody>
+        </table>
+        <p class="hours-note">Hours come from the company&rsquo;s Facebook page. If the phone goes to voicemail, we are on a job. Leave a message and we will call back.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit" id="contact" aria-labelledby="visit-title">
+    <div class="shell visit-grid">
+      <div>
+        <div class="sec-head">
+          <p class="pill">Contact</p>
+          <h2 id="visit-title">Call, email or message us.</h2>
+          <p>Tell us what is wrong and where you are. We serve Scranton, PA 18504 and the surrounding northeast Pennsylvania towns.</p>
+        </div>
+
+        <dl class="detail-list">
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+15703097113" aria-label="Call (570) 309-7113">(570) 309-7113</a><small>Mobile &middot; call or text</small></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:saldoniskyle@yahoo.com">saldoniskyle@yahoo.com</a><small>Owner: Kyle Saldonis</small></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <dt>Address</dt>
+              <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Scranton%2C%20PA%2018504" target="_blank" rel="noopener" aria-label="Open Scranton, PA 18504 on Google Maps (opens in a new tab)">Scranton, PA 18504</a><small>Street address not published. Service area: northeast Pennsylvania.</small></dd>
+            </div>
+          </div>
+          <div class="detail">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div>
+              <dt>Hours</dt>
+              <dd>Always open<small>Service calls and emergency repairs.</small></dd>
+            </div>
+          </div>
+        </dl>
+
+        <div class="visit-actions">
+          <a class="btn btn-primary" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (570) 309-7113
+          </a>
+          <a class="btn btn-ghost" href="mailto:saldoniskyle@yahoo.com?subject=Service%20request%20for%20K.S.%20Plumbing%20Heating%20%26%20Excavating">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            Email a request
+          </a>
+        </div>
+
+        <div class="social-row">
+          <a class="social-btn" href="https://www.facebook.com/profile.php?id=61550873404921" target="_blank" rel="noopener" aria-label="K.S. Plumbing Heating and Excavating on Facebook (opens in a new tab)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg>
+            Facebook page
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-side">
+        <div class="area-card">
+          <p class="area-kicker">Service area</p>
+          <p class="area-line">
+            <span class="area-num">18504</span>
+            <span class="area-street">Scranton, PA</span>
+          </p>
+          <p class="area-city">Serving Scranton and the northeast region of Pennsylvania. Plumbing, heating, HVAC, demolition and excavation.</p>
+          <div class="btn-row">
+            <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=Scranton%2C%20PA%2018504" target="_blank" rel="noopener" aria-label="Open Scranton, PA 18504 on Google Maps (opens in a new tab)">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+              View Scranton on map
+            </a>
+          </div>
+        </div>
+        <figure class="visit-photo">
+          <img src="assets/visit-gauges.jpg" width="1400" height="934" alt="A pressure gauge on steel pipes in a mechanical room. Demo photo from Pexels, not a photo of this business." loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="call-band on-dark" aria-labelledby="call-title">
+    <div class="shell">
+      <div>
+        <h2 id="call-title">No heat or a leak? Call Kyle today.</h2>
+        <p>Service calls and emergency repairs in Scranton and across northeast Pennsylvania.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-lg" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (570) 309-7113
+        </a>
+        <a class="btn btn-outline-light btn-lg" href="mailto:saldoniskyle@yahoo.com?subject=Service%20request%20for%20K.S.%20Plumbing%20Heating%20%26%20Excavating">Email us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="shell">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <svg width="36" height="36" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="10" fill="#0E1B2A"/>
+            <path d="M11 27h8v-8h6v8h8" fill="none" stroke="#D9772B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="30" cy="16" r="3" fill="#6FB6DC"/>
+          </svg>
+          <span>K.S. Plumbing Heating &amp; Excavating</span>
+        </div>
+        <p class="footer-blurb">Licensed and insured plumbing, heating, HVAC and excavation company in Scranton, PA 18504. Serving northeast Pennsylvania.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="tel:+15703097113">(570) 309-7113</a>
+        <a href="mailto:saldoniskyle@yahoo.com">saldoniskyle@yahoo.com</a>
+        <p>Scranton, PA 18504</p>
+        <p>Always open</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <a href="#services">Plumbing repairs</a>
+        <a href="#services">Boilers &amp; heating</a>
+        <a href="#services">Water service &amp; repiping</a>
+        <a href="#services">Heating &amp; cooling</a>
+        <a href="#services">Excavation &amp; demolition</a>
+      </div>
+    </div>
+
+    <p class="foot-note">
+      <strong>About this demo.</strong> The business name, phone number, email, hours, services and Facebook details shown here come from the company&rsquo;s public Facebook page. Demo photos are stock images from Pexels and are not photos of this business. Demo site prepared by <a href="https://modularitynet.com/" target="_blank" rel="noopener">Modularity Networks</a>.
+    </p>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 K.S. Plumbing Heating &amp; Excavating LLC. Demo site.</span>
+      <a href="https://modularitynet.com" target="_blank" rel="noopener">Demo site by Modularity</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary btn-call" href="tel:+15703097113" aria-label="Call K.S. Plumbing Heating and Excavating on (570) 309-7113">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    <span class="call-num">Call (570) 309-7113</span><span class="call-short">Call</span>
+  </a>
+  <a class="btn btn-ghost" href="mailto:saldoniskyle@yahoo.com?subject=Service%20request%20for%20K.S.%20Plumbing%20Heating%20%26%20Excavating">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+    Email
+  </a>
+</nav>
+
+<script>
+  (function () {
+    // Highlight today's row in the hours table (Scranton, PA time).
+    var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    try {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        weekday: 'short'
+      }).formatToParts(new Date());
+      var day = null;
+      for (var i = 0; i < parts.length; i++) {
+        if (parts[i].type === 'weekday' && dayMap[parts[i].value] !== undefined) {
+          day = dayMap[parts[i].value];
+        }
+      }
+      if (day === null) return;
+      var rows = document.querySelectorAll('.hours-table tr[data-day]');
+      for (var r = 0; r < rows.length; r++) {
+        if (parseInt(rows[r].getAttribute('data-day'), 10) === day) {
+          rows[r].classList.add('is-today');
+        }
+      }
+    } catch (e) {
+      // Keep the static table without a highlight.
+    }
+  })();
+</script>
+</body>
+</html>
