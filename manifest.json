@@ -1642,5 +1642,13 @@
     "category": "Laundromat",
     "region": "Wallenpaupack",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "big-lake-painting-hawley",
+    "name": "Big Lake Painting Company",
+    "location": "Hawley, PA",
+    "category": "Painting",
+    "region": "Wallenpaupack",
+    "added": "2027-01-01"
   }
 ]
