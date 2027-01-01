@@ -1691,5 +1691,13 @@
     "category": "Landscaping & Snow Removal",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "what-the-fluff-paw-spa-scranton",
+    "name": "What The Fluff Paw Spa",
+    "location": "Scranton, PA",
+    "category": "Pet Groomer",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]
