@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<!-- © 2026 Modularity Networks (modularitynet.com). Demo site prepared for Greenridge Tire. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Tire being fitted in a shop: Gustavo Fring, photo 6870331. Stack of new tires with alloy wheel: Erik Mclean, photo 34357281.
+     Stacks of used tires: Budget Bizar, photo 11790285. Impact wrench on a wheel: Gustavo Fring, photo 6870318.
+     Socket wrench on a wheel: Erik Mclean, photo 41253544. Wheel fitted on a van: Frans van Heerden, photo 17600886.
+     Wheel service on a lift: Andrea Piacquadio, photo 3806280. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#143B2C">
+<title>Greenridge Tire | New and Used Tires in Scranton, PA</title>
+<meta name="description" content="Greenridge Tire at 410 Green Ridge St, Scranton, PA. New and used tires in stock, tire installation, mounting and balancing, tire repair, rotation and TPMS repair. No appointment needed. Call (570) 963-9500.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%230C261C'/%3E%3Ccircle cx='22' cy='22' r='12' fill='none' stroke='%23F5F3EC' stroke-width='6'/%3E%3Ccircle cx='22' cy='22' r='4' fill='%23F0B400'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --pine:#143B2C;
+    --pine-deep:#0C261C;
+    --pine-soft:#1F4E3B;
+    --paper:#F5F3EC;
+    --paper-2:#E8E4D7;
+    --white:#FFFFFF;
+    --ink:#1D2420;
+    --muted:#4E5D55;
+    --line:#D8D2C2;
+    --line-dark:rgba(245,243,236,.16);
+    --cream-soft:#D3D8D1;
+    --cream-faint:#A3B3A8;
+    --signal:#F0B400;
+    --signal-bright:#FFC61A;
+    --signal-ink:#6E4A00;
+    --signal-wash:#FBF0CF;
+    --focus:#6E4A00;
+    --focus-dark:#FFD65C;
+
+    /* spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+    --s1:4px; --s2:8px; --s3:16px; --s4:24px;
+    --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+
+    --maxw:1180px;
+    --radius:12px;
+    --radius-lg:20px;
+    --header-h:76px;
+
+    --font-body:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-head:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+
+    --fs-hero:clamp(2.4rem,5vw,4rem);
+    --fs-h2:clamp(2rem,3.5vw,2.75rem);
+    --fs-h3:1.3rem;
+    --fs-body:1.0625rem;
+    --fs-lead:clamp(1.0625rem,1.35vw,1.1875rem);
+    --fs-small:.9375rem;
+    --fs-eyebrow:.75rem;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  *{margin:0;padding:0;}
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust:100%;
+  }
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:var(--fs-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  ul{list-style:none;}
+  p{max-width:66ch;}
+
+  h1,h2,h3{
+    font-family:var(--font-head);
+    font-weight:800;
+    line-height:1.08;
+    letter-spacing:-.015em;
+    color:var(--pine);
+    text-wrap:balance;
+  }
+  h1{font-size:var(--fs-hero);line-height:1.02;}
+  h2{font-size:var(--fs-h2);}
+  h3{font-size:var(--fs-h3);line-height:1.2;font-weight:700;}
+
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--focus);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+  .on-dark a:focus-visible,.on-dark button:focus-visible,
+  .site-foot a:focus-visible,.mobile-bar a:focus-visible,
+  .on-ink a:focus-visible,.on-ink button:focus-visible{outline-color:var(--focus-dark);}
+
+  .skip{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--signal);color:var(--pine-deep);font-weight:700;
+    padding:14px 20px;border-radius:0 0 var(--radius) 0;
+  }
+  .skip:focus{left:0;}
+
+  .wrap{
+    width:100%;max-width:var(--maxw);margin-inline:auto;
+    padding-inline:clamp(20px,4vw,40px);
+  }
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 16px);}
+  .section{padding-block:clamp(48px,7vw,96px);}
+
+  .on-paper{background:var(--paper);color:var(--ink);}
+  .on-white{background:var(--white);color:var(--ink);}
+  .on-cream{background:var(--paper-2);color:var(--ink);}
+  .on-dark{background:var(--pine);color:#F1F3EE;}
+  .on-ink{background:var(--pine-deep);color:#F1F3EE;}
+  .on-dark h2,.on-dark h3,.on-ink h2,.on-ink h3{color:var(--white);}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    font-size:var(--fs-eyebrow);font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--signal-ink);margin-bottom:var(--s3);
+  }
+  .eyebrow::before{content:"";width:24px;height:3px;background:currentColor;flex:none;border-radius:2px;}
+  .on-dark .eyebrow,.on-ink .eyebrow{color:var(--signal);}
+
+  .section-head{max-width:720px;margin-bottom:clamp(32px,4vw,48px);}
+  .section-head p{color:var(--muted);margin-top:var(--s3);font-size:var(--fs-lead);line-height:1.6;}
+  .on-dark .section-head p,.on-ink .section-head p{color:var(--cream-soft);}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);
+    min-height:52px;padding:0 var(--s4);
+    border:1.5px solid transparent;border-radius:var(--radius);
+    font-family:var(--font-body);font-weight:700;font-size:1rem;
+    letter-spacing:.01em;text-decoration:none;
+    cursor:pointer;text-align:center;
+    transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn svg{flex:none;}
+  .btn-lg{min-height:58px;padding:0 var(--s5);font-size:1.0625rem;}
+  .btn-primary{background:var(--signal);color:var(--pine-deep);border-color:var(--signal);}
+  .btn-primary:hover{background:var(--signal-bright);border-color:var(--signal-bright);}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.1);border-color:var(--white);}
+  .btn-line{background:transparent;color:var(--pine);border-color:rgba(20,59,44,.4);}
+  .btn-line:hover{background:var(--paper-2);border-color:var(--pine);}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:var(--pine-deep);
+    border-bottom:1px solid rgba(240,180,0,.35);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:var(--s3);min-height:var(--header-h);
+  }
+  .brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--white);}
+  .brand-mark{width:42px;height:42px;flex:none;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.05;}
+  .brand-name{
+    font-family:var(--font-head);font-weight:800;font-size:1.2rem;
+    color:var(--white);letter-spacing:-.01em;
+  }
+  .brand-sub{
+    margin-top:3px;font-size:.64rem;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--signal);
+  }
+  .nav-links ul{display:flex;align-items:center;gap:var(--s1);}
+  .nav-links a{
+    display:inline-flex;align-items:center;min-height:44px;
+    padding:0 12px;border-radius:8px;
+    font-weight:600;font-size:.95rem;color:#D6DDD4;text-decoration:none;
+    transition:color .18s ease,background-color .18s ease;
+  }
+  .nav-links a:hover{color:var(--white);background:rgba(255,255,255,.09);}
+  .head-call{
+    display:inline-flex;align-items:center;gap:var(--s2);
+    min-height:48px;padding:0 18px;border-radius:var(--radius);
+    background:var(--signal);color:var(--pine-deep);
+    font-weight:700;font-size:1rem;text-decoration:none;white-space:nowrap;
+    transition:background-color .18s ease;
+  }
+  .head-call:hover{background:var(--signal-bright);}
+  .nav-toggle{
+    display:none;align-items:center;justify-content:center;
+    width:48px;height:48px;background:transparent;
+    border:1.5px solid rgba(255,255,255,.4);border-radius:var(--radius);
+    cursor:pointer;
+  }
+  .nav-toggle-bars{display:block;width:20px;height:14px;position:relative;}
+  .nav-toggle-bars span{position:absolute;left:0;width:20px;height:2.5px;background:var(--white);border-radius:2px;transition:transform .2s ease,opacity .2s ease;}
+  .nav-toggle-bars span:nth-child(1){top:0;}
+  .nav-toggle-bars span:nth-child(2){top:6px;}
+  .nav-toggle-bars span:nth-child(3){top:12px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:var(--pine);
+    color:#F1F3EE;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M0 0L120 120M120 0L0 120' stroke='%23F5F3EC' stroke-opacity='.045' stroke-width='10'/%3E%3C/svg%3E");
+    background-size:120px 120px;
+  }
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+    padding-block:clamp(48px,6vw,88px);
+  }
+  .hero h1{color:var(--white);margin-bottom:var(--s4);max-width:16ch;}
+  .hero-lead{font-size:var(--fs-lead);color:#D3D8D1;max-width:50ch;line-height:1.6;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5);}
+  .hero-points{
+    display:flex;flex-wrap:wrap;gap:8px 24px;
+    margin-top:var(--s5);padding-top:var(--s4);
+    border-top:1px solid var(--line-dark);
+    font-size:.94rem;color:#EDF0EA;
+  }
+  .hero-points li{display:inline-flex;align-items:center;gap:8px;}
+  .hero-points svg{color:var(--signal);flex:none;}
+
+  .hero-media{position:relative;}
+  .hero-photo{
+    border-radius:var(--radius-lg);overflow:hidden;
+    border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.7);
+    aspect-ratio:4/3;
+    background:var(--pine-deep);
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center;}
+  .hero-badge{
+    position:absolute;left:clamp(-12px,-1vw,0px);bottom:-24px;
+    display:flex;align-items:center;gap:12px;
+    background:var(--paper);color:var(--pine);
+    border-left:4px solid var(--signal);
+    padding:14px 18px;border-radius:0 var(--radius) var(--radius) 0;
+    box-shadow:0 16px 36px -18px rgba(0,0,0,.55);
+    max-width:calc(100% - 16px);
+  }
+  .hero-badge svg{color:var(--signal-ink);flex:none;}
+  .hero-badge strong{display:block;font-size:.95rem;line-height:1.25;color:var(--pine);}
+  .hero-badge span{display:block;font-size:.8rem;color:var(--muted);}
+
+  /* ---------- trust strip ---------- */
+  .facts{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .facts-row{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:var(--s4);padding-block:var(--s5);
+  }
+  .fact{display:flex;flex-direction:column;gap:2px;border-left:3px solid var(--signal);padding-left:var(--s3);}
+  .fact strong{font-family:var(--font-head);font-weight:700;font-size:1.05rem;color:var(--pine);line-height:1.25;}
+  .fact span{font-size:.93rem;color:var(--muted);line-height:1.45;}
+
+  /* ---------- services ---------- */
+  .service-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s4);
+  }
+  .service{
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+  }
+  .service:hover{border-color:#BDB49D;transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(20,59,44,.4);}
+  .service-media{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);}
+  .service-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+  .service:hover .service-media img{transform:scale(1.03);}
+  .service-body{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2);flex:1;}
+  .service h3{margin-bottom:0;}
+  .service p{color:var(--muted);font-size:1rem;}
+  .service-tag{
+    align-self:flex-start;margin-top:auto;padding-top:var(--s2);
+    font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--signal-ink);
+  }
+  .services-note{margin-top:var(--s5);color:var(--muted);font-size:.96rem;}
+  .services-note a{display:inline-flex;align-items:center;min-height:44px;color:var(--signal-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;}
+  .services-note a:hover{color:var(--pine);}
+  .photo-note{margin-top:var(--s2);font-size:.875rem;color:var(--muted);}
+
+  /* ---------- call band ---------- */
+  .call-band{
+    background:var(--signal);color:var(--pine-deep);
+    padding-block:clamp(32px,4vw,48px);
+  }
+  .call-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;}
+  .call-band h2{color:var(--pine-deep);font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:6px;}
+  .call-band p{font-size:1rem;max-width:52ch;color:#3B2E0C;}
+  .call-band-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .call-band .btn-dark{background:var(--pine-deep);color:var(--white);border-color:var(--pine-deep);}
+  .call-band .btn-dark:hover{background:var(--pine);border-color:var(--pine);}
+  .call-band .btn-line{border-color:rgba(20,59,44,.55);color:var(--pine-deep);}
+  .call-band .btn-line:hover{background:rgba(20,59,44,.1);}
+
+  /* ---------- reviews ---------- */
+  .review-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:var(--s4);
+  }
+  .review{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:var(--s4);display:flex;flex-direction:column;gap:var(--s3);
+  }
+  .stars{display:flex;gap:3px;color:var(--signal-ink);}
+  .stars svg{width:16px;height:16px;}
+  .review blockquote{font-size:1.02rem;color:var(--ink);line-height:1.55;flex:1;}
+  .review cite{font-style:normal;font-size:.86rem;font-weight:600;color:var(--muted);}
+  .rating-row{
+    display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;
+    margin-top:var(--s5);padding:var(--s4);
+    background:var(--pine);color:#EDF0EA;border-radius:var(--radius);
+  }
+  .rating-row strong{font-family:var(--font-head);font-size:1.6rem;color:var(--signal);line-height:1;}
+  .rating-row span{font-size:.98rem;color:#D3D8D1;}
+
+  /* ---------- book ---------- */
+  .contact-grid{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(32px,5vw,72px);align-items:center;
+  }
+  .contact-grid h2{margin-bottom:var(--s3);}
+  .contact-grid .contact-lead{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .contact-info{display:grid;gap:var(--s4);}
+  .contact-row{display:grid;grid-template-columns:24px minmax(0,1fr);gap:var(--s3);align-items:start;}
+  .contact-row svg{color:var(--signal);margin-top:3px;}
+  .contact-row dt{
+    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cream-faint);margin-bottom:2px;
+  }
+  .contact-row dd{font-size:1.0625rem;color:var(--white);font-weight:500;}
+  .contact-row dd a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--signal);font-weight:700;text-decoration:underline;
+    text-decoration-thickness:1.5px;text-underline-offset:3px;
+    overflow-wrap:anywhere;
+  }
+  .contact-row dd a:hover{color:var(--signal-bright);}
+  .contact-row dd small{display:block;font-size:.9rem;color:var(--cream-faint);font-weight:400;margin-top:2px;}
+
+  /* ---------- location ---------- */
+  .loc-grid{
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(32px,5vw,64px);align-items:start;
+  }
+  .loc-grid h2{margin-bottom:var(--s3);}
+  .loc-grid p{color:var(--muted);margin-bottom:var(--s4);}
+  .loc-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .loc-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:clamp(24px,3vw,32px);
+  }
+  .loc-card h3{margin-bottom:var(--s3);}
+  .loc-card address{font-style:normal;font-size:1.125rem;line-height:1.55;color:var(--ink);font-weight:500;margin-bottom:var(--s4);}
+  .loc-card address a{
+    display:inline-flex;align-items:center;min-height:44px;
+    color:var(--signal-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;
+  }
+  .loc-card address a:hover{color:var(--pine);}
+  .hours-table{width:100%;border-collapse:collapse;border-top:1px solid var(--line);}
+  .hours-table th,.hours-table td{
+    text-align:left;padding:9px 0;font-size:.97rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hours-table th{color:var(--muted);font-weight:600;width:46%;}
+  .hours-table td{color:var(--ink);font-weight:600;}
+  .hours-table tr:last-child th,.hours-table tr:last-child td{border-bottom:none;}
+  .loc-list{margin-top:var(--s3);display:grid;gap:var(--s2);}
+  .loc-list div{display:flex;justify-content:space-between;gap:var(--s3);font-size:.97rem;flex-wrap:wrap;}
+  .loc-list dt{color:var(--muted);font-weight:600;}
+  .loc-list dd{color:var(--ink);font-weight:600;}
+  .loc-list dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--signal-ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+  .loc-list dd a:hover{color:var(--pine);}
+
+  /* ---------- closing ---------- */
+  .closing{
+    background:var(--pine-deep);color:#F1F3EE;
+    border-top:4px solid var(--signal);
+    padding-block:clamp(56px,7vw,96px);
+    text-align:center;
+  }
+  .closing .wrap{display:flex;flex-direction:column;align-items:center;}
+  .closing h2{color:var(--white);max-width:18ch;margin-bottom:var(--s3);}
+  .closing p{color:var(--cream-soft);font-size:var(--fs-lead);margin-bottom:var(--s5);}
+  .closing-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+
+  /* ---------- footer ---------- */
+  .site-foot{background:#071A13;color:#C2CCC4;padding-block:var(--s7) var(--s5);}
+  .foot-grid{
+    display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);
+    gap:var(--s6);padding-bottom:var(--s6);border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:var(--s3);}
+  .foot-brand span{font-family:var(--font-head);font-weight:800;font-size:1.15rem;color:#F3F5F1;}
+  .foot-blurb{font-size:.9375rem;color:#A3AFA6;max-width:38ch;}
+  .foot-col h3{
+    font-family:var(--font-body);font-weight:700;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--signal);
+    margin-bottom:var(--s3);
+  }
+  .foot-col li{color:#C2CCC4;font-size:.95rem;}
+  .foot-col a{display:flex;align-items:center;min-height:44px;font-size:.95rem;color:#C2CCC4;text-decoration:none;overflow-wrap:anywhere;}
+  .foot-col a:hover{color:var(--white);text-decoration:underline;text-underline-offset:3px;}
+  .foot-col p{padding-block:2px;font-size:.95rem;color:#C2CCC4;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s2);
+    padding-top:var(--s4);font-size:.85rem;color:#8C9A90;
+  }
+
+  /* ---------- mobile bar ---------- */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
+    gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(12,38,28,.97);border-top:1px solid rgba(240,180,0,.4);
+    backdrop-filter:blur(6px);
+  }
+  .mobile-bar .btn{flex:1;min-height:52px;padding:0 10px;font-size:.93rem;white-space:nowrap;}
+  .mobile-bar .btn-ghost{flex:0 0 auto;padding:0 20px;font-size:.98rem;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1000px){
+    .hero-grid{grid-template-columns:1fr;gap:var(--s6);}
+    .hero-media{max-width:620px;}
+    .hero-badge{bottom:-20px;}
+    .facts-row{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .review-grid{grid-template-columns:1fr;}
+    .contact-grid,.loc-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:var(--s5);}
+    .foot-grid > div:first-child{grid-column:1 / -1;}
+  }
+  @media (max-width:880px){
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--pine-deep);border-bottom:1px solid rgba(240,180,0,.35);
+      box-shadow:0 24px 40px -20px rgba(0,0,0,.6);
+    }
+    .nav-links.open{display:block;}
+    .nav-links ul{flex-direction:column;align-items:stretch;gap:0;padding:var(--s2) clamp(20px,4vw,40px) var(--s3);}
+    .nav-links li + li{border-top:1px solid rgba(255,255,255,.1);}
+    .nav-links a{min-height:52px;font-size:1rem;}
+    .nav-toggle{display:inline-flex;}
+    .head-call{display:none;}
+  }
+  @media (max-width:700px){
+    :root{--header-h:66px;}
+    .section{padding-block:clamp(44px,8vw,56px);}
+    .mobile-bar{display:flex;}
+    body{padding-bottom:88px;}
+    .brand-name{font-size:1.05rem;}
+    .call-band .wrap{flex-direction:column;align-items:flex-start;}
+    .call-band-actions{width:100%;}
+    .call-band-actions .btn{flex:1;min-width:150px;}
+    .foot-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:520px){
+    .facts-row{gap:var(--s3);padding-block:var(--s4);}
+    .service-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+    .contact-actions .btn{width:100%;}
+    .loc-actions .btn{width:100%;}
+    .closing-actions{width:100%;}
+    .closing-actions .btn{width:100%;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{position:static;margin-top:var(--s3);border-radius:var(--radius);max-width:none;box-shadow:none;}
+  }
+  @media (max-width:400px){
+    .brand-sub{display:none;}
+    .facts-row{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  }
+</style>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Greenridge Tire, back to top">
+      <svg class="brand-mark" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="44" height="44" rx="10" fill="#143B2C"/>
+        <circle cx="22" cy="22" r="12" fill="none" stroke="#F5F3EC" stroke-width="6"/>
+        <circle cx="22" cy="22" r="4" fill="#F0B400"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Greenridge Tire</span>
+        <span class="brand-sub">Scranton, PA</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="siteNav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Tires &amp; services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="head-call" href="tel:+15709639500" aria-label="Call Greenridge Tire at (570) 963-9500">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      (570) 963-9500
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Tire sales &amp; service &middot; Scranton, PA</p>
+        <h1 id="hero-title">Greenridge Tire</h1>
+        <p class="hero-lead">New and used tires on Green Ridge Street. No appointment needed. Call the shop with your tire size, or stop in and ask.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15709639500">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 963-9500
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#services">See tires &amp; services</a>
+        </div>
+        <ul class="hero-points">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            4.8 on Google, 214 reviews
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            410 Green Ridge St, Scranton
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            Mon to Fri 8:30 to 6, Sat 8:30 to 4
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-photo">
+          <img src="assets/hero-tire-shop.jpg" width="1600" height="1067" alt="A mechanic in blue coveralls fits a tire onto a car raised in a repair shop." fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero-badge">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.5"></circle><path d="M12 3v4M12 17v4M3 12h4M17 12h4"></path></svg>
+          <p><strong>New and used tires in stock</strong><span>No appointment needed &middot; Under new management</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="facts" aria-label="Why choose Greenridge Tire">
+    <div class="wrap">
+      <div class="facts-row">
+        <div class="fact">
+          <strong>4.8 out of 5 on Google</strong>
+          <span>From 214 Google reviews</span>
+        </div>
+        <div class="fact">
+          <strong>New and used tires</strong>
+          <span>Both in stock at the shop</span>
+        </div>
+        <div class="fact">
+          <strong>No appointment needed</strong>
+          <span>Stop in or call ahead</span>
+        </div>
+        <div class="fact">
+          <strong>Under new management</strong>
+          <span>Serving Scranton since Dec 2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section on-paper" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Tires &amp; services</p>
+        <h2 id="services-title">New tires, used tires and the work around them.</h2>
+        <p>Greenridge Tire sells new and used tires and does the mounting, balancing and repair work that goes with them. Here is what the shop advertises.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-new-tires.jpg" width="1200" height="1796" alt="A stack of new tires with an alloy wheel resting on top in a garage." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>New tires</h3>
+            <p>New tires in stock. Call the shop with your tire size and ask what it has for your vehicle.</p>
+            <span class="service-tag">New tires in stock</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-used-tires.jpg" width="1200" height="1800" alt="Tall stacks of used car tires stored in rows at a tire shop." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Used tires</h3>
+            <p>Used tires for a lower price. The shop keeps a large stock of used sizes on hand.</p>
+            <span class="service-tag">Affordable option</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-install.jpg" width="1200" height="1251" alt="A mechanic checks the wheel of a car raised on a lift in a repair garage." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Tire installation</h3>
+            <p>Tire installation for the tires you buy here. Most cars are in and out the same visit.</p>
+            <span class="service-tag">Same visit</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-mount-balance.jpg" width="1200" height="1800" alt="A mechanic in blue coveralls uses an impact wrench to tighten a wheel on a car." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Mounting and balancing</h3>
+            <p>Mounting and balancing so the new tire sits right and the ride stays smooth.</p>
+            <span class="service-tag">Mount &amp; balance</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-tire-repair.jpg" width="1200" height="800" alt="Gloved hands use a socket wrench on the wheel bolts of a car tire." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Tire repair</h3>
+            <p>Tire repair for a leak, a nail or a slow flat. Stop in and the shop will take a look.</p>
+            <span class="service-tag">Walk in</span>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service-media">
+            <img src="assets/svc-rotation.jpg" width="1200" height="942" alt="A mechanic crouches to fit a wheel onto a van inside a tire shop." loading="lazy" decoding="async">
+          </figure>
+          <div class="service-body">
+            <h3>Tire rotation and TPMS repair</h3>
+            <p>Tire rotation to even out wear, plus tire pressure monitor (TPMS) repair.</p>
+            <span class="service-tag">Ask the shop</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="services-note">Not sure what size you need? <a href="tel:+15709639500" aria-label="Call Greenridge Tire at (570) 963-9500">Call (570) 963-9500</a> and the shop will check.</p>
+      <p class="photo-note">Demo photos are free stock images from Pexels. They are not photos of this business.</p>
+    </div>
+  </section>
+
+  <!-- ============ CALL BAND ============ -->
+  <section class="call-band" aria-label="Call or email the shop">
+    <div class="wrap">
+      <div>
+        <h2>Need a tire today?</h2>
+        <p>Call the shop with your tire size. No appointment needed, you can also just stop in.</p>
+      </div>
+      <div class="call-band-actions">
+        <a class="btn btn-dark" href="tel:+15709639500">Call (570) 963-9500</a>
+        <a class="btn btn-line" href="mailto:Greenridgetirellc@gmail.com">Email the shop</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section on-cream" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What drivers say</p>
+        <h2 id="reviews-title">Rated 4.8 out of 5 by Scranton drivers.</h2>
+        <p>Here are a few words from Google reviews of the shop on Green Ridge Street.</p>
+      </div>
+
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;Always have my size and it never takes long. The guys are polite, super helpful.&rdquo;</blockquote>
+          <cite>Google review &middot; Scranton, PA</cite>
+        </article>
+
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;Super affordable tires, fast and friendly service.&rdquo;</blockquote>
+          <cite>Google review &middot; June 2026</cite>
+        </article>
+
+        <article class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01z"></path></svg>
+          </div>
+          <blockquote>&ldquo;They have always been good to me and my cars.&rdquo;</blockquote>
+          <cite>Google review &middot; Scranton, PA</cite>
+        </article>
+      </div>
+
+      <div class="rating-row">
+        <strong>4.8 / 5</strong>
+        <span>Average from 214 Google reviews for Greenridge Tire, 410 Green Ridge St, Scranton.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOK ============ -->
+  <section class="section on-dark" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Call or email the shop</p>
+        <h2 id="contact-title">Tell us your tire size and what you need.</h2>
+        <p class="contact-lead">Call with your tire size and the shop will tell you what is in stock. If you send an email, include your vehicle and the size you need.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="tel:+15709639500">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (570) 963-9500
+          </a>
+          <a class="btn btn-ghost btn-lg" href="mailto:Greenridgetirellc@gmail.com">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+            Email the shop
+          </a>
+        </div>
+      </div>
+
+      <dl class="contact-info">
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+15709639500">(570) 963-9500</a><small>The fastest way to check your size.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:Greenridgetirellc@gmail.com">Greenridgetirellc@gmail.com</a><small>Include your vehicle and tire size.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+          <div>
+            <dt>Hours</dt>
+            <dd>Mon to Fri, 8:30 AM to 6 PM<small>Saturday 8:30 AM to 4 PM. Closed Sunday.</small></dd>
+          </div>
+        </div>
+        <div class="contact-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <div>
+            <dt>Address</dt>
+            <dd><a href="https://maps.google.com/?q=410+Green+Ridge+St,+Scranton,+PA+18509" target="_blank" rel="noopener">410 Green Ridge St, Scranton, PA 18509</a></dd>
+          </div>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="section on-white" id="visit" aria-labelledby="visit-title">
+    <div class="wrap loc-grid">
+      <div>
+        <p class="eyebrow">Where we are</p>
+        <h2 id="visit-title">On Green Ridge Street in Scranton.</h2>
+        <p>Greenridge Tire is at 410 Green Ridge St, Scranton, PA 18509. No appointment needed, so stop in during shop hours or call first with your tire size.</p>
+        <div class="loc-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=410+Green+Ridge+St,+Scranton,+PA+18509" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 3 10l7 3 3 7z"></path></svg>
+            Get directions
+          </a>
+          <a class="btn btn-line" href="tel:+15709639500">Call (570) 963-9500</a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <h3>Visit the shop</h3>
+        <address>
+          410 Green Ridge St<br>
+          Scranton, PA 18509<br>
+          <a href="https://maps.google.com/?q=410+Green+Ridge+St,+Scranton,+PA+18509" target="_blank" rel="noopener">Open in Maps</a>
+        </address>
+        <table class="hours-table">
+          <caption class="sr-only" style="position:absolute;left:-9999px;">Shop hours</caption>
+          <tbody>
+            <tr><th scope="row">Monday to Friday</th><td>8:30 AM to 6 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>8:30 AM to 4 PM</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <dl class="loc-list">
+          <div><dt>Phone</dt><dd><a href="tel:+15709639500">(570) 963-9500</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:Greenridgetirellc@gmail.com">Greenridgetirellc@gmail.com</a></dd></div>
+          <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/profile.php?id=61573401501183" target="_blank" rel="noopener">Greenridge Tire</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CALL TO ACTION ============ -->
+  <section class="closing on-ink" aria-labelledby="closing-title">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h2 id="closing-title">Ready for new tires or a tire repair?</h2>
+      <p>Call Greenridge Tire or send an email. No appointment needed.</p>
+      <div class="closing-actions">
+        <a class="btn btn-primary btn-lg" href="tel:+15709639500">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call (570) 963-9500
+        </a>
+        <a class="btn btn-ghost btn-lg" href="mailto:Greenridgetirellc@gmail.com">Email the shop</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="38" height="38" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="44" height="44" rx="10" fill="#143B2C"/>
+            <circle cx="22" cy="22" r="12" fill="none" stroke="#F5F3EC" stroke-width="6"/>
+            <circle cx="22" cy="22" r="4" fill="#F0B400"/>
+          </svg>
+          <span>Greenridge Tire</span>
+        </div>
+        <p class="foot-blurb">New and used tires in Scranton, PA. Tire installation, mounting and balancing, tire repair, rotation and TPMS repair. No appointment needed.</p>
+      </div>
+
+      <div class="foot-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15709639500">(570) 963-9500</a></li>
+          <li><a href="mailto:Greenridgetirellc@gmail.com">Greenridgetirellc@gmail.com</a></li>
+          <li><a href="https://maps.google.com/?q=410+Green+Ridge+St,+Scranton,+PA+18509" target="_blank" rel="noopener">410 Green Ridge St, Scranton, PA 18509</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h3>Visit</h3>
+        <ul>
+          <li>Mon to Fri: 8:30 AM to 6 PM</li>
+          <li>Saturday: 8:30 AM to 4 PM</li>
+          <li>Sunday: Closed</li>
+          <li><a href="https://www.facebook.com/profile.php?id=61573401501183" target="_blank" rel="noopener">Facebook page</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>Demo site prepared for Greenridge Tire by <a href="https://modularitynet.com" target="_blank" rel="noopener" style="color:inherit;">Modularity Networks</a>.</p>
+      <p>Demo photos are stock images from Pexels.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="group" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15709639500" aria-label="Call Greenridge Tire at (570) 963-9500">Call the shop</a>
+  <a class="btn btn-ghost" href="#contact" aria-label="Jump to contact details">Contact</a>
+</div>
+
+<script>
+  (function(){
+    var toggle = document.getElementById('navToggle');
+    var nav = document.getElementById('siteNav');
+    if(toggle && nav){
+      toggle.addEventListener('click', function(){
+        var open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      nav.addEventListener('click', function(e){
+        if(e.target.closest('a')){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.setAttribute('aria-label','Open menu');
+        }
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>

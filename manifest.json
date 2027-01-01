@@ -1650,5 +1650,13 @@
     "category": "Painting",
     "region": "Wallenpaupack",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "greenridge-tire-scranton",
+    "name": "Greenridge Tire",
+    "location": "Scranton, PA",
+    "category": "Tire Shop",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]
