@@ -1683,5 +1683,13 @@
     "category": "Barber Shop",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "jps-landscaping-scranton",
+    "name": "JP's Landscaping",
+    "location": "Scranton, PA",
+    "category": "Landscaping & Snow Removal",
+    "region": "Scranton",
+    "added": "2027-01-01"
   }
 ]

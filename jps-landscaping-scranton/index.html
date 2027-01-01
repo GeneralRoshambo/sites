@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<!-- © 2027 Modularity Networks (modularitynet.com). Demo site prepared for JP's Landscaping. All rights reserved. Not licensed for reuse or redistribution without written permission from Modularity Networks. -->
+<!-- Demo photography from Pexels, not photos of the business.
+     Man on a riding mower on a sunny lawn (hero): Vaan Photography, photo 12087398. Push mower in low sun: Magic K, photo 6728930.
+     Man trimming grass with a string trimmer: Berna, photo 16265609. Close-up of hedge shears: Magda Ehlers, photo 38936347.
+     Two workers shoveling mulch: Greta Hoffman, photo 7728705. Broom and shovel clearing leaves: Sergei Starostin, photo 29192617.
+     Flagstone garden patio: Brett A, photo 37785078. Snowblower clearing a driveway: Zeeshaan Shabbir, photo 11049307. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lawn Care, Landscaping &amp; Snow Removal in Scranton, PA | JP's Landscaping</title>
+<meta name="description" content="JP's Landscaping keeps Scranton yards cut, clean and clear: mowing, mulch, cleanups, retaining walls, patios, fences and snow plowing. Rated 4.9 on Google. Call (570) 335-5148.">
+<meta name="theme-color" content="#143524">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%23143524'/%3E%3Cpath d='M23 9c6 3 9 8 9 15-5 0-8-2-10-5-1 4-4 7-9 9 0-8 3-15 10-19z' fill='%237FB069'/%3E%3Cpath d='M22 34c1-6 1-11 2-16' stroke='%23E8B23A' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14251B; --pine:#1D4B33; --pine-d:#143524; --leaf:#7FB069; --leaf-d:#4E7F45;
+  --amber:#E8B23A; --amber-d:#C8921F; --rust:#A8441F;
+  --paper:#FBF8F1; --cream:#F3EDDF; --white:#fff; --text:#28342C; --muted:#57645B; --line:#DDD5C3;
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Inter',system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--text);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3,.disp{font-family:'Fraunces',Georgia,serif;font-weight:700;color:var(--ink);line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+h1 em,h2 em{font-style:italic;font-weight:700;color:var(--rust)}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pine);background:rgba(127,176,105,.2);padding:8px 14px;border-radius:100px}
+.kicker svg{flex:0 0 auto;color:var(--leaf-d)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--ink);color:#fff;padding:12px 20px;border-radius:0 0 10px 0;font-weight:600}
+.skip:focus{left:0}
+section[id]{scroll-margin-top:96px}
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:100;background:rgba(251,248,241,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:48px;flex:0 0 auto}
+.brand .mark{width:42px;height:42px;flex:0 0 auto}
+.brand b{display:block;font-family:'Fraunces',serif;font-weight:900;font-size:1.32rem;line-height:1;color:var(--ink);white-space:nowrap}
+.brand small{display:block;font-size:.64rem;letter-spacing:.17em;text-transform:uppercase;color:var(--leaf-d);font-weight:700;margin-top:3px}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 13px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--text);border-radius:10px}
+.nav a:hover{color:var(--pine);background:var(--cream)}
+.nav a.navcta{background:var(--pine);color:#fff;margin-left:10px;padding:11px 20px;border-radius:100px;font-weight:700;font-size:.9rem}
+.nav a.navcta:hover{background:var(--pine-d);color:#fff}
+.headcall{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--ink);text-decoration:none;font-size:.95rem;min-height:44px;padding:0 4px}
+.headcall:hover{color:var(--rust)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px;min-width:46px;min-height:46px;border-radius:10px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:13px 26px;border-radius:100px;text-decoration:none;font-family:'Inter',sans-serif;font-weight:700;font-size:.98rem;border:2px solid transparent;cursor:pointer;transition:background-color .18s,color .18s,border-color .18s,transform .18s}
+.btn svg{flex:0 0 auto}
+.btn.solid{background:var(--pine);color:#fff}.btn.solid:hover{background:var(--pine-d)}
+.btn.amber{background:var(--amber);color:var(--ink)}.btn.amber:hover{background:#F2C257}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#B9B19E}.btn.ghost:hover{border-color:var(--ink);background:var(--white)}
+.btn.light{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}.btn.light:hover{background:#fff;color:var(--pine-d);border-color:#fff}
+.btn.block{width:100%}
+/* ---------- hero ---------- */
+.hero{padding:clamp(36px,5.5vw,72px) 0 0;background:linear-gradient(180deg,#FBF8F1 0%,#F6F1E5 100%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(32px,5vw,64px);align-items:center;padding-bottom:clamp(40px,5vw,68px)}
+.hero h1{font-size:clamp(2.55rem,5.6vw,4rem);margin-top:20px;max-width:13ch}
+.hero .lead{margin-top:20px;font-size:1.15rem;line-height:1.6;color:var(--muted);max-width:46ch}
+.herobtns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.herometa{list-style:none;margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.95rem;font-weight:500;color:var(--text)}
+.herometa li{display:flex;align-items:center;gap:8px}
+.herometa svg{color:var(--pine);flex:0 0 auto}
+.heroart{position:relative;padding:14px 0 0 0}
+.herocard{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 26px 50px -28px rgba(20,37,27,.55);background:#fff}
+.herocard img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 60%}
+.herocard figcaption{position:absolute;left:12px;bottom:12px;background:rgba(20,37,27,.86);color:#F4EFE2;font-size:.72rem;font-weight:500;padding:6px 12px;border-radius:100px}
+.heroart:before{content:"";position:absolute;right:-26px;top:-4px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F6CE69,#E8B23A 70%);opacity:.9;z-index:0}
+.herocard,.status,.seal{position:relative;z-index:1}
+.status{display:flex;gap:13px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-top:16px;box-shadow:0 14px 26px -20px rgba(20,37,27,.45)}
+.status .dot{width:11px;height:11px;border-radius:50%;background:var(--leaf-d);margin-top:6px;flex:0 0 auto;box-shadow:0 0 0 4px rgba(127,176,105,.25)}
+.status b{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.status strong{display:block;font-size:1.04rem;color:var(--pine);line-height:1.3}
+.status span.det{display:block;font-size:.9rem;color:var(--muted)}
+.status.closed .dot{background:var(--rust);box-shadow:0 0 0 4px rgba(168,68,31,.18)}
+.status.closed strong{color:var(--rust)}
+.seal{position:absolute;right:-8px;top:-8px;z-index:2;width:104px;height:104px;border-radius:50%;background:var(--pine-d);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(7deg);box-shadow:0 12px 24px -14px rgba(0,0,0,.6);border:3px solid var(--amber)}
+.seal b{font-family:'Fraunces',serif;font-size:1.5rem;line-height:1}
+.seal span{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;max-width:7.5em;line-height:1.25;margin-top:3px}
+.mowstripe{height:26px;background:repeating-linear-gradient(100deg,var(--pine) 0 46px,#2A6042 46px 92px)}
+/* ---------- ticker ---------- */
+.ticker{background:var(--ink);color:#EFE9DA;padding:14px 0}
+.ticker .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;align-items:center;font-family:'Fraunces',serif;font-size:1.02rem;font-weight:600}
+.ticker i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block}
+/* ---------- sections ---------- */
+section{padding:clamp(48px,6.5vw,96px) 0}
+.sec-head{max-width:60ch;margin-bottom:clamp(28px,3.6vw,48px)}
+.sec-head h2{font-size:clamp(2rem,4.3vw,3.05rem);margin-top:12px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:1.08rem}
+.alt{background:var(--cream)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+/* service cards */
+.scard{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px 26px 26px;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s,border-color .18s}
+.scard:hover{transform:translateY(-4px);border-color:#B9C9AE;box-shadow:0 22px 38px -26px rgba(20,37,27,.5)}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--cream);display:flex;align-items:center;justify-content:center;color:var(--pine);margin-bottom:18px}
+.scard:nth-child(3n+2) .ico{background:rgba(127,176,105,.2)}
+.scard:nth-child(3n) .ico{background:rgba(232,178,58,.28)}
+.scard h3{font-size:1.5rem;line-height:1.12}
+.scard p{color:var(--muted);font-size:1rem;margin-top:10px}
+.scard .tags{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;gap:7px}
+.scard .tags span{font-size:.76rem;font-weight:600;color:var(--pine-d);background:var(--cream);border-radius:100px;padding:5px 11px}
+/* inline call strip */
+.callstrip{background:var(--pine);color:#EAF1E6;border-radius:22px;padding:clamp(26px,4vw,42px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:34px;position:relative;overflow:hidden}
+.callstrip:after{content:"";position:absolute;right:-40px;bottom:-70px;width:220px;height:220px;border-radius:50%;background:rgba(127,176,105,.18)}
+.callstrip h3{color:#fff;font-size:clamp(1.5rem,2.6vw,2rem);max-width:22ch}
+.callstrip p{font-size:.98rem;color:#D5E2D0;margin-top:8px;max-width:52ch}
+.callstrip .btnrow{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+/* seasons */
+.seasons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.season{background:var(--white);border-radius:18px;padding:24px 22px;border:1px solid var(--line);border-top:6px solid var(--leaf-d)}
+.season.sp{border-top-color:#8DB255}.season.su{border-top-color:#2E6B45}.season.fa{border-top-color:#C56A2B}.season.wi{border-top-color:#5B84A8}
+.season h3{font-size:1.45rem;display:flex;align-items:center;gap:9px}
+.season .when{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:6px}
+.season ul{list-style:none;margin-top:14px}
+.season li{position:relative;padding-left:20px;font-size:.97rem;margin-bottom:8px;color:var(--text)}
+.season li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--leaf)}
+/* band */
+.band{background:var(--pine-d);color:#EAF1E6;padding:clamp(38px,5vw,58px) 0}
+.band .wrap{display:flex;flex-wrap:wrap;gap:26px 20px;justify-content:space-between}
+.stat{flex:1 1 180px;min-width:0}
+.stat b{font-family:'Fraunces',serif;font-size:clamp(2.1rem,3.6vw,2.9rem);color:var(--amber);display:block;line-height:1.05}
+.stat span{display:block;font-size:.83rem;font-weight:600;color:#C7D7C2;text-transform:uppercase;letter-spacing:.07em;margin-top:6px;max-width:24ch}
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(30px,5vw,64px);align-items:center}
+.split h2{font-size:clamp(1.95rem,3.7vw,2.8rem);margin-top:12px}
+.split p{color:var(--muted);margin-top:14px;margin-bottom:0}
+.checklist{list-style:none;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.checklist li{position:relative;padding-left:30px;font-weight:500;font-size:.99rem}
+.checklist li svg{position:absolute;left:0;top:3px;color:var(--leaf-d)}
+.photoround{position:relative}
+.photoround img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 24px 46px -28px rgba(20,37,27,.55);object-position:center 30%}
+.photoround .chip{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(251,248,241,.95);border-radius:14px;padding:14px 16px;font-size:.9rem;font-weight:600;color:var(--ink);display:flex;gap:10px;align-items:center}
+.photoround .chip svg{color:var(--rust);flex:0 0 auto}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gallery figure{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figure:nth-child(2) img{object-position:center 30%}
+.gallery figure:nth-child(1) img{object-position:center 55%}
+.gallery figure:nth-child(6) img{object-position:center 62%}
+.gallery figcaption{padding:14px 18px 16px;font-size:.9rem;color:var(--muted)}
+.gallery figcaption b{display:block;font-family:'Fraunces',serif;font-size:1.12rem;color:var(--ink);margin-bottom:2px}
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.review{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px 26px 22px;display:flex;flex-direction:column;gap:12px}
+.stars{color:var(--amber-d);font-size:1rem;letter-spacing:.14em;line-height:1}
+.review p{font-size:1.02rem;color:var(--text)}
+.review footer{margin-top:auto;font-size:.86rem;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:10px}
+.review footer .av{width:36px;height:36px;border-radius:50%;background:var(--cream);color:var(--pine);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:1rem;flex:0 0 auto}
+.review footer b{display:block;color:var(--ink);font-size:.92rem}
+/* faq */
+.faq{max-width:820px}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;font-family:'Fraunces',serif;font-weight:700;font-size:1.16rem;color:var(--ink);min-height:56px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--cream);color:var(--pine);display:flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif;font-size:1.1rem;font-weight:600;transition:transform .18s}
+.faq details[open] summary .plus{transform:rotate(45deg);background:var(--amber)}
+.faq details p{padding:0 22px 20px;color:var(--muted);max-width:68ch}
+.faq details a{color:var(--pine);font-weight:600;text-decoration:underline;text-decoration-color:var(--amber-d);text-underline-offset:3px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4.5vw,56px);align-items:start}
+.info .big{display:inline-flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:900;font-size:clamp(1.7rem,3.4vw,2.25rem);color:var(--ink);text-decoration:none;line-height:1.1;margin-bottom:26px}
+.info .big:hover{color:var(--rust)}
+.info .big svg{color:var(--pine);flex:0 0 auto}
+.info b.lbl{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf-d);margin-bottom:5px;font-weight:700}
+.info .row{margin-bottom:22px;font-size:1.03rem}
+.info .row a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--amber-d);text-decoration-thickness:2px;text-underline-offset:3px}
+.info .row a:hover{color:var(--rust)}
+.info address{font-style:normal}
+.hours{width:100%;max-width:340px;border-collapse:collapse;font-size:.98rem;background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.hours th,.hours td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.hours th{font-weight:600;color:var(--text)}
+.hours td{color:var(--muted);text-align:right}
+.area-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.area-chips span{font-size:.83rem;font-weight:600;color:var(--pine-d);background:rgba(127,176,105,.2);padding:6px 12px;border-radius:100px}
+.social{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;color:var(--pine);text-decoration:underline;text-decoration-color:var(--amber-d);text-underline-offset:3px}
+.social:hover{color:var(--rust)}
+.formcard{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3.2vw,38px);box-shadow:0 24px 46px -34px rgba(20,37,27,.45)}
+.formcard h2{font-size:clamp(1.7rem,2.6vw,2.05rem)}
+.formcard>p.note{color:var(--muted);font-size:.95rem;margin-top:8px}
+form label{display:block;font-size:.86rem;font-weight:700;margin:16px 0 6px;color:var(--ink)}
+form .req{color:var(--rust)}
+form input,form select,form textarea{width:100%;padding:12px 14px;border:2px solid #D9D1BF;border-radius:12px;font-family:inherit;font-size:1rem;background:var(--paper);color:var(--text);min-height:48px}
+form textarea{min-height:110px;resize:vertical}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--pine);outline:3px solid var(--amber);outline-offset:1px}
+form .field.invalid input,form .field.invalid select,form .field.invalid textarea{border-color:var(--rust);background:#FCF4EF}
+form .err{display:none;color:var(--rust);font-size:.85rem;font-weight:600;margin-top:6px}
+form .field.invalid .err{display:block}
+form button{margin-top:22px;border:0}
+.form-ok{display:none;margin-top:18px;padding:15px 18px;background:var(--cream);border-left:5px solid var(--leaf-d);border-radius:12px;font-size:.96rem}
+.form-ok.show{display:block}
+.form-ok b{display:block;color:var(--ink);margin-bottom:2px}
+.form-ok a{color:var(--pine);font-weight:700}
+/* cta */
+.cta{background:var(--ink);color:#EFE9DA;text-align:center;position:relative;overflow:hidden}
+.cta:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(100deg,var(--pine) 0 40px,#2A6042 40px 80px)}
+.cta h2{color:#fff;font-size:clamp(2rem,4.6vw,3.15rem);margin:14px auto 14px;max-width:20ch}
+.cta p{color:#C4D1BF;max-width:50ch;margin:0 auto 28px}
+.cta .btnrow{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+/* footer */
+footer.ft{background:var(--pine-d);color:#C3D2BE;padding:58px 0 26px}
+footer.ft .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.25fr;gap:34px;margin-bottom:34px}
+footer.ft h4{font-family:'Fraunces',serif;font-size:1.08rem;color:var(--amber);margin-bottom:12px}
+footer.ft a{color:#C3D2BE;text-decoration:none;display:flex;align-items:center;min-height:38px;font-size:.93rem}
+footer.ft a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+footer.ft address{font-style:normal;font-size:.93rem;line-height:1.55;margin-top:4px}
+footer.ft .fbrand b{display:block;font-family:'Fraunces',serif;font-size:1.3rem;color:#fff;font-weight:900}
+footer.ft p.desc{font-size:.94rem;max-width:34ch;margin-top:10px}
+.legal{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;font-size:.8rem;color:#9DB09A;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.disclaimer{background:var(--amber);color:var(--ink);text-align:center;font-size:.84rem;padding:10px 14px;font-weight:600}
+.disclaimer a{color:var(--ink)}
+/* mobile bar */
+.mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:120;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,241,.98);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.mobile-bar .btn{flex:1;padding:12px 8px;font-size:.88rem;min-height:50px}
+.mobile-bar .btn.call{flex:1.3;background:var(--pine);color:#fff}
+.callnum-short{display:none}
+/* ---------- responsive ---------- */
+@media(max-width:1040px){
+  .headcall{display:none}
+}
+@media(max-width:960px){
+  .nav{position:fixed;inset:78px 0 auto 0;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:8px 0 16px;display:none;border-bottom:1px solid var(--line);box-shadow:0 22px 34px -24px rgba(20,37,27,.5)}
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:14px 5vw;min-height:52px;border-radius:0}
+  .nav a.navcta{margin:12px 5vw 0;justify-content:center}
+  .burger{display:block}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero h1{max-width:15ch}
+  .heroart{max-width:640px}
+  .seasons{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:32px}
+  .photoround{max-width:560px}
+  .photoround img{aspect-ratio:4/3}
+  .contact-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+}
+@media(max-width:820px){
+  .g3{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  footer.ft .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  body{padding-bottom:86px}
+  .mobile-bar{display:flex}
+  section{padding:clamp(44px,8vw,56px) 0}
+  .callstrip{padding:26px 22px}
+  .band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px 18px}
+  .stat b{font-size:2.2rem}
+}
+@media(max-width:600px){
+  .g3,.gallery{grid-template-columns:1fr}
+  .gallery img{aspect-ratio:16/10}
+  .checklist{grid-template-columns:1fr}
+  .herobtns .btn{width:100%}
+  .hero h1{font-size:clamp(2.3rem,10.5vw,3rem)}
+  .seal{width:88px;height:88px;right:2px;top:-6px}
+  .seal b{font-size:1.25rem}
+  .seal span{font-size:.56rem}
+  .herocard{border-radius:18px}
+  .topin{height:68px}
+  .nav{inset:70px 0 auto 0}
+  section[id]{scroll-margin-top:82px}
+  footer.ft .cols{grid-template-columns:1fr}
+  .cta .btnrow .btn{width:100%}
+  .mobile-bar .btn{font-size:.84rem}
+  .callnum-full{display:none}
+  .callnum-short{display:inline}
+}
+@media(max-width:380px){
+  .brand b{font-size:1.14rem}
+  .brand .mark{width:36px;height:36px}
+  .seasons{grid-template-columns:1fr}
+  .hero h1{font-size:2.2rem}
+  .btn{padding:12px 18px;font-size:.92rem}
+  .mobile-bar .btn{font-size:.78rem}
+  .seal{width:78px;height:78px}
+  .seal b{font-size:1.1rem}
+  .seal span{font-size:.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+<div class="wrap topin">
+  <a class="brand" href="#top" aria-label="JP's Landscaping, back to top">
+    <svg class="mark" viewBox="0 0 44 44" fill="none" aria-hidden="true" focusable="false"><rect width="44" height="44" rx="11" fill="#143524"/><path d="M23 8c7 4 10 9 10 17-6 0-9-2-11-6-1 5-5 8-11 10 0-9 4-17 12-21z" fill="#7FB069"/><path d="M22 36c1-7 1-12 2-18" stroke="#E8B23A" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <span><b>JP's Landscaping</b><small>Scranton, Pennsylvania</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#seasons">Seasons</a>
+    <a href="#work">Our Work</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a class="navcta" href="#estimate">Get an Estimate</a>
+  </nav>
+  <a class="headcall" href="tel:+1570335148"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (570) 335-5148</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
+</div>
+</header>
+
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+  <div>
+    <span class="kicker"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 9-10 1 6-1 11-6 14"/><path d="M11 20c1-4 3-7 7-9"/></svg> Scranton, PA &middot; Lawn Care &amp; Snow Removal</span>
+    <h1>Lawn care and <em>snow removal</em> that shows up.</h1>
+    <p class="lead">Jose and his crew keep Scranton yards cut, clean and clear all year. Mowing, mulch, cleanups, retaining walls, patios and snow plowing, all from one crew.</p>
+    <div class="herobtns">
+      <a class="btn solid" href="#estimate">Get an Estimate</a>
+      <a class="btn ghost" href="tel:+1570335148"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (570) 335-5148</a>
+    </div>
+    <ul class="herometa" aria-label="At a glance">
+      <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> 536 N Bromley Ave, Scranton</li>
+      <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon&ndash;Sat, 8 am&ndash;5 pm</li>
+      <li><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" style="color:var(--amber-d)"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg> 4.9 stars on Google (31 reviews)</li>
+    </ul>
+  </div>
+  <div class="heroart">
+    <div class="seal" aria-hidden="true"><b>4.9&#9733;</b><span>31 Google reviews</span></div>
+    <figure class="herocard">
+      <img src="assets/hero-mowing.jpg" width="1600" height="1067" alt="A man riding a lawn mower across a sunny, freshly cut lawn with trees behind him. Demo photo from Pexels, not a photo of this business." fetchpriority="high">
+      <figcaption>Demo photo &middot; Pexels</figcaption>
+    </figure>
+    <div class="status" id="open-status" aria-live="polite"><span class="dot" aria-hidden="true"></span><div><b>Right now</b><strong>Hours</strong><span class="det">Monday to Saturday, 8 am to 5 pm. Closed Sunday.</span></div></div>
+  </div>
+</div>
+<div class="mowstripe" aria-hidden="true"></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="wrap">
+  <span>Lawn Mowing</span><i></i><span>Hedge &amp; Tree Trimming</span><i></i><span>Mulch</span><i></i><span>Cleanups</span><i></i><span>Retaining Walls</span><i></i><span>Patios</span><i></i><span>Fences</span><i></i><span>Snow &amp; Salting</span>
+</div></div>
+
+<section id="services">
+<div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">What we do</span>
+    <h2>One crew for every season of the yard</h2>
+    <p>JP's Landscaping covers the whole list: lawn maintenance, shrub and tree trimming, new mulch, spring and fall cleanups, leaf blowing, weed control, junk removal, retaining walls, patios, fences and snow removal. Just ask and Jose will tell you what your yard needs.</p>
+  </div>
+  <div class="g3">
+    <article class="scard">
+      <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20V9l4-3 4 3v11"/><path d="M13 20v-7l3-2 3 2v7"/><path d="M8 20v-4h3v4"/></svg></div>
+      <h3>Lawn Maintenance</h3>
+      <p>Weekly grass cutting, trimming and edging for Scranton yards. Weed control, plus lawn repair and new seed after digging, sidewalk or driveway work.</p>
+      <div class="tags"><span>Weekly cuts</span><span>Trimming &amp; edging</span><span>Lawn repair</span></div>
+    </article>
+    <article class="scard">
+      <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-8"/><path d="M12 14c0-4 3-8 7-9 0 5-2 9-7 9z"/><path d="M12 14c0-3-2-7-6-8 0 4 2 8 6 8z"/><path d="M8 22h8"/></svg></div>
+      <h3>Trees, Shrubs &amp; Hedges</h3>
+      <p>Shrub and hedge trimming, tree trimming and tree service. Reviewers say Jose knows his plants, trees and flowers, and he will tell you what to cut and what to leave.</p>
+      <div class="tags"><span>Hedge trimming</span><span>Tree service</span><span>Shrub care</span></div>
+    </article>
+    <article class="scard">
+      <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c3-6 9-9 16-9"/><path d="M4 18h16"/><path d="M7 18c1-4 4-7 9-8"/><path d="M3 21h18"/></svg></div>
+      <h3>Mulch &amp; Garden Beds</h3>
+      <p>New mulch installation, weeding and bed clean-outs. Old mulch and dead shrubs pulled, fresh beds edged, and new plantings set in place.</p>
+      <div class="tags"><span>New mulch</span><span>Weeding</span><span>Bed edging</span></div>
+    </article>
+    <article class="scard">
+      <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-2 6-5 8-9"/><path d="M20 4c-6 1-10 4-12 9"/><path d="M8 21h12"/><path d="M17 13l3-3"/></svg></div>
+      <h3>Spring &amp; Fall Cleanups</h3>
+      <p>Leaf blowing and vacuuming, fallen branches, cut trees and junk removal. One call gets the yard ready for summer or clears it out before the snow.</p>
+      <div class="tags"><span>Leaf removal</span><span>Cleanups</span><span>Junk removal</span></div>
+    </article>
+    <article class="scard">
+      <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V11h14v10"/><path d="M5 11h14"/><path d="M9 11V7h6v4"/><path d="M8 15h2M14 15h2"/></svg></div>
+      <h3>Retaining Walls, Patios &amp; Fences</h3>
+      <p>Retaining walls, patios and stonework, plus wooden fence building and light construction. Old stone, concrete and truckloads of debris are hauled away.</p>
+      <div class="tags"><span>Retaining walls</span><span>Patios</span><span>Wooden fences</span></div>
+    </article>
+    <article class="scard">
+      <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M4.9 5.9l14.2 12.2M19.1 5.9L4.9 18.1"/><path d="M12 6l-2-2M12 6l2-2M12 18l-2 2M12 18l2 2M7 8l-2.4-.6M17 16l2.4.6M17 8l2.4-.6M7 16l-2.4.6"/></svg></div>
+      <h3>Snow Removal &amp; Salting</h3>
+      <p>Driveways, sidewalks and commercial lots. Plowing, snow blowing, shoveling and salting. The crew follows up after a storm to clear what the plows leave behind.</p>
+      <div class="tags"><span>Plowing</span><span>Salting</span><span>Commercial</span></div>
+    </article>
+  </div>
+  <div class="callstrip">
+    <div>
+      <h3>Need a hand with the yard this week?</h3>
+      <p>Call Jose for a straightforward answer on what the job needs and what it will cost.</p>
+    </div>
+    <div class="btnrow">
+      <a class="btn amber" href="tel:+1570335148"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call (570) 335-5148</a>
+      <a class="btn light" href="#estimate">Get an Estimate</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="seasons" class="alt">
+<div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">The year at a glance</span>
+    <h2>What the crew is doing in each season</h2>
+    <p>Scranton weather does not sit still. JP's Landscaping moves with it, from the first cut in spring to the last salt pass in winter.</p>
+  </div>
+  <div class="seasons">
+    <article class="season sp">
+      <span class="when">March &ndash; May</span>
+      <h3>Spring</h3>
+      <ul><li>Spring cleanups and leaf clearing</li><li>New mulch and bed edging</li><li>Lawn repair, seed and first cuts</li><li>Weeding, trimming and tree work</li></ul>
+    </article>
+    <article class="season su">
+      <span class="when">June &ndash; August</span>
+      <h3>Summer</h3>
+      <ul><li>Weekly mowing, trimming and edging</li><li>Hedge and shrub trimming</li><li>Weed control and bed care</li><li>Retaining walls, patios, fences</li></ul>
+    </article>
+    <article class="season fa">
+      <span class="when">September &ndash; November</span>
+      <h3>Fall</h3>
+      <ul><li>Leaf blowing, vacuuming and removal</li><li>Fall cleanups and branch hauling</li><li>Junk removal and yard resets</li><li>Stonework and fence projects</li></ul>
+    </article>
+    <article class="season wi">
+      <span class="when">December &ndash; February</span>
+      <h3>Winter</h3>
+      <ul><li>Driveway and sidewalk plowing</li><li>Snow blowing and shoveling</li><li>Salting for homes and businesses</li><li>Follow-up passes after the storm</li></ul>
+    </article>
+  </div>
+</div>
+</section>
+
+<div class="band" aria-label="JP's Landscaping at a glance"><div class="wrap">
+  <div class="stat"><b>4.9&#9733;</b><span>Google rating from 31 reviews</span></div>
+  <div class="stat"><b>12+ yrs</b><span>Jose's crew in Scranton, per a Google reviewer</span></div>
+  <div class="stat"><b>Mon&ndash;Sat</b><span>8 am to 5 pm, closed Sunday</span></div>
+  <div class="stat"><b>West Side</b><span>536 N Bromley Ave, Scranton</span></div>
+</div></div>
+
+<section id="about">
+<div class="wrap split">
+  <div>
+    <span class="kicker">Who you are calling</span>
+    <h2>Jose is the name in the reviews</h2>
+    <p>Jose and his crew have worked on Scranton yards for more than 12 years, according to a longtime customer on Google. Reviews say the same things again and again: they show up, they stay until the job is right, and they come back to clear what a storm left behind.</p>
+    <p>One reviewer trusted them with a retaining wall, a regraded yard, new grass and a wooden fence. Another has used them for years for weekly grass cutting, mulch and snow removal at a building downtown.</p>
+    <ul class="checklist">
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg> Weekly mowing and trimming</li>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg> Spring and fall cleanups</li>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg> Mulch, beds and plantings</li>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg> Walls, patios and wooden fences</li>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg> Snow plowing, salting and follow-ups</li>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg> Homes and commercial properties</li>
+    </ul>
+    <div style="margin-top:28px"><a class="btn solid" href="#estimate">Get an Estimate</a></div>
+  </div>
+  <figure class="photoround">
+    <img src="assets/trimming.jpg" width="1600" height="2400" alt="A man using a string trimmer on a grassy yard in front of a chain-link fence. Demo photo from Pexels, not a photo of this business." loading="lazy">
+    <figcaption class="chip"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></svg> 4.9 stars from 31 Google reviews</figcaption>
+  </figure>
+</div>
+</section>
+
+<section id="work" class="alt">
+<div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">The work</span>
+    <h2>From the first cut to the last pass</h2>
+    <p>Mowing, hedges, mulch, leaves, stonework and snow. Here is what a year with JP's Landscaping looks like. Demo photos from Pexels.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/mowing.jpg" width="1600" height="2397" alt="A person push mowing a green lawn in low sunlight. Demo photo from Pexels, not a photo of this business." loading="lazy"><figcaption><b>Weekly mowing</b>Push mower, string trimmer and edger on the same visit.</figcaption></figure>
+    <figure><img src="assets/hedge-trimming.jpg" width="1600" height="1067" alt="Close-up of hands trimming a green hedge with orange-handled garden shears. Demo photo from Pexels, not a photo of this business." loading="lazy"><figcaption><b>Shrubs &amp; hedges</b>Hedges and shrubs shaped up, with the clippings cleared.</figcaption></figure>
+    <figure><img src="assets/mulch-soil.jpg" width="1600" height="1067" alt="Two workers with shovels loading dark brown mulch from a large pile. Demo photo from Pexels, not a photo of this business." loading="lazy"><figcaption><b>New mulch</b>Fresh mulch installed, beds weeded and edged.</figcaption></figure>
+    <figure><img src="assets/fall-cleanup.jpg" width="1600" height="1067" alt="A green broom and shovel sweeping up leaves and small debris from a concrete path. Demo photo from Pexels, not a photo of this business." loading="lazy"><figcaption><b>Spring &amp; fall cleanups</b>Leaves, branches, cut trees and junk hauled away.</figcaption></figure>
+    <figure><img src="assets/patio.jpg" width="1600" height="1200" alt="A flagstone garden patio with a stone bench and a planter, surrounded by green plants. Demo photo from Pexels, not a photo of this business." loading="lazy"><figcaption><b>Patios &amp; stonework</b>Patios, retaining walls and light construction.</figcaption></figure>
+    <figure><img src="assets/snow.jpg" width="1600" height="2400" alt="A person in a hooded jacket using a snowblower to clear a snowy residential driveway. Demo photo from Pexels, not a photo of this business." loading="lazy"><figcaption><b>Snow removal</b>Plowing, snow blowing and salting after the storm.</figcaption></figure>
+  </div>
+</div>
+</section>
+
+<section id="reviews">
+<div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">Reviews</span>
+    <h2>What Scranton neighbors say on Google</h2>
+    <p>JP's Landscaping has a 4.9 star rating on Google from 31 reviews. Here are four of them, shortened.</p>
+  </div>
+  <div class="rev-grid">
+    <blockquote class="review">
+      <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>&ldquo;Jose and his crew were prompt and courteous. They worked from morning to night to ensure the job was completed and to our satisfaction. The quality of their work was second to none.&rdquo;</p>
+      <footer><span class="av" aria-hidden="true">R</span><span><b>Robert Smith</b>Google review, 2026</span></footer>
+    </blockquote>
+    <blockquote class="review">
+      <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>&ldquo;JP did a great job installing a retaining wall. Quick and efficient. Extremely satisfied. Very professional. Hauled away truckloads of old stone, leveled the yard, and even planted grass.&rdquo;</p>
+      <footer><span class="av" aria-hidden="true">M</span><span><b>Michele L.</b>Local Guide, Google review</span></footer>
+    </blockquote>
+    <blockquote class="review">
+      <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>&ldquo;We couldn&rsquo;t be happier with the service from JP Landscaping! Our grass had gotten pretty overgrown, and we needed someone reliable to get our yard looking good again. Jose and his team did a fantastic job!&rdquo;</p>
+      <footer><span class="av" aria-hidden="true">I</span><span><b>Imelda Torres</b>Google review, 2026</span></footer>
+    </blockquote>
+    <blockquote class="review">
+      <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>&ldquo;Excellent job done by Jose and his team. They are helping us with landscaping second time and both times it was an outstanding job. This time they did fall cleaning up, vacuumed out and removed all fallen leaves, removed fallen branches, cut trees and stored them.&rdquo;</p>
+      <footer><span class="av" aria-hidden="true">O</span><span><b>Olga Katz</b>Google review</span></footer>
+    </blockquote>
+  </div>
+</div>
+</section>
+
+<section id="faq" class="alt">
+<div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">Common questions</span>
+    <h2>Good to know before you call</h2>
+  </div>
+  <div class="faq">
+    <details>
+      <summary>Do you cover my part of Scranton? <span class="plus" aria-hidden="true">+</span></summary>
+      <p>The shop is on N Bromley Ave on Scranton's West Side. Most work is in Scranton and nearby towns. Outside the city, call and ask about your street.</p>
+    </details>
+    <details>
+      <summary>How do I get an estimate? <span class="plus" aria-hidden="true">+</span></summary>
+      <p>Call <a href="tel:+1570335148">(570) 335-5148</a> and tell Jose the address and the work you need. Google also lists online estimates as an option. The form on this preview page does not send yet.</p>
+    </details>
+    <details>
+      <summary>Do you handle commercial snow removal? <span class="plus" aria-hidden="true">+</span></summary>
+      <p>Yes. A Google reviewer says JP's Landscaping has handled snow removal and salting for a building downtown for several years, and that the crew is out right after a snowfall and comes back to clear what the plows leave behind.</p>
+    </details>
+    <details>
+      <summary>Do you build fences and retaining walls? <span class="plus" aria-hidden="true">+</span></summary>
+      <p>Yes. Reviews mention a retaining wall installed with old stone hauled away, the yard leveled and seeded, and a wooden fence still holding strong after four years of weather.</p>
+    </details>
+  </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap contact-grid">
+  <div class="info">
+    <span class="kicker">Contact</span>
+    <h2 style="font-size:clamp(2rem,4vw,2.8rem);margin:12px 0 22px">Call Jose.<br>He answers his phone.</h2>
+    <a class="big" href="tel:+1570335148"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (570) 335-5148</a>
+    <div class="row">
+      <b class="lbl">Address</b>
+      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=JP%27s+Landscaping%2C+536+N+Bromley+Ave%2C+Scranton%2C+PA+18504" target="_blank" rel="noopener">536 N Bromley Ave, Scranton, PA 18504</a></address>
+    </div>
+    <div class="row">
+      <b class="lbl">Hours</b>
+      <table class="hours" aria-label="Business hours">
+        <tr><th scope="row">Monday &ndash; Friday</th><td>8 am &ndash; 5 pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>8 am &ndash; 5 pm</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </table>
+    </div>
+    <div class="row">
+      <b class="lbl">Email</b>
+      <a href="mailto:jplandscaping185@gmail.com">jplandscaping185@gmail.com</a>
+    </div>
+    <div class="row">
+      <b class="lbl">Where we work</b>
+      <div class="area-chips"><span>West Side</span><span>Hyde Park</span><span>Green Ridge</span><span>South Side</span><span>North Scranton</span><span>Minooka</span><span>Providence</span><span>East Mountain</span></div>
+    </div>
+    <div class="row">
+      <b class="lbl">Facebook</b>
+      <a class="social" href="https://www.facebook.com/p/Jpslandscaping-100063457871362" target="_blank" rel="noopener">JP's Landscaping on Facebook</a>
+    </div>
+  </div>
+
+  <div class="formcard" id="estimate">
+    <h2>Ask for an estimate</h2>
+    <p class="note">Fields marked <span class="req">*</span> are required. This is a preview form: nothing is sent from this page yet.</p>
+    <form id="quote-form" novalidate>
+      <div class="field">
+        <label for="f-name">Your name <span class="req">*</span></label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+        <p class="err" id="e-name" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="f-contact">Phone or email <span class="req">*</span></label>
+        <input id="f-contact" name="contact" type="text" autocomplete="tel" required aria-describedby="e-contact" placeholder="e.g. (570) 555-0100">
+        <p class="err" id="e-contact" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="f-town">Your neighborhood or town <span class="req">*</span></label>
+        <input id="f-town" name="town" type="text" autocomplete="address-level2" required aria-describedby="e-town" placeholder="e.g. West Side, Scranton">
+        <p class="err" id="e-town" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="f-service">What do you need?</label>
+        <select id="f-service" name="service">
+          <option>Lawn mowing and maintenance</option>
+          <option>Spring or fall cleanup</option>
+          <option>Mulch and garden beds</option>
+          <option>Tree, shrub or hedge trimming</option>
+          <option>Retaining wall, patio or fence</option>
+          <option>Snow plowing or salting</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-message">Tell us about the yard <span class="req">*</span></label>
+        <textarea id="f-message" name="message" rows="4" required aria-describedby="e-message" placeholder="Lot size, what needs doing, and when you need it done"></textarea>
+        <p class="err" id="e-message" aria-live="polite"></p>
+      </div>
+      <button class="btn solid block" type="submit">Send Request</button>
+      <p class="form-ok" id="form-ok" role="status" aria-live="polite"><b>Thanks. This is a preview form.</b>Nothing was sent yet. To book now, call <a href="tel:+1570335148">(570) 335-5148</a> or email <a href="mailto:jplandscaping185@gmail.com">jplandscaping185@gmail.com</a>.</p>
+    </form>
+  </div>
+</div>
+</section>
+
+<section class="cta">
+<div class="wrap">
+  <span class="kicker" style="background:rgba(232,178,58,.18);color:#F2CE7C">Ready when you are</span>
+  <h2>The yard is waiting. So is Jose.</h2>
+  <p>Call during business hours, Monday to Saturday from 8 am to 5 pm, or send the preview form and follow up by phone.</p>
+  <div class="btnrow">
+    <a class="btn amber" href="tel:+1570335148"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (570) 335-5148</a>
+    <a class="btn light" href="#estimate">Get an Estimate</a>
+  </div>
+</div>
+</section>
+</main>
+
+<footer class="ft"><div class="wrap">
+<div class="cols">
+  <div>
+    <a class="fbrand" href="#top" aria-label="JP's Landscaping, back to top" style="display:inline-flex;align-items:center;gap:10px;min-height:44px">
+      <svg width="38" height="38" viewBox="0 0 44 44" fill="none" aria-hidden="true" focusable="false"><rect width="44" height="44" rx="11" fill="#1D4B33"/><path d="M23 8c7 4 10 9 10 17-6 0-9-2-11-6-1 5-5 8-11 10 0-9 4-17 12-21z" fill="#7FB069"/><path d="M22 36c1-7 1-12 2-18" stroke="#E8B23A" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <b>JP's Landscaping</b>
+    </a>
+    <p class="desc">Lawn care, landscaping and snow removal for Scranton, PA and the nearby towns. Mowing, mulch, cleanups, stonework, fences and plowing.</p>
+  </div>
+  <div>
+    <h4>Services</h4>
+    <a href="#services">Lawn Maintenance</a>
+    <a href="#services">Trees, Shrubs &amp; Hedges</a>
+    <a href="#services">Mulch &amp; Garden Beds</a>
+    <a href="#services">Spring &amp; Fall Cleanups</a>
+    <a href="#services">Walls, Patios &amp; Fences</a>
+    <a href="#services">Snow Removal &amp; Salting</a>
+  </div>
+  <div>
+    <h4>Company</h4>
+    <a href="#seasons">Seasons</a>
+    <a href="#about">About Jose &amp; Crew</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">Common Questions</a>
+    <a href="#estimate">Get an Estimate</a>
+  </div>
+  <div>
+    <h4>Visit or Call</h4>
+    <a href="tel:+1570335148">(570) 335-5148</a>
+    <a href="mailto:jplandscaping185@gmail.com">jplandscaping185@gmail.com</a>
+    <a href="https://www.facebook.com/p/Jpslandscaping-100063457871362" target="_blank" rel="noopener">Facebook</a>
+    <address>536 N Bromley Ave<br>Scranton, PA 18504<br>Mon&ndash;Sat, 8 am&ndash;5 pm</address>
+  </div>
+</div>
+<div class="legal"><span>&copy; 2027 JP's Landscaping. All rights reserved.</span><span>Lawn care &amp; snow removal &middot; Scranton, Pennsylvania</span></div>
+</div></footer>
+<div class="disclaimer">Preview site built by Modularity Networks for JP's Landscaping. Not yet an official company website.</div>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a class="btn call" href="tel:+1570335148"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> <span class="callnum-full">Call (570) 335-5148</span><span class="callnum-short">Call</span></a>
+  <a class="btn solid" href="#estimate">Get an Estimate</a>
+</nav>
+
+<script>
+(function(){
+  var card = document.getElementById('open-status');
+  if (!card) return;
+  try {
+    var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+    var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    var d = null, h = 0, m = 0;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (p.type === 'weekday' && dayMap[p.value] !== undefined) d = dayMap[p.value];
+      if (p.type === 'hour') h = parseInt(p.value, 10) % 24;
+      if (p.type === 'minute') m = parseInt(p.value, 10);
+    }
+    if (d === null) throw new Error('no day');
+    var mins = h * 60 + m;
+    var openDay = d >= 1 && d <= 6;
+    var open = openDay && mins >= 480 && mins < 1020;
+    var txt = card.querySelector('strong');
+    var det = card.querySelector('.det');
+    if (open) {
+      card.classList.remove('closed');
+      txt.textContent = 'Open now';
+      det.textContent = 'Closes at 5 pm today. 536 N Bromley Ave, Scranton.';
+    } else {
+      card.classList.add('closed');
+      txt.textContent = 'Closed now';
+      if (openDay && mins < 480) {
+        det.textContent = 'Opens today at 8 am. 536 N Bromley Ave, Scranton.';
+      } else if (d >= 1 && d <= 5) {
+        det.textContent = 'Opens tomorrow at 8 am. 536 N Bromley Ave, Scranton.';
+      } else {
+        det.textContent = 'Opens Monday at 8 am. 536 N Bromley Ave, Scranton.';
+      }
+    }
+  } catch (e) {}
+})();
+
+(function(){
+  var form = document.getElementById('quote-form');
+  if (!form) return;
+  var ok = document.getElementById('form-ok');
+  function setErr(id, msg){
+    var wrap = document.getElementById(id).closest('.field');
+    wrap.classList.toggle('invalid', !!msg);
+    var e = wrap.querySelector('.err');
+    if (e) e.textContent = msg || '';
+    return !msg;
+  }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = form.elements.namedItem('name').value.trim();
+    var contact = form.elements.namedItem('contact').value.trim();
+    var town = form.elements.namedItem('town').value.trim();
+    var msg = form.elements.namedItem('message').value.trim();
+    var good = true;
+    good = setErr('f-name', name ? '' : 'Please enter your name.') && good;
+    var contactOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact) || (contact.replace(/\D/g, '').length >= 7);
+    good = setErr('f-contact', contact ? (contactOk ? '' : 'Enter a phone number or an email address.') : 'Please enter a phone number or email.') && good;
+    good = setErr('f-town', town ? '' : 'Please enter your neighborhood or town.') && good;
+    good = setErr('f-message', msg ? '' : 'Please tell us a little about the work.') && good;
+    if (!good) {
+      ok.classList.remove('show');
+      var first = form.querySelector('.field.invalid input, .field.invalid textarea');
+      if (first) first.focus();
+      return;
+    }
+    ok.classList.add('show');
+    form.reset();
+    ok.scrollIntoView({ block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>
