@@ -1641,5 +1641,13 @@
     "category": "Breakfast & Lunch Diner and Dairy Bar",
     "region": "Wallenpaupack",
     "added": "2026-12-31"
+  },
+  {
+    "slug": "bubble-bank-laundromat-hawley",
+    "name": "Bubble Bank Laundromat",
+    "location": "Hawley, PA",
+    "category": "Laundromat",
+    "region": "Wallenpaupack",
+    "added": "2027-01-01"
   }
 ]
