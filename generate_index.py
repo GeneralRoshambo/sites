@@ -47,8 +47,9 @@ if CATCH_ALL_REGION in by_region:
 
 def card_html(s):
     search_blob = f"{s['name']} {s['category']} {s['location']}".lower()
+    img = f'          <img class="card-img" src="{s["image"]}" alt="" loading="lazy">\n' if s.get("image") else ''
     return f'''        <a class="card" href="{s['slug']}/" data-search="{search_blob}">
-          <span class="card-tag">{s['category']}</span>
+{img}          <span class="card-tag">{s['category']}</span>
           <h3>{s['name']}</h3>
           <span class="card-loc">{s['location']}</span>
           <span class="card-cta">View Demo <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -411,6 +412,14 @@ html = f'''<!doctype html>
     border-color: rgba(59,184,232,0.55);
     transform: translateY(-3px);
     box-shadow: 0 12px 30px -10px rgba(59,184,232,0.25);
+  }}
+  .card-img {{
+    display: block;
+    width: calc(100% + 3rem);
+    margin: -1.6rem -1.5rem 1.1rem;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 19px 19px 0 0;
   }}
   .card-tag {{
     font-size: 0.7rem;

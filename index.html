@@ -307,6 +307,14 @@
     transform: translateY(-3px);
     box-shadow: 0 12px 30px -10px rgba(59,184,232,0.25);
   }
+  .card-img {
+    display: block;
+    width: calc(100% + 3rem);
+    margin: -1.6rem -1.5rem 1.1rem;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 19px 19px 0 0;
+  }
   .card-tag {
     font-size: 0.7rem;
     letter-spacing: 0.06em;
@@ -374,7 +382,7 @@
       <h1>We Built You A Website.<br><span class="accent">Take A Look.</span></h1>
       <p>You didn't have one yet, so we put one together to show you what's possible. Free to preview, no obligation either way, if you like it, it's yours, just pay for hosting.</p>
       <div class="stats">
-        <div class="stat"><span class="stat-num">220</span><span class="stat-label">Local Businesses</span></div>
+        <div class="stat"><span class="stat-num">221</span><span class="stat-label">Local Businesses</span></div>
         <div class="stat"><span class="stat-num">Free</span><span class="stat-label">To Preview</span></div>
         <div class="stat"><span class="stat-num">No</span><span class="stat-label">Obligation</span></div>
       </div>
@@ -402,7 +410,7 @@
           Delaware Valley <span class="tab-count">29</span>
         </button>
         <button class="tab-btn" data-tab="HudsonValley" role="tab" aria-selected="false">
-          Hudson Valley <span class="tab-count">27</span>
+          Hudson Valley <span class="tab-count">28</span>
         </button>
         <button class="tab-btn" data-tab="Erie" role="tab" aria-selected="false">
           Erie Area <span class="tab-count">30</span>
@@ -419,6 +427,13 @@
       </div>
       <div class="panels-wrap">
       <div class="grid tab-panel active" data-panel="Latest" role="tabpanel">
+        <a class="card" href="sorrento/" data-search="little sorrento italian restaurant & pizza cortlandt manor, ny">
+          <img class="card-img" src="sorrento/img/storefront-640.webp" alt="" loading="lazy">
+          <span class="card-tag">Italian Restaurant & Pizza</span>
+          <h3>Little Sorrento</h3>
+          <span class="card-loc">Cortlandt Manor, NY</span>
+          <span class="card-cta">View Demo <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
         <a class="card" href="allas-tailoring-scranton/" data-search="alla's tailoring tailor & alterations downtown scranton, pa">
           <span class="card-tag">Tailor & Alterations</span>
           <h3>Alla's Tailoring</h3>
@@ -591,12 +606,6 @@
           <span class="card-tag">Hippie & Vintage Shop</span>
           <h3>Cosmik Gifts</h3>
           <span class="card-loc">Scranton, PA</span>
-          <span class="card-cta">View Demo <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
-        <a class="card" href="breathless-juice-bar-port-jervis/" data-search="breathless raw live juice bar juice bar & vegan cafe port jervis, ny">
-          <span class="card-tag">Juice Bar & Vegan Cafe</span>
-          <h3>Breathless Raw Live Juice Bar</h3>
-          <span class="card-loc">Port Jervis, NY</span>
           <span class="card-cta">View Demo <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
       </div>
@@ -1061,6 +1070,13 @@
         </a>
       </div>
       <div class="grid tab-panel" data-panel="HudsonValley" role="tabpanel">
+        <a class="card" href="sorrento/" data-search="little sorrento italian restaurant & pizza cortlandt manor, ny">
+          <img class="card-img" src="sorrento/img/storefront-640.webp" alt="" loading="lazy">
+          <span class="card-tag">Italian Restaurant & Pizza</span>
+          <h3>Little Sorrento</h3>
+          <span class="card-loc">Cortlandt Manor, NY</span>
+          <span class="card-cta">View Demo <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
         <a class="card" href="breathless-juice-bar-port-jervis/" data-search="breathless raw live juice bar juice bar & vegan cafe port jervis, ny">
           <span class="card-tag">Juice Bar & Vegan Cafe</span>
           <h3>Breathless Raw Live Juice Bar</h3>

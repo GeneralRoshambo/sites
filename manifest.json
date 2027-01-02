@@ -1732,5 +1732,14 @@
     "category": "Tailor & Alterations",
     "region": "Scranton",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "sorrento",
+    "name": "Little Sorrento",
+    "location": "Cortlandt Manor, NY",
+    "category": "Italian Restaurant & Pizza",
+    "region": "HudsonValley",
+    "added": "2027-01-02",
+    "image": "sorrento/img/storefront-640.webp"
   }
 ]
