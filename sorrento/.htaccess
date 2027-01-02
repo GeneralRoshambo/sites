@@ -1,0 +1,6 @@
+# Keeps the demo copy out of Google while it sits on modularity.site. Does nothing on the real domain.
+<IfModule mod_headers.c>
+SetEnvIfNoCase Host "modularity\.site$" DEMO
+Header set X-Robots-Tag "noindex, nofollow" env=DEMO
+</IfModule>
+ErrorDocument 404 /404.html
