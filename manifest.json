@@ -6,7 +6,8 @@
     "location": "Honesdale, PA",
     "category": "Auto Repair & Welding",
     "region": "Wallenpaupack",
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "image": "horst-welding-honesdale/assets/hero.jpg"
   },
   {
     "slug": "paupack-watering-hole-hawley",
@@ -15,7 +16,8 @@
     "location": "Hawley, PA",
     "category": "Bar & Restaurant",
     "region": "Wallenpaupack",
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "image": "paupack-watering-hole-hawley/assets/bar.jpg"
   },
   {
     "slug": "antler-ridge-winery",
@@ -24,7 +26,8 @@
     "location": "Ulster, PA",
     "category": "Winery & Tasting Room",
     "region": "Wallenpaupack",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "image": "antler-ridge-winery/assets/hero-vineyard.jpg"
   },
   {
     "slug": "tri-state-appliance-port-jervis",
@@ -87,7 +90,8 @@
     "name": "Mike's Auto Services & Towing",
     "location": "Hawley, PA",
     "category": "Auto Repair & Towing",
-    "region": "Wallenpaupack"
+    "region": "Wallenpaupack",
+    "image": "mikes-auto-services/images/shop.jpg"
   },
   {
     "slug": "old-rangers-inn",
@@ -1553,7 +1557,8 @@
     "location": "Honesdale, PA",
     "category": "Puerto Rican Restaurant",
     "region": "Wallenpaupack",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "image": "a-taste-of-puerto-rico-honesdale/assets/rice-beans-chicken.jpg"
   },
   {
     "slug": "electric-and-plumbing-services-honesdale",
@@ -1561,7 +1566,8 @@
     "location": "Honesdale, PA",
     "category": "Electrician, Plumber & Generator Dealer",
     "region": "Wallenpaupack",
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "image": "electric-and-plumbing-services-honesdale/assets/service-van.jpg"
   },
   {
     "slug": "gutters-by-mike-hawley",
@@ -1569,7 +1575,8 @@
     "location": "Hawley, PA",
     "category": "Seamless Gutters & Gutter Service",
     "region": "Wallenpaupack",
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "image": "gutters-by-mike-hawley/assets/roofline-gutter.jpg"
   },
   {
     "slug": "kretschmer-excavating-honesdale",
@@ -1577,7 +1584,8 @@
     "location": "Honesdale, PA",
     "category": "Excavation & Site Work",
     "region": "Wallenpaupack",
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "image": "kretschmer-excavating-honesdale/assets/hero-excavator.jpg"
   },
   {
     "slug": "north-atlantic-properties-matamoras",
@@ -1593,7 +1601,8 @@
     "location": "Honesdale, PA",
     "category": "Tree Service & Landscape",
     "region": "Wallenpaupack",
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "image": "pocono-tree-landscape-services-honesdale/assets/hero-arborist.jpg"
   },
   {
     "slug": "grandview-auto-service-honesdale",
@@ -1601,7 +1610,8 @@
     "location": "Honesdale, PA",
     "category": "Auto Repair & Inspections",
     "region": "Wallenpaupack",
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "image": "grandview-auto-service-honesdale/assets/hero-garage.jpg"
   },
   {
     "slug": "wallenpaupack-bowling-and-sports-center",
@@ -1609,7 +1619,8 @@
     "location": "Hawley, PA",
     "category": "Bowling & Family Entertainment",
     "region": "Wallenpaupack",
-    "added": "2026-12-28"
+    "added": "2026-12-28",
+    "image": "wallenpaupack-bowling-and-sports-center/assets/bowling-lanes.jpg"
   },
   {
     "slug": "half-baked-sandwich-joint",
@@ -1617,7 +1628,8 @@
     "location": "Honesdale, PA",
     "category": "Sandwich Shop & Deli",
     "region": "Wallenpaupack",
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "image": "half-baked-sandwich-joint/assets/hero-sandwiches.jpg"
   },
   {
     "slug": "theresas-hair-revue",
@@ -1625,7 +1637,8 @@
     "location": "Hawley, PA",
     "category": "Hair Salon",
     "region": "Wallenpaupack",
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "image": "theresas-hair-revue/assets/styling.jpg"
   },
   {
     "slug": "backroads-cafe-dairy-bar-newfoundland",
@@ -1633,7 +1646,8 @@
     "location": "Newfoundland, PA",
     "category": "Breakfast & Lunch Diner and Dairy Bar",
     "region": "Wallenpaupack",
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "image": "backroads-cafe-dairy-bar-newfoundland/assets/hero-diner.jpg"
   },
   {
     "slug": "bubble-bank-laundromat-hawley",
@@ -1641,7 +1655,8 @@
     "location": "Hawley, PA",
     "category": "Laundromat",
     "region": "Wallenpaupack",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "bubble-bank-laundromat-hawley/assets/interior.jpg"
   },
   {
     "slug": "big-lake-painting-hawley",
@@ -1649,7 +1664,8 @@
     "location": "Hawley, PA",
     "category": "Painting",
     "region": "Wallenpaupack",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "big-lake-painting-hawley/assets/exterior-painting.jpg"
   },
   {
     "slug": "greenridge-tire-scranton",
@@ -1657,7 +1673,8 @@
     "location": "Scranton, PA",
     "category": "Tire Shop",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "greenridge-tire-scranton/assets/hero-tire-shop.jpg"
   },
   {
     "slug": "jsr-cleaning-solutions-scranton",
