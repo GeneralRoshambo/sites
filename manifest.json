@@ -1666,7 +1666,8 @@
     "location": "Scranton, PA",
     "category": "Office & Home Cleaning / Clean-Outs",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "jsr-cleaning-solutions-scranton/assets/p6195111.jpg"
   },
   {
     "slug": "ks-plumbing-heating-excavating-scranton",
@@ -1674,7 +1675,8 @@
     "location": "Scranton, PA",
     "category": "Plumbing, Heating & Excavation",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "ks-plumbing-heating-excavating-scranton/assets/hero-plumber.jpg"
   },
   {
     "slug": "mannys-barbershop-studio-scranton",
@@ -1682,7 +1684,8 @@
     "location": "Downtown Scranton, PA",
     "category": "Barber Shop",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "mannys-barbershop-studio-scranton/assets/hero-cut.jpg"
   },
   {
     "slug": "jps-landscaping-scranton",
@@ -1690,7 +1693,8 @@
     "location": "Scranton, PA",
     "category": "Landscaping & Snow Removal",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "jps-landscaping-scranton/assets/hero-mowing.jpg"
   },
   {
     "slug": "what-the-fluff-paw-spa-scranton",
@@ -1698,7 +1702,8 @@
     "location": "Scranton, PA",
     "category": "Pet Groomer",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "what-the-fluff-paw-spa-scranton/assets/hero-dog-bath.jpg"
   },
   {
     "slug": "trunzo-roofing-siding-scranton",
@@ -1706,7 +1711,8 @@
     "location": "Scranton, PA",
     "category": "Roofing, Siding & Gutters",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "trunzo-roofing-siding-scranton/assets/hero-roof.jpg"
   },
   {
     "slug": "scranton-karate-school",
@@ -1715,7 +1721,8 @@
     "location": "Scranton, PA",
     "category": "Martial Arts School",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "scranton-karate-school/assets/hero-class.jpg"
   },
   {
     "slug": "cuppa-cake-cafe-scranton",
@@ -1723,7 +1730,8 @@
     "location": "Green Ridge, Scranton, PA",
     "category": "Cupcakery & Café",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "cuppa-cake-cafe-scranton/assets/hero-cupcakes.jpg"
   },
   {
     "slug": "allas-tailoring-scranton",
@@ -1731,7 +1739,8 @@
     "location": "Downtown Scranton, PA",
     "category": "Tailor & Alterations",
     "region": "Scranton",
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "image": "allas-tailoring-scranton/assets/hero.jpg"
   },
   {
     "slug": "sorrento",
